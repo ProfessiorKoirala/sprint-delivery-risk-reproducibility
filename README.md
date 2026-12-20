@@ -4,7 +4,7 @@
 
 Author: **Sandesh Koirala**, Independent Researcher, Nepal · sandeshkoirala009@gmail.com · sandeshkoirala009.com.np
 
-Version 1.0.0 (19 December 2026). Licences: see [Licences](#licences). How to cite: see [Citation](#citation).
+Version 1.0.0 (20 December 2026). Licences: see [Licences](#licences). How to cite: see [Citation](#citation).
 
 ---
 
