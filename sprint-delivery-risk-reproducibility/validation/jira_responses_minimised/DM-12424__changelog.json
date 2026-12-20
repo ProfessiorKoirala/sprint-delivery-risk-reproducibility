@@ -1,0 +1,50 @@
+{
+ "startAt": 0,
+ "maxResults": 100,
+ "total": 11,
+ "isLast": true,
+ "values": [
+  {
+   "created": "2017-12-04T11:17:19.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "539",
+     "fromString": "DRP F17-6",
+     "to": "539, 540",
+     "toString": "DRP F17-6, DRP S18-1"
+    }
+   ]
+  },
+  {
+   "created": "2018-01-08T10:27:33.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "539, 540",
+     "fromString": "DRP F17-6, DRP S18-1",
+     "to": "539, 540, 541",
+     "toString": "DRP F17-6, DRP S18-1, DRP S18-2"
+    }
+   ]
+  },
+  {
+   "created": "2018-02-02T07:38:43.000-0700",
+   "items": [
+    {
+     "field": "resolution",
+     "fieldtype": "jira",
+     "fieldId": "resolution",
+     "from": null,
+     "fromString": null,
+     "to": "10000",
+     "toString": "Done"
+    }
+   ]
+  }
+ ]
+}

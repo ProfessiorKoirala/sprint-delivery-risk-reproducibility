@@ -1,0 +1,92 @@
+{
+ "startAt": 0,
+ "maxResults": 100,
+ "total": 43,
+ "isLast": true,
+ "values": [
+  {
+   "created": "2020-04-08T08:55:07.000+0800",
+   "items": [
+    {
+     "field": "Story Points",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10043",
+     "from": null,
+     "fromString": null,
+     "to": null,
+     "toString": "5"
+    }
+   ]
+  },
+  {
+   "created": "2020-04-15T10:57:32.000+0800",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": null,
+     "fromString": null,
+     "to": "1485",
+     "toString": "Activity Sprint 11"
+    }
+   ]
+  },
+  {
+   "created": "2020-04-28T08:05:02.000+0800",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "1485",
+     "fromString": "Activity Sprint 11",
+     "to": "1485, 1487",
+     "toString": "Activity Sprint 11, Moodlenet massive mess mop-up"
+    }
+   ]
+  },
+  {
+   "created": "2020-04-28T10:09:41.000+0800",
+   "items": [
+    {
+     "field": "Story Points",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10043",
+     "from": null,
+     "fromString": "5",
+     "to": null,
+     "toString": "1"
+    }
+   ]
+  },
+  {
+   "created": "2020-04-29T10:49:57.000+0800",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "1485, 1487",
+     "fromString": "Activity Sprint 11, Moodlenet massive mess mop-up",
+     "to": "1485",
+     "toString": "Activity Sprint 11"
+    }
+   ]
+  },
+  {
+   "created": "2025-08-22T06:02:54.689+0800",
+   "items": [
+    {
+     "field": "resolution",
+     "fieldtype": "jira",
+     "fieldId": "resolution",
+     "from": null,
+     "fromString": null,
+     "to": "10037",
+     "toString": "Deferred"
+    }
+   ]
+  }
+ ]
+}

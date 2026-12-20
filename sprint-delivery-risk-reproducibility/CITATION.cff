@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below, and cite the TAWOS dataset."
+type: software
+title: "Can Sprint Delivery Risk Be Predicted at Sprint Start? Change-Log Reconstruction, Leakage Audit and Temporal Evaluation on Open-Source Jira Data: reproducibility package"
+version: 1.0.0
+date-released: 2026-12-19
+authors:
+  - family-names: Koirala
+    given-names: Sandesh
+    affiliation: "Independent Researcher, Nepal"
+    email: sandeshkoirala009@gmail.com
+    website: "https://sandeshkoirala009.com.np"
+license:
+  - MIT
+  - CC-BY-4.0
+  - Apache-2.0
+keywords:
+  - agile project management
+  - sprint delivery risk
+  - data leakage
+  - temporal validation
+  - probability calibration
+  - mining software repositories
+references:
+  - type: conference-paper
+    title: "A versatile dataset of agile open source software projects"
+    authors:
+      - family-names: Tawosi
+        given-names: Vali
+      - family-names: Al-Subaihin
+        given-names: Afnan
+      - family-names: Moussa
+        given-names: Rebecca
+      - family-names: Sarro
+        given-names: Federica
+    year: 2022
+    doi: 10.1145/3524842.3528029
+    collection-title: "Proceedings of the 19th International Conference on Mining Software Repositories"
+    start: 707
+    end: 711

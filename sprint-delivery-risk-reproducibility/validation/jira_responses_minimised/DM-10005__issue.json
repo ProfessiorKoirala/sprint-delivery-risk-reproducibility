@@ -1,0 +1,49 @@
+{
+ "key": "DM-10005",
+ "names": {
+  "customfield_10020": "Sprint",
+  "customfield_10034": "Story Points"
+ },
+ "fields": {
+  "created": "2017-03-29T06:40:52.000-0700",
+  "resolution": {
+   "name": "Done"
+  },
+  "resolutiondate": "2017-07-31T07:06:56.000-0700",
+  "customfield_10020": [
+   {
+    "id": 532,
+    "name": "DRP S17-5",
+    "state": "closed",
+    "startDate": "2017-04-03T10:00:00.000Z",
+    "endDate": "2017-04-29T03:59:00.000Z",
+    "completeDate": "2017-04-30T22:18:30.715Z"
+   },
+   {
+    "id": 533,
+    "name": "DRP S17-6",
+    "state": "closed",
+    "startDate": "2017-05-01T10:00:00.000Z",
+    "endDate": "2017-05-31T22:00:00.000Z",
+    "completeDate": "2017-06-09T16:36:36.505Z"
+   },
+   {
+    "id": 534,
+    "name": "DRP F17-1",
+    "state": "closed",
+    "startDate": "2017-06-09T16:36:10.952Z",
+    "endDate": "2017-06-30T22:00:00.000Z",
+    "completeDate": "2017-07-12T13:27:24.239Z"
+   },
+   {
+    "id": 535,
+    "name": "DRP F17-2",
+    "state": "closed",
+    "startDate": "2017-07-12T13:27:09.668Z",
+    "endDate": "2017-08-01T03:00:00.000Z",
+    "completeDate": "2017-08-01T13:21:12.315Z"
+   }
+  ],
+  "customfield_10034": 16.0
+ }
+}

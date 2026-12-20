@@ -1,0 +1,1845 @@
+{
+ "checked": "2026-12-16",
+ "source": "api.openalex.org (Crossref-derived metadata)",
+ "results": {
+  "Herzig Just Zeller It's not a bug it's a feature how misclassification impacts bug prediction": [
+   {
+    "doi": "10.1007/s10664-020-09885-w",
+    "title": "On the feasibility of automated prediction of bug and non-bug issues",
+    "authors": [
+     "Steffen Herbold",
+     "Alexander Trautsch",
+     "Fabian Trautsch"
+    ],
+    "venue": "Empirical Software Engineering",
+    "volume": "25",
+    "issue": "6",
+    "page": "5333-5369",
+    "year": 2020,
+    "type": "article"
+   },
+   {
+    "doi": "10.1109/tse.2020.3021380",
+    "title": "Watch Out for Extrinsic Bugs! A Case Study of Their Impact in Just-In-Time Bug Prediction Models on the OpenStack Project",
+    "authors": [
+     "Gema Rodr\u00edguez-P\u00e9rez",
+     "Meiyappan Nagappan",
+     "Greg\u00f3rio Robles"
+    ],
+    "venue": "IEEE Transactions on Software Engineering",
+    "volume": "48",
+    "issue": "4",
+    "page": "1400-1416",
+    "year": 2020,
+    "type": "article"
+   },
+   {
+    "doi": "10.1007/s10664-019-09781-y",
+    "title": "How bugs are born: a model to identify how bugs are introduced in software components",
+    "authors": [
+     "Gema Rodr\u00edguez-P\u00e9rez",
+     "Greg\u00f3rio Robles",
+     "Alexander Serebrenik",
+     "Andy Zaidman",
+     "Daniel M. Germ\u00e1n",
+     "Jesus M. Gonzalez-Barahona"
+    ],
+    "venue": "Empirical Software Engineering",
+    "volume": "25",
+    "issue": "2",
+    "page": "1294-1340",
+    "year": 2020,
+    "type": "article"
+   }
+  ],
+  "Kalliamvakou promises and perils of mining GitHub extended in-depth study": [
+   {
+    "doi": "10.1145/3475716.3475775",
+    "title": "Promises and Perils of Inferring Personality on GitHub",
+    "authors": [
+     "Frenk van Mil",
+     "Ayushi Rastogi",
+     "Andy Zaidman"
+    ],
+    "venue": "Proceedings of the ... ACM-IEEE International Symposium on Empirical Software Engineering and Measurement/International Symposium on Empirical Software Engineering and Measurement",
+    "volume": null,
+    "issue": null,
+    "page": "1-11",
+    "year": 2021,
+    "type": "conference-paper"
+   },
+   {
+    "doi": "10.1109/access.2017.2682323",
+    "title": "A Systematic Mapping Study of Software Development With GitHub",
+    "authors": [
+     "Valerio Cosentino",
+     "Javier Luis Izquierdo",
+     "Jordi Cabot"
+    ],
+    "venue": "IEEE Access",
+    "volume": "5",
+    "issue": null,
+    "page": "7173-7192",
+    "year": 2017,
+    "type": "article"
+   },
+   {
+    "doi": "10.1145/3524842.3527966",
+    "title": "Mining the usage of reactive programming APIs: a study on GitHub and stack overflow",
+    "authors": [
+     "Carlos Zimmerle",
+     "Kiev Santos da Gama",
+     "Fernando Castor",
+     "Jos\u00e9 Murilo Mota Filho"
+    ],
+    "venue": "International Conference on Mining Software Repositories (MSR)",
+    "volume": null,
+    "issue": null,
+    "page": "203-214",
+    "year": 2022,
+    "type": "conference-paper"
+   }
+  ],
+  "Tantithamthavorn McIntosh Hassan Matsumoto empirical comparison of model validation techniques for defect prediction models": [
+   {
+    "doi": "10.1109/tse.2018.2876537",
+    "title": "The Impact of Class Rebalancing Techniques on the Performance and Interpretation of Defect Prediction Models",
+    "authors": [
+     "Chakkrit Kla Tantithamthavorn",
+     "Ahmed E. Hassan",
+     "Kenichi Matsumoto"
+    ],
+    "venue": "IEEE Transactions on Software Engineering",
+    "volume": "46",
+    "issue": "11",
+    "page": "1200-1219",
+    "year": 2018,
+    "type": "article"
+   },
+   {
+    "doi": "10.1109/tse.2018.2794977",
+    "title": "The Impact of Automated Parameter Optimization on Defect Prediction Models",
+    "authors": [
+     "Chakkrit Kla Tantithamthavorn",
+     "Shane McIntosh",
+     "Ahmed E. Hassan",
+     "Kenichi Matsumoto"
+    ],
+    "venue": "IEEE Transactions on Software Engineering",
+    "volume": "45",
+    "issue": "7",
+    "page": "683-711",
+    "year": 2018,
+    "type": "article"
+   },
+   {
+    "doi": "10.1587/transinf.2016edp7204",
+    "title": "The Performance Stability of Defect Prediction Models with Class Imbalance: An Empirical Study",
+    "authors": [
+     "Qiao Yu",
+     "Shujuan Jiang",
+     "Yanmei Zhang"
+    ],
+    "venue": "IEICE Transactions on Information and Systems",
+    "volume": "E100.D",
+    "issue": "2",
+    "page": "265-272",
+    "year": 2017,
+    "type": "article"
+   }
+  ],
+  "McIntosh Kamei Are fix-inducing changes a moving target longitudinal case study just-in-time defect prediction": [
+   {
+    "doi": "10.1109/tse.2019.2929761",
+    "title": "The Impact of Mislabeled Changes by SZZ on Just-in-Time Defect Prediction",
+    "authors": [
+     "Yuanrui Fan",
+     "Xin Xia",
+     "Daniel Alencar da Costa",
+     "David Lo",
+     "Ahmed E. Hassan",
+     "Shanping Li"
+    ],
+    "venue": "IEEE Transactions on Software Engineering",
+    "volume": "47",
+    "issue": "8",
+    "page": "1559-1586",
+    "year": 2019,
+    "type": "article"
+   },
+   {
+    "doi": "10.1145/3508479",
+    "title": "Just-In-Time Defect Prediction on JavaScript Projects: A Replication Study",
+    "authors": [
+     "Chao Ni",
+     "Xin Xia",
+     "David Lo",
+     "Xiaohu Yang",
+     "Ahmed E. Hassan"
+    ],
+    "venue": "ACM Transactions on Software Engineering and Methodology",
+    "volume": "31",
+    "issue": "4",
+    "page": "1-38",
+    "year": 2022,
+    "type": "article"
+   },
+   {
+    "doi": "10.1109/msr52588.2021.00049",
+    "title": "JITLine: A Simpler, Better, Faster, Finer-grained Just-In-Time Defect Prediction",
+    "authors": [
+     "Chanathip Pornprasit",
+     "Chakkrit Kla Tantithamthavorn"
+    ],
+    "venue": "International Conference on Mining Software Repositories (MSR)",
+    "volume": null,
+    "issue": null,
+    "page": "369-379",
+    "year": 2021,
+    "type": "conference-paper"
+   }
+  ],
+  "Gama Zliobaite Bifet Pechenizkiy Bouchachia survey on concept drift adaptation": [
+   {
+    "doi": "10.1145/2523813",
+    "title": "A survey on concept drift adaptation",
+    "authors": [
+     "Jo\u00e3o Manuel Portela da Gama",
+     "Indr\u0117 \u017dliobait\u0117",
+     "Albert Bifet",
+     "Mykola Pechenizkiy",
+     "Abdelhamid Bouchachia"
+    ],
+    "venue": "ACM Computing Surveys",
+    "volume": "46",
+    "issue": "4",
+    "page": "1-37",
+    "year": 2014,
+    "type": "article"
+   },
+   {
+    "doi": "10.24963/ijcai.2017/317",
+    "title": "Regional Concept Drift Detection and Density Synchronized Drift Adaptation",
+    "authors": [
+     "Anjin Liu",
+     "Yiliao Song",
+     "Guangquan Zhang",
+     "Jie L\u00fc"
+    ],
+    "venue": "International Joint Conference on Artificial Intelligence",
+    "volume": null,
+    "issue": null,
+    "page": "2280-2286",
+    "year": 2017,
+    "type": "conference-paper"
+   },
+   {
+    "doi": "10.1109/tkde.2018.2876857",
+    "title": "Learning under Concept Drift: A Review",
+    "authors": [
+     "Jie L\u00fc",
+     "Anjin Liu",
+     "Fan Dong",
+     "Feng Gu",
+     "Jo\u00e3o Manuel Portela da Gama",
+     "Guangquan Zhang"
+    ],
+    "venue": "IEEE Transactions on Knowledge and Data Engineering",
+    "volume": null,
+    "issue": null,
+    "page": "1-1",
+    "year": 2018,
+    "type": "article"
+   }
+  ],
+  "Lu Liu Dong Gu Gama Zhang Learning under concept drift a review": [
+   {
+    "doi": "10.1109/tkde.2018.2876857",
+    "title": "Learning under Concept Drift: A Review",
+    "authors": [
+     "Jie L\u00fc",
+     "Anjin Liu",
+     "Fan Dong",
+     "Feng Gu",
+     "Jo\u00e3o Manuel Portela da Gama",
+     "Guangquan Zhang"
+    ],
+    "venue": "IEEE Transactions on Knowledge and Data Engineering",
+    "volume": null,
+    "issue": null,
+    "page": "1-1",
+    "year": 2018,
+    "type": "article"
+   },
+   {
+    "doi": "10.1109/access.2022.3169785",
+    "title": "Learning Under Concept Drift for Regression\u2014A Systematic Literature Review",
+    "authors": [
+     "Mar\u00edlia Nayara Clemente de Almeida Lima",
+     "Manoel Alves de Almeida Neto",
+     "Telmo M. Silva Filho",
+     "Roberta Fagundes"
+    ],
+    "venue": "IEEE Access",
+    "volume": "10",
+    "issue": null,
+    "page": "45410-45429",
+    "year": 2022,
+    "type": "review"
+   },
+   {
+    "doi": "10.3390/app13116515",
+    "title": "Concept Drift Adaptation Methods under the Deep Learning Framework: A Literature Review",
+    "authors": [
+     "Qiuyan Xiang",
+     "Lingling Zi",
+     "Xin Cong",
+     "Yan Wang"
+    ],
+    "venue": "Applied Sciences",
+    "volume": "13",
+    "issue": "11",
+    "page": "6515",
+    "year": 2023,
+    "type": "review"
+   }
+  ],
+  "Hosseini Turhan Gunarathna systematic literature review and meta-analysis on cross project defect prediction": [
+   {
+    "doi": "10.1109/access.2022.3221184",
+    "title": "Cross-Project Defect Prediction: A Literature Review",
+    "authors": [
+     "Sourabh Pal",
+     "Alberto Sillitti"
+    ],
+    "venue": "IEEE Access",
+    "volume": "10",
+    "issue": null,
+    "page": "118697-118717",
+    "year": 2022,
+    "type": "article"
+   },
+   {
+    "doi": "10.48550/arxiv.1802.06025",
+    "title": "A Systematic Study of Cross-Project Defect Prediction With Meta-Learning",
+    "authors": [
+     "Faimison Rodrigues Porto",
+     "Leandro Lei Minku",
+     "Em\u00edlia Mendes",
+     "Adenilso Da Silva Simao"
+    ],
+    "venue": "arXiv",
+    "volume": null,
+    "issue": null,
+    "page": "",
+    "year": 2018,
+    "type": "preprint"
+   },
+   {
+    "doi": "10.11606/t.55.2018.tde-21032018-163840",
+    "title": "Cross-project defect prediction with meta-Learning",
+    "authors": [
+     "Faimison Rodrigues Porto"
+    ],
+    "venue": "Digital Library of Theses and Dissertations  (Universidade de S\u00e3o Paulo)",
+    "volume": null,
+    "issue": null,
+    "page": "",
+    "year": 2018,
+    "type": "dissertation"
+   }
+  ],
+  "Zimmermann Nagappan Gall Giger Murphy Cross-project defect prediction a large scale experiment on data vs domain vs process": [
+   {
+    "doi": "10.1109/access.2017.2771460",
+    "title": "Evaluating Data Filter on Cross-Project Defect Prediction: Comparison and Improvements",
+    "authors": [
+     "Yong Li",
+     "Zhiqiu Huang",
+     "Yong Wang",
+     "Bingwu Fang"
+    ],
+    "venue": "IEEE Access",
+    "volume": "5",
+    "issue": null,
+    "page": "25646-25656",
+    "year": 2017,
+    "type": "article"
+   },
+   {
+    "doi": "10.1109/access.2022.3221184",
+    "title": "Cross-Project Defect Prediction: A Literature Review",
+    "authors": [
+     "Sourabh Pal",
+     "Alberto Sillitti"
+    ],
+    "venue": "IEEE Access",
+    "volume": "10",
+    "issue": null,
+    "page": "118697-118717",
+    "year": 2022,
+    "type": "article"
+   },
+   {
+    "doi": "10.1109/access.2018.2873755",
+    "title": "HDA: Cross-Project Defect Prediction via Heterogeneous Domain Adaptation With Dictionary Learning",
+    "authors": [
+     "Zhou Xu",
+     "Peipei Yuan",
+     "Tao Zhang",
+     "Yutian Tang",
+     "Shuai Li",
+     "Zhen Xia"
+    ],
+    "venue": "IEEE Access",
+    "volume": "6",
+    "issue": null,
+    "page": "57597-57613",
+    "year": 2018,
+    "type": "article"
+   }
+  ],
+  "Dingsoyr Nerur Balijepally Moe A decade of agile methodologies towards explaining agile software development": [
+   {
+    "doi": "10.1016/j.jss.2012.02.033",
+    "title": "A decade of agile methodologies: Towards explaining agile software development",
+    "authors": [
+     "Torgeir Dings\u00f8yr",
+     "Sridhar Nerur",
+     "VenuGopal Balijepally",
+     "Nils Brede Moe"
+    ],
+    "venue": "Journal of Systems and Software",
+    "volume": "85",
+    "issue": "6",
+    "page": "1213-1221",
+    "year": 2012,
+    "type": "editorial"
+   },
+   {
+    "doi": "10.1109/tse.2021.3099532",
+    "title": "What Makes Agile Software Development Agile?",
+    "authors": [
+     "Marco Kuhrmann",
+     "Paolo Tell",
+     "Regina Hebig",
+     "Jil Kl\u00fcnder",
+     "J\u00fcrgen M\u00fcnch",
+     "Oliver Linssen",
+     "Dietmar Pfahl",
+     "Michael Felderer",
+     "Christian R. Prause",
+     "Stephen G. MacDonell",
+     "Joyce Nakatumba Nabende",
+     "David Raffo",
+     "Sarah Beecham",
+     "Eray T\u00fcz\u00fcn",
+     "Gustavo L\u00f3pez",
+     "Nicol\u00e1s Pa\u00e9z",
+     "Diego Fontdevila",
+     "Sherlock A. Licorish",
+     "Steffen K\u00fcpper",
+     "G\u00fcnther Ruhe",
+     "Eric Knauss",
+     "\u00d6zden \u00d6zcan\u2010Top",
+     "Paul M. Clarke",
+     "Fergal McCaffery",
+     "Marcela Genero",
+     "Aurora Vizca\u00edno",
+     "Mario G. Piattini",
+     "Marcos Kalinowski",
+     "Tayana Uch\u00f4a Conte",
+     "Rafael Prikladnicki",
+     "Stephan Krusche",
+     "Ahmet Co\u015fkun\u00e7ay",
+     "Ezequiel Scott",
+     "Fabio Calefato",
+     "Svetlana Pimonova",
+     "Rolf-Helge Pfeiffer",
+     "Ulrik Pagh Schultz",
+     "Rogardt Heldal",
+     "Masud Fazal-Baqaie",
+     "Craig Anslow",
+     "Maleknaz Nayebi",
+     "Kurt A. Schneider",
+     "Stefan Sauer",
+     "Dietmar Winkler",
+     "Stefan Biffl",
+     "Mar\u00eda Cecilia Bastarrica",
+     "Ita Richardson"
+    ],
+    "venue": "IEEE Transactions on Software Engineering",
+    "volume": "48",
+    "issue": "9",
+    "page": "3523-3539",
+    "year": 2021,
+    "type": "article"
+   },
+   {
+    "doi": "10.4236/jcc.2017.55007",
+    "title": "Agile Software Development Methodologies: Survey of Surveys",
+    "authors": [
+     "Malek Al\u2010Zewairi",
+     "Mariam M. Biltawi",
+     "Wael Etaiwi",
+     "Adnan Shaout"
+    ],
+    "venue": "Journal of Computer and Communications",
+    "volume": "05",
+    "issue": "05",
+    "page": "74-97",
+    "year": 2017,
+    "type": "article"
+   }
+  ],
+  "Hoda Salleh Grundy The rise and evolution of agile software development": [
+   {
+    "doi": "10.1016/j.infsof.2022.106959",
+    "title": "The journey to technical excellence in agile software development",
+    "authors": [
+     "Adam Alami",
+     "Oliver Krancher",
+     "Maria Paasivaara"
+    ],
+    "venue": "Information and Software Technology",
+    "volume": "150",
+    "issue": null,
+    "page": "106959-106959",
+    "year": 2022,
+    "type": "article"
+   },
+   {
+    "doi": "10.1109/ms.2018.2884884",
+    "title": "Agile Development at Scale: The Next Frontier",
+    "authors": [
+     "Torgeir Dings\u00f8yr",
+     "Davide Falessi",
+     "Ken Power"
+    ],
+    "venue": "IEEE Software",
+    "volume": "36",
+    "issue": "2",
+    "page": "30-38",
+    "year": 2019,
+    "type": "article"
+   },
+   {
+    "doi": "10.3390/app12199462",
+    "title": "Agile Software Development in Healthcare: A Synthetic Scoping Review",
+    "authors": [
+     "Peter Kokol"
+    ],
+    "venue": "Applied Sciences",
+    "volume": "12",
+    "issue": "19",
+    "page": "9462",
+    "year": 2022,
+    "type": "article"
+   }
+  ],
+  "Usman Mendes Weidt Britto Effort estimation in agile software development a systematic literature review": [
+   {
+    "doi": "10.25103/jestr.104.08",
+    "title": "A Systematic Review on Software Cost Estimation in Agile Software Development",
+    "authors": [
+     "Saurabh Bilgaiyan",
+     "Santwana Sagnika",
+     "Samaresh Mishra",
+     "Madhabananda Das"
+    ],
+    "venue": "Journal of Engineering Science and Technology Review",
+    "volume": "10",
+    "issue": "4",
+    "page": "51-64",
+    "year": 2017,
+    "type": "review"
+   },
+   {
+    "doi": "10.1145/3663365",
+    "title": "A Systematic Literature Review on Reasons and Approaches for Accurate Effort Estimations in Agile",
+    "authors": [
+     "Jirat Pasuksmit",
+     "Patanamon Thongtanunam",
+     "Shanika A. Karunasekera"
+    ],
+    "venue": "ACM Computing Surveys",
+    "volume": "56",
+    "issue": "11",
+    "page": "1-37",
+    "year": 2024,
+    "type": "review"
+   },
+   {
+    "doi": "10.17981/ingecuc.19.1.2023.03",
+    "title": "Effort Estimation in Agile Software Development: A Systematic Map Study",
+    "authors": [
+     "Camilo Andr\u00e9s Pi\u00f1eros Rodr\u00edguez",
+     "Luz Marina Sierra Mart\u00ednez",
+     "Diego Hern\u00e1n Peluffo-Ord\u00f3\u00f1ez",
+     "Jimena Adriana Timan\u00e1 Pe\u00f1a"
+    ],
+    "venue": "Inge CUC",
+    "volume": "19",
+    "issue": "1",
+    "page": "22-36",
+    "year": 2023,
+    "type": "article"
+   }
+  ],
+  "Porru Murgia Demeyer Marchesi Tonelli Estimating story points from issue reports": [
+   {
+    "doi": "10.37190/e-inf230104",
+    "title": "Story Point Estimation Using Issue Reports With Deep Attention Neural Network",
+    "authors": [
+     "Haithem Kassem",
+     "Khaled Mahar",
+     "Amani Anwar Saad"
+    ],
+    "venue": "e-Informatica Software Engineering Journal",
+    "volume": "17",
+    "issue": "1",
+    "page": "230104-230104",
+    "year": 2023,
+    "type": "article"
+   },
+   {
+    "doi": "10.1109/saner53432.2022.00101",
+    "title": "Investigating the Effectiveness of Clustering for Story Point Estimation",
+    "authors": [
+     "Vali Tawosi",
+     "Afnan A. Al-Subaihin",
+     "Federica Sarro"
+    ],
+    "venue": "IEEE International Conference on Software Analysis, Evolution and Reengineering (SANER)",
+    "volume": null,
+    "issue": null,
+    "page": "827-838",
+    "year": 2022,
+    "type": "conference-paper"
+   },
+   {
+    "doi": "10.5753/sbes.2025.11121",
+    "title": "Effort Estimation in Story Points from User Stories with Large Language Models",
+    "authors": [
+     "Giseldo da Silva Neo",
+     "Jos\u00e9 Ant\u00e3o Beltr\u00e3o Moura",
+     "Alana Viana Borges da Silva Neo",
+     "Olival De Gusm\u00e3o Freitas J\u00fanior"
+    ],
+    "venue": "Simp\u00f3sio Brasileiro de Engenharia de Software (SBES)",
+    "volume": null,
+    "issue": null,
+    "page": "720-726",
+    "year": 2025,
+    "type": "conference-paper"
+   }
+  ],
+  "Fu Tantithamthavorn GPT2SP a transformer-based agile story point estimation approach": [
+   {
+    "doi": "10.1109/saner60148.2024.00111",
+    "title": "Agile Effort Estimation: Have We Solved the Problem Yet? Insights From the Replication of the GPT2SP Study",
+    "authors": [
+     "Vali Tawosi",
+     "Rebecca Moussa",
+     "Federica Sarro"
+    ],
+    "venue": "IEEE International Conference on Software Analysis, Evolution and Reengineering (SANER)",
+    "volume": null,
+    "issue": null,
+    "page": "1034-1041",
+    "year": 2024,
+    "type": "conference-paper"
+   },
+   {
+    "doi": "10.48550/arxiv.2209.00437",
+    "title": "Agile Effort Estimation: Have We Solved the Problem Yet? Insights From A Second Replication Study (GPT2SP Replication Report)",
+    "authors": [
+     "Vali Tawosi",
+     "Rebecca Moussa",
+     "Federica Sarro"
+    ],
+    "venue": "arXiv",
+    "volume": null,
+    "issue": null,
+    "page": "",
+    "year": 2022,
+    "type": "preprint"
+   },
+   {
+    "doi": "10.1016/j.nlp.2025.100189",
+    "title": "Llama3SP: A resource-Efficient large language model for agile story point estimation",
+    "authors": [
+     "Juan Camilo Sep\u00falveda Montoya",
+     "Nicole Tatiana R\u00edos",
+     "Jos\u00e9 A Jaramillo Villegas"
+    ],
+    "venue": "Natural Language Processing Journal",
+    "volume": "13",
+    "issue": null,
+    "page": "100189-100189",
+    "year": 2025,
+    "type": "article"
+   }
+  ],
+  "Choetkiertikul Dam Tran Pham Ghose Menzies A deep learning model for estimating story points": [
+   {
+    "doi": "10.1371/journal.pone.0353348",
+    "title": "A hybrid deep learning model for user story effort estimation",
+    "authors": [
+     "Saadia Malik",
+     "Muhammad Hamid",
+     "Muhammad Saleem"
+    ],
+    "venue": "PLoS ONE",
+    "volume": "21",
+    "issue": "7",
+    "page": "e0353348-e0353348",
+    "year": 2026,
+    "type": "article"
+   },
+   {
+    "doi": "10.3390/app14167305",
+    "title": "Enhancing Agile Story Point Estimation: Integrating Deep Learning, Machine Learning, and Natural Language Processing with SBERT and Gradient Boosted Trees",
+    "authors": [
+     "Burcu Yal\u00e7\u0131ner",
+     "K\u0131van\u00e7 Din\u00e7er",
+     "Adil G\u00fcrsel Kara\u00e7or",
+     "Mehmet \u00d6nder Efe"
+    ],
+    "venue": "Applied Sciences",
+    "volume": "14",
+    "issue": "16",
+    "page": "7305",
+    "year": 2024,
+    "type": "article"
+   },
+   {
+    "doi": "10.1145/3505243",
+    "title": "A Survey on Deep Learning for Software Engineering",
+    "authors": [
+     "Yanming Yang",
+     "Xin Xia",
+     "David Lo",
+     "John Grundy"
+    ],
+    "venue": "ACM Computing Surveys",
+    "volume": "54",
+    "issue": "10s",
+    "page": "1-73",
+    "year": 2022,
+    "type": "article"
+   }
+  ],
+  "Choetkiertikul Dam Tran Ghose Grundy Predicting the delay of issues with due dates in software projects": [
+   {
+    "doi": "10.1145/3611643.3616328",
+    "title": "Dynamic Prediction of Delays in Software Projects using Delay Patterns and Bayesian Modeling",
+    "authors": [
+     "Elvan Kula",
+     "Eric Greuter",
+     "Arie van Deursen",
+     "Georgios Gousios"
+    ],
+    "venue": "ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE)",
+    "volume": null,
+    "issue": null,
+    "page": "1012-1023",
+    "year": 2023,
+    "type": "conference-paper"
+   },
+   {
+    "doi": "10.3897/jucs.161668",
+    "title": "Predictive Modeling for Software Project Management - A Case Study of TensorFlow",
+    "authors": [
+     "Dung Hai Dinh",
+     "Quan Nguyen Minh Tran",
+     "Quang Huan Dong",
+     "Nicole Ondrusch"
+    ],
+    "venue": "JUCS - Journal of Universal Computer Science",
+    "volume": "32",
+    "issue": "7",
+    "page": "985-1015",
+    "year": 2026,
+    "type": "article"
+   },
+   {
+    "doi": "",
+    "title": "A Bibliometric Survey on the Reliable Software Delivery Using Predictive Analysis",
+    "authors": [
+     "Jalaj Pachouly",
+     "Swati N. Ahirrao",
+     "Ketan V. Kotecha"
+    ],
+    "venue": "San Jos\u00e9 State University ScholarWorks (San Jose State University)",
+    "volume": null,
+    "issue": null,
+    "page": "",
+    "year": 2020,
+    "type": "article"
+   }
+  ],
+  "Ortu Destefanis Adams Murgia Marchesi Tonelli The JIRA repository dataset understanding social aspects of software development": [
+   {
+    "doi": "10.1145/3524842.3528486",
+    "title": "An alternative issue tracking dataset of public Jira repositories",
+    "authors": [
+     "Lloyd Montgomery",
+     "Clara Marie L\u00fcders",
+     "Walid Maalej"
+    ],
+    "venue": "International Conference on Mining Software Repositories (MSR)",
+    "volume": null,
+    "issue": null,
+    "page": "73-77",
+    "year": 2022,
+    "type": "conference-paper"
+   },
+   {
+    "doi": "10.1145/2901739.2903505",
+    "title": "The emotional side of software developers in JIRA",
+    "authors": [
+     "Marco Ortu",
+     "Alessandro Murgia",
+     "Giuseppe Destefanis",
+     "Parastou Tourani",
+     "Roberto Tonelli",
+     "Michele Marchesi",
+     "Bram Adams"
+    ],
+    "venue": "International Conference on Mining Software Repositories (MSR)",
+    "volume": null,
+    "issue": null,
+    "page": "480-483",
+    "year": 2016,
+    "type": "conference-paper"
+   },
+   {
+    "doi": "10.5281/zenodo.23973318",
+    "title": "Going in Circles: Rework, Deviation and Delay in JIRA Software Development Workflows",
+    "authors": [
+     "Abishkar K C",
+     "Ahmad Alelaimat"
+    ],
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "volume": null,
+    "issue": null,
+    "page": "",
+    "year": 2026,
+    "type": "preprint"
+   }
+  ],
+  "Montgomery Luders Maalej An alternative issue tracking dataset of public Jira repositories": [
+   {
+    "doi": "10.5281/zenodo.5882881",
+    "title": "The Public Jira Dataset",
+    "authors": [
+     "Lloyd Montgomery",
+     "Clara Marie L\u00fcders",
+     "Walid Maalej"
+    ],
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "volume": null,
+    "issue": null,
+    "page": "",
+    "year": 2022,
+    "type": "dataset"
+   },
+   {
+    "doi": "10.1109/icsme58846.2023.00055",
+    "title": "Process Mining from Jira Issues at a Large Company",
+    "authors": [
+     "Bavo Coremans",
+     "A Klomp",
+     "Satrio Adi Rukmono",
+     "Jacob Kr\u00fcger",
+     "Dirk Fahland",
+     "Michel R. V. Chaudron"
+    ],
+    "venue": "IEEE International Conference on Software Maintenance (ICSM)",
+    "volume": null,
+    "issue": null,
+    "page": "425-435",
+    "year": 2023,
+    "type": "conference-paper"
+   },
+   {
+    "doi": "10.5281/zenodo.23973318",
+    "title": "Going in Circles: Rework, Deviation and Delay in JIRA Software Development Workflows",
+    "authors": [
+     "Abishkar K C",
+     "Ahmad Alelaimat"
+    ],
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "volume": null,
+    "issue": null,
+    "page": "",
+    "year": 2026,
+    "type": "preprint"
+   }
+  ],
+  "Jiarpakdee Tantithamthavorn Dam Grundy An empirical study of model-agnostic techniques for defect prediction models": [
+   {
+    "doi": "10.1109/tse.2020.3023177",
+    "title": "Predicting Defective Lines Using a Model-Agnostic Technique",
+    "authors": [
+     "Supatsara Wattanakriengkrai",
+     "Patanamon Thongtanunam",
+     "Chakkrit Kla Tantithamthavorn",
+     "Hideaki Hata",
+     "Kenichi Matsumoto"
+    ],
+    "venue": "IEEE Transactions on Software Engineering",
+    "volume": "48",
+    "issue": "5",
+    "page": "1480-1496",
+    "year": 2020,
+    "type": "article"
+   },
+   {
+    "doi": "10.1109/msr52588.2021.00055",
+    "title": "Practitioners\u2019 Perceptions of the Goals and Visual Explanations of Defect Prediction Models",
+    "authors": [
+     "Jirayus Jiarpakdee",
+     "Chakkrit Kla Tantithamthavorn",
+     "John Grundy"
+    ],
+    "venue": "International Conference on Mining Software Repositories (MSR)",
+    "volume": null,
+    "issue": null,
+    "page": "432-443",
+    "year": 2021,
+    "type": "conference-paper"
+   },
+   {
+    "doi": "10.48550/arxiv.2111.10901",
+    "title": "Explainable Software Defect Prediction: Are We There Yet?",
+    "authors": [
+     "Jiho Shin",
+     "Reem Aleithan",
+     "Jaechang Nam",
+     "Junjie Wang",
+     "Song Wang"
+    ],
+    "venue": "arXiv",
+    "volume": null,
+    "issue": null,
+    "page": "",
+    "year": 2021,
+    "type": "preprint"
+   }
+  ],
+  "Steyerberg Vickers Cook Gerds Gonen Obuchowski Pencina Kattan Assessing the performance of prediction models a framework for traditional and novel measures": [
+   {
+    "doi": "10.1016/j.urology.2010.06.019",
+    "title": "Everything You Always Wanted to Know About Evaluating Prediction Models (But Were Too Afraid to Ask)",
+    "authors": [
+     "Andrew Julian Vickers",
+     "Angel M. Cronin"
+    ],
+    "venue": "Urology",
+    "volume": "76",
+    "issue": "6",
+    "page": "1298-1301",
+    "year": 2010,
+    "type": "article"
+   },
+   {
+    "doi": "10.1101/743138",
+    "title": "Beyond accuracy: Measures for assessing machine learning models, pitfalls and guidelines",
+    "authors": [
+     "Richard Dinga",
+     "Brenda W.J.H. Penninx",
+     "Dick J. Veltman",
+     "Lianne Schmaal",
+     "Andr\u00e9 F. Marquand"
+    ],
+    "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+    "volume": null,
+    "issue": null,
+    "page": "",
+    "year": 2019,
+    "type": "preprint"
+   },
+   {
+    "doi": "10.1186/s12874-022-01801-8",
+    "title": "Methodological guidance for the evaluation and updating of clinical prediction models: a systematic review",
+    "authors": [
+     "Mary Ann E. Binuya",
+     "Ellen G. Engelhardt",
+     "Winnie Schats",
+     "Marjanka K. Schmidt",
+     "Ewout Willem Steyerberg"
+    ],
+    "venue": "BMC Medical Research Methodology",
+    "volume": "22",
+    "issue": "1",
+    "page": "316-316",
+    "year": 2022,
+    "type": "review"
+   }
+  ],
+  "Brier Verification of forecasts expressed in terms of probability": [
+   {
+    "doi": "10.1175/waf1034.1",
+    "title": "Comparing Probabilistic Forecasting Systems with the Brier Score",
+    "authors": [
+     "Christopher A. T. Ferro"
+    ],
+    "venue": "Weather and Forecasting",
+    "volume": "22",
+    "issue": "5",
+    "page": "1076-1088",
+    "year": 2007,
+    "type": "article"
+   },
+   {
+    "doi": "10.1175/1520-0434(2000)015<0080:vocpf>2.0.co;2",
+    "title": "Verification of Categorical Probability Forecasts",
+    "authors": [
+     "Huqiang Zhang",
+     "T. Casey"
+    ],
+    "venue": "Weather and Forecasting",
+    "volume": "15",
+    "issue": "1",
+    "page": "80-89",
+    "year": 2000,
+    "type": "article"
+   },
+   {
+    "doi": "10.1017/s1350482702003043",
+    "title": "Decision\u2010making from probability forecasts based on forecast value",
+    "authors": [
+     "Kenneth R. Mylne"
+    ],
+    "venue": "Meteorological Applications",
+    "volume": "9",
+    "issue": "3",
+    "page": "307-315",
+    "year": 2002,
+    "type": "article"
+   }
+  ],
+  "Saito Rehmsmeier The precision-recall plot is more informative than the ROC plot when evaluating binary classifiers on imbalanced datasets": [
+   {
+    "doi": "10.5281/zenodo.21853657",
+    "title": "Saito & Rehmsmeier (2015), PLOS ONE: article and Supporting Information as PDF",
+    "authors": [
+     "Takaya Saito"
+    ],
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "volume": null,
+    "issue": null,
+    "page": "",
+    "year": 2015,
+    "type": "article"
+   },
+   {
+    "doi": "10.1093/bioinformatics/btw570",
+    "title": "Precrec: fast and accurate precision\u2013recall and ROC curve calculations in R",
+    "authors": [
+     "Takaya Saito",
+     "Marc Rehmsmeier"
+    ],
+    "venue": "Bioinformatics",
+    "volume": "33",
+    "issue": "1",
+    "page": "145-147",
+    "year": 2016,
+    "type": "article"
+   },
+   {
+    "doi": "10.1177/1536867x20909693",
+    "title": "When to consult precision-recall curves",
+    "authors": [
+     "Jonathan A. Cook",
+     "Vikram Ramadas"
+    ],
+    "venue": "The Stata Journal Promoting communications on statistics and Stata",
+    "volume": "20",
+    "issue": "1",
+    "page": "131-148",
+    "year": 2020,
+    "type": "article"
+   }
+  ],
+  "Pedregosa Scikit-learn machine learning in Python": [
+   {
+    "doi": "10.3389/fninf.2014.00014",
+    "title": "Machine learning for neuroimaging with scikit-learn",
+    "authors": [
+     "Alexandre Abraham",
+     "Fabi\u00e1n Pedregosa",
+     "Michael Eickenberg",
+     "Philippe Gervais",
+     "Andreas Mueller",
+     "Jean Kossaifi",
+     "Alexandre Gramfort",
+     "Bertrand Thirion",
+     "Gael P. Varoquaux"
+    ],
+    "venue": "Frontiers in Neuroinformatics",
+    "volume": "8",
+    "issue": null,
+    "page": "14-14",
+    "year": 2014,
+    "type": "article"
+   },
+   {
+    "doi": "10.48550/arxiv.1309.0238",
+    "title": "API design for machine learning software: experiences from the scikit-learn project",
+    "authors": [
+     "Lars Buitinck",
+     "Gilles Louppe",
+     "Mathieu Blondel",
+     "Fabi\u00e1n Pedregosa",
+     "Andreas Mueller",
+     "Olivier Grisel",
+     "Vlad Niculae",
+     "Peter Prettenhofer",
+     "Alexandre Gramfort",
+     "Jaques Grobler",
+     "Robert Layton",
+     "Jake Vanderplas",
+     "Arnaud Joly",
+     "Brian Holt",
+     "Gael P. Varoquaux"
+    ],
+    "venue": "arXiv",
+    "volume": null,
+    "issue": null,
+    "page": "",
+    "year": 2013,
+    "type": "preprint"
+   },
+   {
+    "doi": "",
+    "title": "Scikit-Learn: Machine Learning in the Python ecosystem",
+    "authors": [
+     "Gilles Louppe",
+     "Gael P. Varoquaux"
+    ],
+    "venue": "ORBi (University of Li\u00e8ge)",
+    "volume": null,
+    "issue": null,
+    "page": "",
+    "year": 2013,
+    "type": "conference-paper"
+   }
+  ],
+  "Lundberg Lee A unified approach to interpreting model predictions": [
+   {
+    "doi": "10.48550/arxiv.2009.07896",
+    "title": "Captum: A unified and generic model interpretability library for PyTorch",
+    "authors": [
+     "Narine Kokhlikyan",
+     "Vivek Miglani",
+     "Miguel Martin",
+     "Edward Wang",
+     "Bilal Alsallakh",
+     "Jonathan F. Reynolds",
+     "Alexander Melnikov",
+     "Natalia Kliushkina",
+     "Carlos L. Araya",
+     "Siqi Yan",
+     "Orion Reblitz-Richardson"
+    ],
+    "venue": "arXiv",
+    "volume": null,
+    "issue": null,
+    "page": "",
+    "year": 2020,
+    "type": "preprint"
+   },
+   {
+    "doi": "10.48550/arxiv.2010.14592",
+    "title": "Shapley Flow: A Graph-based Approach to Interpreting Model Predictions",
+    "authors": [
+     "Jiaxuan Wang",
+     "Jenna Wiens",
+     "Scott Lundberg"
+    ],
+    "venue": "International Conference on Artificial Intelligence and Statistics",
+    "volume": null,
+    "issue": null,
+    "page": "721-729",
+    "year": 2021,
+    "type": "conference-paper"
+   },
+   {
+    "doi": "10.1002/widm.1379",
+    "title": "Interpretability of machine learning\u2010based prediction models in healthcare",
+    "authors": [
+     "Gregor \u0160tiglic",
+     "Primo\u017e Kocbek",
+     "Nino Fija\u010dko",
+     "Marinka \u017ditnik",
+     "Katrien Verbert",
+     "Leona Cilar"
+    ],
+    "venue": "Wiley Interdisciplinary Reviews Data Mining and Knowledge Discovery",
+    "volume": "10",
+    "issue": "5",
+    "page": "e1379",
+    "year": 2020,
+    "type": "article"
+   }
+  ],
+  "Aranda Venolia The secret life of bugs going past the errors and omissions in software repositories": [
+   {
+    "doi": "10.1007/s10664-019-09781-y",
+    "title": "How bugs are born: a model to identify how bugs are introduced in software components",
+    "authors": [
+     "Gema Rodr\u00edguez-P\u00e9rez",
+     "Greg\u00f3rio Robles",
+     "Alexander Serebrenik",
+     "Andy Zaidman",
+     "Daniel M. Germ\u00e1n",
+     "Jesus M. Gonzalez-Barahona"
+    ],
+    "venue": "Empirical Software Engineering",
+    "volume": "25",
+    "issue": "2",
+    "page": "1294-1340",
+    "year": 2020,
+    "type": "article"
+   },
+   {
+    "doi": "10.48550/arxiv.2012.08053",
+    "title": "A Quantitative Study of Security Bug Fixes of GitHub Repositories",
+    "authors": [
+     "Daito Nakano",
+     "Mingyang Yin",
+     "Ryosuke Sato",
+     "Abram Hindle",
+     "Yasutaka Kamei",
+     "Naoyasu Ubayashi"
+    ],
+    "venue": "arXiv",
+    "volume": null,
+    "issue": null,
+    "page": "",
+    "year": 2020,
+    "type": "preprint"
+   },
+   {
+    "doi": "10.1016/j.jss.2019.03.002",
+    "title": "Not all bugs are the same: Understanding, characterizing, and classifying bug types",
+    "authors": [
+     "Gemma Catolino",
+     "Fabio Palomba",
+     "Andy Zaidman",
+     "Filomena Ferrucci"
+    ],
+    "venue": "Journal of Systems and Software",
+    "volume": "152",
+    "issue": null,
+    "page": "165-181",
+    "year": 2019,
+    "type": "article"
+   }
+  ],
+  "Bird Rigby Barr Hamilton German Devanbu The promises and perils of mining git": [
+   {
+    "doi": "10.1145/3793302.3793375",
+    "title": "Promises, Perils, and (Timely) Heuristics for Mining Coding Agent Activity",
+    "authors": [
+     "Romain Robbes",
+     "Th\u00e9o Matricon",
+     "Thomas Degueule",
+     "Andr\u00e9 Hora",
+     "Stefano Zacchiroli"
+    ],
+    "venue": "International Conference on Mining Software Repositories (MSR)",
+    "volume": null,
+    "issue": null,
+    "page": "496-507",
+    "year": 2026,
+    "type": "conference-paper"
+   },
+   {
+    "doi": "",
+    "title": "Mining Git Repositories : An introduction to repository mining",
+    "authors": [
+     "Emil Carlsson"
+    ],
+    "venue": "DiVA (Linnaeus University)",
+    "volume": null,
+    "issue": null,
+    "page": "",
+    "year": 2013,
+    "type": "dissertation"
+   },
+   {
+    "doi": "10.1145/3524842.3528503",
+    "title": "Tooling for time- and space-efficient git repository mining",
+    "authors": [
+     "Fabian Heseding",
+     "Willy Scheibel",
+     "J\u00fcrgen D\u00f6llner"
+    ],
+    "venue": "International Conference on Mining Software Repositories (MSR)",
+    "volume": null,
+    "issue": null,
+    "page": "413-417",
+    "year": 2022,
+    "type": "conference-paper"
+   }
+  ],
+  "Tan Tan Dara Mayeux Online defect prediction for imbalanced data": [
+   {
+    "doi": "10.1109/icse.2019.00076",
+    "title": "Class Imbalance Evolution and Verification Latency in Just-in-Time Software Defect Prediction",
+    "authors": [
+     "George Gomes Cabral",
+     "Leandro Lei Minku",
+     "Emad Shihab",
+     "Suhaib Mujahid"
+    ],
+    "venue": "ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)",
+    "volume": null,
+    "issue": null,
+    "page": "666-676",
+    "year": 2019,
+    "type": "conference-paper"
+   },
+   {
+    "doi": "10.1145/3180155.3180197",
+    "title": "Is \"better data\" better than \"better data miners\"? on the benefits of tuning SMOTE for defect prediction",
+    "authors": [
+     "Amritanshu Agrawal",
+     "Tim Menzies"
+    ],
+    "venue": "ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)",
+    "volume": null,
+    "issue": null,
+    "page": "1050-1061",
+    "year": 2018,
+    "type": "conference-paper"
+   },
+   {
+    "doi": "10.1007/s00500-021-06096-3",
+    "title": "An empirical study toward dealing with noise and class imbalance issues in software defect prediction",
+    "authors": [
+     "Sushant Kumar Pandey",
+     "Anil Kumar Tripathi"
+    ],
+    "venue": "Soft Computing",
+    "volume": "25",
+    "issue": "21",
+    "page": "13465-13492",
+    "year": 2021,
+    "type": "article"
+   }
+  ],
+  "Jimenez Rwemalika Papadakis Sarro Le Traon Harman The importance of accounting for real-world labelling when predicting software vulnerabilities": [
+   {
+    "doi": "10.1145/3338906.3338941",
+    "title": "The importance of accounting for real-world labelling when predicting software vulnerabilities",
+    "authors": [
+     "Matthieu Jimenez",
+     "Renaud Rwemalika",
+     "Mike Papadakis",
+     "Federica Sarro",
+     "Yves Le Traon",
+     "Mark Harman"
+    ],
+    "venue": "ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE)",
+    "volume": null,
+    "issue": null,
+    "page": "695-705",
+    "year": 2019,
+    "type": "conference-paper"
+   },
+   {
+    "doi": "10.1109/icse48619.2023.00022",
+    "title": "Data Quality for Software Vulnerability Datasets",
+    "authors": [
+     "Roland Croft",
+     "M. Ali Babar",
+     "M. Mehdi Kholoosi"
+    ],
+    "venue": "ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)",
+    "volume": null,
+    "issue": null,
+    "page": "121-133",
+    "year": 2023,
+    "type": "conference-paper"
+   },
+   {
+    "doi": "",
+    "title": "An Empirical Study on the Performance of Vulnerability Prediction Models Evaluated Applying Real-world Labelling",
+    "authors": [
+     "Giulia Sellitto",
+     "Alexandra Sheykina",
+     "Fabio Palomba",
+     "Andrea De Lucia"
+    ],
+    "venue": "CEUR Workshop Proceedings",
+    "volume": "3543",
+    "issue": null,
+    "page": "1-20",
+    "year": 2023,
+    "type": "conference-paper"
+   }
+  ],
+  "Moe Dingsoyr Dyba A teamwork model for understanding an agile team a case study of a Scrum project": [
+   {
+    "doi": "10.1016/j.infsof.2009.11.004",
+    "title": "A teamwork model for understanding an agile team: A case study of a Scrum project",
+    "authors": [
+     "Nils Brede Moe",
+     "Torgeir Dings\u00f8yr",
+     "Tore Dyb\u00e5"
+    ],
+    "venue": "Information and Software Technology",
+    "volume": "52",
+    "issue": "5",
+    "page": "480-491",
+    "year": 2009,
+    "type": "article"
+   },
+   {
+    "doi": "10.1016/j.jss.2016.09.028",
+    "title": "Teamwork quality and project success in software development: A survey of agile development teams",
+    "authors": [
+     "Yngve Lindsj\u00f8rn",
+     "Dag I. K. Sj\u00f8berg",
+     "Torgeir Dings\u00f8yr",
+     "Gunnar Rye Bergersen",
+     "Tore Dyb\u00e5"
+    ],
+    "venue": "Journal of Systems and Software",
+    "volume": "122",
+    "issue": null,
+    "page": "274-286",
+    "year": 2016,
+    "type": "article"
+   },
+   {
+    "doi": "10.1007/s10664-021-10115-0",
+    "title": "A teamwork effectiveness model for agile software development",
+    "authors": [
+     "Diane E. Strode",
+     "Torgeir Dings\u00f8yr",
+     "Yngve Lindsj\u00f8rn"
+    ],
+    "venue": "Empirical Software Engineering",
+    "volume": "27",
+    "issue": "2",
+    "page": "56",
+    "year": 2022,
+    "type": "article"
+   }
+  ],
+  "Heikkila Paasivaara Lassenius Damian Engblom Managing the requirements flow from strategy to release in large-scale agile development": [
+   {
+    "doi": "10.1007/s10664-016-9491-z",
+    "title": "Managing the requirements flow from strategy to release in large-scale agile development: a case study at Ericsson",
+    "authors": [
+     "Ville T. Heikkil\u00e4",
+     "Maria Paasivaara",
+     "Casper Lassenius",
+     "Daniela Damian",
+     "Christian Engblom"
+    ],
+    "venue": "Empirical Software Engineering",
+    "volume": "22",
+    "issue": "6",
+    "page": "2892-2936",
+    "year": 2017,
+    "type": "article"
+   },
+   {
+    "doi": "10.1016/j.jss.2020.110851",
+    "title": "Requirements engineering challenges and practices in large-scale agile system development",
+    "authors": [
+     "Rashidah Kasauli",
+     "Eric Knauss",
+     "Jennifer Horkoff",
+     "Grischa Liebel",
+     "Francisco Gomes de Oliveira Neto"
+    ],
+    "venue": "Journal of Systems and Software",
+    "volume": "172",
+    "issue": null,
+    "page": "110851-110851",
+    "year": 2020,
+    "type": "article"
+   },
+   {
+    "doi": "10.1109/re.2018.00073",
+    "title": "T-Reqs: Tool Support for Managing Requirements in Large-Scale Agile System Development",
+    "authors": [
+     "Eric Knauss",
+     "Grischa Liebel",
+     "Jennifer Horkoff",
+     "Rebekka Wohlrab",
+     "Rashidah Kasauli",
+     "Filip Lange",
+     "Pierre Gildert"
+    ],
+    "venue": "IEEE International Requirements Engineering Conference (RE)",
+    "volume": null,
+    "issue": null,
+    "page": "502-503",
+    "year": 2018,
+    "type": "conference-paper"
+   }
+  ],
+  "Riley Snell Ensor Burke Harrell Moons Collins Minimum sample size for developing a multivariable prediction model": [
+   {
+    "doi": "10.1002/sim.7992",
+    "title": "Minimum sample size for developing a multivariable prediction model: PART II \u2010 binary and time\u2010to\u2010event outcomes",
+    "authors": [
+     "Richard D Riley",
+     "Kym I E Snell",
+     "Joie Ensor",
+     "Danielle L. Burke",
+     "Frank E. Harrell",
+     "Karel G.M. Moons",
+     "Gary S. Collins"
+    ],
+    "venue": "Statistics in Medicine",
+    "volume": "38",
+    "issue": "7",
+    "page": "1276-1296",
+    "year": 2018,
+    "type": "article"
+   },
+   {
+    "doi": "10.32614/cran.package.pmsampsize",
+    "title": "pmsampsize: Sample Size for Development of a Prediction Model",
+    "authors": [
+     "Joie Ensor"
+    ],
+    "venue": "",
+    "volume": null,
+    "issue": null,
+    "page": "",
+    "year": 2019,
+    "type": "dataset"
+   },
+   {
+    "doi": "10.1186/s12874-024-02268-5",
+    "title": "An evaluation of sample size requirements for developing risk prediction models with binary outcomes",
+    "authors": [
+     "Menelaos Pavlou",
+     "Gareth Ambler",
+     "Qu Chen",
+     "Shaun R. Seaman",
+     "Ian R. White",
+     "Rumana Omar"
+    ],
+    "venue": "BMC Medical Research Methodology",
+    "volume": "24",
+    "issue": "1",
+    "page": "146-146",
+    "year": 2024,
+    "type": "article"
+   }
+  ],
+  "Vickers Elkin Decision curve analysis a novel method for evaluating prediction models": [
+   {
+    "doi": "10.1186/1472-6947-8-53",
+    "title": "Extensions to decision curve analysis, a novel method for evaluating diagnostic tests, prediction models and molecular markers",
+    "authors": [
+     "Andrew Julian Vickers",
+     "Angel M. Cronin",
+     "Elena B. Elkin",
+     "Mithat G\u00f6nen"
+    ],
+    "venue": "BMC Medical Informatics and Decision Making",
+    "volume": "8",
+    "issue": "1",
+    "page": "53-53",
+    "year": 2008,
+    "type": "article"
+   },
+   {
+    "doi": "10.1186/1472-6947-10-51",
+    "title": "A regret theory approach to decision curve analysis: A novel method for eliciting decision makers' preferences and decision-making",
+    "authors": [
+     "Athanasios Tsalatsanis",
+     "Iztok Hozo",
+     "Andrew Julian Vickers",
+     "Benjamin Djulbegovi\u0107"
+    ],
+    "venue": "BMC Medical Informatics and Decision Making",
+    "volume": "10",
+    "issue": "1",
+    "page": "51-51",
+    "year": 2010,
+    "type": "article"
+   },
+   {
+    "doi": "10.21037/atm.2018.07.02",
+    "title": "Decision curve analysis: a technical note",
+    "authors": [
+     "Zhongheng Zhang",
+     "Valentin Rousson",
+     "Wen\u2010Chung Lee",
+     "Cyril Ferdynus",
+     "Mingyu Chen",
+     "Xin Qian",
+     "Yizhan Guo"
+    ],
+    "venue": "Annals of Translational Medicine",
+    "volume": "6",
+    "issue": "15",
+    "page": "308-308",
+    "year": 2018,
+    "type": "editorial"
+   }
+  ],
+  "Steyerberg Vergouwe Towards better clinical prediction models seven steps for development and an ABCD for validation": [
+   {
+    "doi": "10.1136/bmj-2023-074820",
+    "title": "Evaluation of clinical prediction models (part 2): how to undertake an external validation study",
+    "authors": [
+     "Richard D Riley",
+     "Lucinda Archer",
+     "Kym I E Snell",
+     "Joie Ensor",
+     "Paula Dhiman",
+     "Glen Philip Martin",
+     "Laura Jayne Bonnett",
+     "Gary S. Collins"
+    ],
+    "venue": "BMJ",
+    "volume": "384",
+    "issue": null,
+    "page": "e074820-e074820",
+    "year": 2024,
+    "type": "article"
+   },
+   {
+    "doi": "10.1002/sim.9025",
+    "title": "Minimum sample size for external validation of a clinical prediction model with a binary outcome",
+    "authors": [
+     "Richard D Riley",
+     "Thomas P. A. Debray",
+     "Gary S. Collins",
+     "Lucinda Archer",
+     "Joie Ensor",
+     "Maarten van Smeden",
+     "Kym I E Snell"
+    ],
+    "venue": "Statistics in Medicine",
+    "volume": "40",
+    "issue": "19",
+    "page": "4230-4251",
+    "year": 2021,
+    "type": "article"
+   },
+   {
+    "doi": "10.1016/j.jclinepi.2019.09.016",
+    "title": "Validation of clinical prediction models: what does the \u201ccalibration slope\u201d really measure?",
+    "authors": [
+     "Richard Stevens",
+     "Katrina Poppe"
+    ],
+    "venue": "Journal of Clinical Epidemiology",
+    "volume": "118",
+    "issue": null,
+    "page": "93-99",
+    "year": 2019,
+    "type": "article"
+   }
+  ],
+  "Shepperd Bowes Hall Researcher bias the use of machine learning in software defect prediction": [
+   {
+    "doi": "10.1109/tse.2014.2322358",
+    "title": "Researcher Bias: The Use of Machine Learning in Software Defect Prediction",
+    "authors": [
+     "Martin Shepperd",
+     "David Bowes",
+     "Tracy Hall"
+    ],
+    "venue": "IEEE Transactions on Software Engineering",
+    "volume": "40",
+    "issue": "6",
+    "page": "603-616",
+    "year": 2014,
+    "type": "article"
+   },
+   {
+    "doi": "10.1109/tse.2017.2731308",
+    "title": "Authors\u2019 Reply to \u201cComments on \u2018Researcher Bias: The Use of Machine Learning in Software Defect Prediction\u2019\u201d",
+    "authors": [
+     "Martin Shepperd",
+     "Tracy Hall",
+     "David Bowes"
+    ],
+    "venue": "IEEE Transactions on Software Engineering",
+    "volume": "44",
+    "issue": "11",
+    "page": "1129-1131",
+    "year": 2017,
+    "type": "article"
+   },
+   {
+    "doi": "10.1016/j.jss.2022.111537",
+    "title": "On the use of deep learning in software defect prediction",
+    "authors": [
+     "G\u00f6rkem Giray",
+     "Kwabena Ebo Bennin",
+     "\u00d6mer K\u00f6ksal",
+     "\u00d6nder Babur",
+     "Bedir Tekinerdo\u011fan"
+    ],
+    "venue": "Journal of Systems and Software",
+    "volume": "195",
+    "issue": null,
+    "page": "111537-111537",
+    "year": 2022,
+    "type": "article"
+   }
+  ],
+  "Menzies Shepperd Special issue on repeatable results in software engineering prediction": [
+   {
+    "doi": "10.1007/s10664-011-9193-5",
+    "title": "Special issue on repeatable results in software engineering prediction",
+    "authors": [
+     "Tim Menzies",
+     "Martin Shepperd"
+    ],
+    "venue": "Empirical Software Engineering",
+    "volume": "17",
+    "issue": "1-2",
+    "page": "1-17",
+    "year": 2012,
+    "type": "editorial"
+   },
+   {
+    "doi": "10.1016/j.jss.2022.111537",
+    "title": "On the use of deep learning in software defect prediction",
+    "authors": [
+     "G\u00f6rkem Giray",
+     "Kwabena Ebo Bennin",
+     "\u00d6mer K\u00f6ksal",
+     "\u00d6nder Babur",
+     "Bedir Tekinerdo\u011fan"
+    ],
+    "venue": "Journal of Systems and Software",
+    "volume": "195",
+    "issue": null,
+    "page": "111537-111537",
+    "year": 2022,
+    "type": "article"
+   },
+   {
+    "doi": "10.1109/tse.2018.2836442",
+    "title": "A Comprehensive Investigation of the Role of Imbalanced Learning for Software Defect Prediction",
+    "authors": [
+     "Qinbao Song",
+     "Yuchen Guo",
+     "Martin Shepperd"
+    ],
+    "venue": "IEEE Transactions on Software Engineering",
+    "volume": "45",
+    "issue": "12",
+    "page": "1253-1269",
+    "year": 2018,
+    "type": "article"
+   }
+  ],
+  "Sarro Petrozziello Harman Multi-objective software effort estimation": [
+   {
+    "doi": "10.1145/2884781.2884830",
+    "title": "Multi-objective software effort estimation",
+    "authors": [
+     "Federica Sarro",
+     "Alessio Petrozziello",
+     "Mark Harman"
+    ],
+    "venue": "ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)",
+    "volume": null,
+    "issue": null,
+    "page": "619-630",
+    "year": 2016,
+    "type": "conference-paper"
+   },
+   {
+    "doi": "10.1109/tse.2021.3083360",
+    "title": "Multi-Objective Software Effort Estimation: A Replication Study",
+    "authors": [
+     "Vali Tawosi",
+     "Federica Sarro",
+     "Alessio Petrozziello",
+     "Mark Harman"
+    ],
+    "venue": "IEEE Transactions on Software Engineering",
+    "volume": "48",
+    "issue": "8",
+    "page": "3185-3205",
+    "year": 2021,
+    "type": "article"
+   },
+   {
+    "doi": "10.1049/iet-sen.2018.5334",
+    "title": "Software development effort estimation: a systematic mapping study",
+    "authors": [
+     "Carlos Eduardo Carbonera",
+     "Kleinner Farias",
+     "Vin\u00edcius Bischoff"
+    ],
+    "venue": "IET Software",
+    "volume": "14",
+    "issue": "4",
+    "page": "328-344",
+    "year": 2020,
+    "type": "article"
+   }
+  ],
+  "Kocaguneli Menzies Keung On the value of ensemble effort estimation": [
+   {
+    "doi": "10.1016/j.infsof.2012.09.012",
+    "title": "Ensembles and locality: Insight on improving software effort estimation",
+    "authors": [
+     "Leandro Lei Minku",
+     "Xin Yao"
+    ],
+    "venue": "Information and Software Technology",
+    "volume": "55",
+    "issue": "8",
+    "page": "1512-1528",
+    "year": 2012,
+    "type": "article"
+   },
+   {
+    "doi": "10.1016/j.jss.2015.01.028",
+    "title": "An empirical evaluation of ensemble adjustment methods for analogy-based effort estimation",
+    "authors": [
+     "Mohammad Azzeh",
+     "Ali Bou Nassif",
+     "Leandro Lei Minku"
+    ],
+    "venue": "Journal of Systems and Software",
+    "volume": "103",
+    "issue": null,
+    "page": "36-52",
+    "year": 2015,
+    "type": "article"
+   },
+   {
+    "doi": "10.1109/access.2023.3256533",
+    "title": "Heterogeneous Ensemble Model to Optimize Software Effort Estimation Accuracy",
+    "authors": [
+     "Syed Sarmad Ali",
+     "Jian Ren",
+     "Kui Zhang",
+     "Ji Wu",
+     "Chao Liu"
+    ],
+    "venue": "IEEE Access",
+    "volume": "11",
+    "issue": null,
+    "page": "27759-27792",
+    "year": 2023,
+    "type": "article"
+   }
+  ]
+ }
+}

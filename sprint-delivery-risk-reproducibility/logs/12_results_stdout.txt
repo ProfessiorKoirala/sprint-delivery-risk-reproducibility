@@ -1,0 +1,319 @@
+/usr/local/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1269: PerfectSeparationWarning: Perfect separation or prediction detected, parameter may not be identified
+  return self._fit_irls(
+/usr/local/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1269: PerfectSeparationWarning: Perfect separation or prediction detected, parameter may not be identified
+  return self._fit_irls(
+/usr/local/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1269: PerfectSeparationWarning: Perfect separation or prediction detected, parameter may not be identified
+  return self._fit_irls(
+/usr/local/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1269: PerfectSeparationWarning: Perfect separation or prediction detected, parameter may not be identified
+  return self._fit_irls(
+/usr/local/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1269: PerfectSeparationWarning: Perfect separation or prediction detected, parameter may not be identified
+  return self._fit_irls(
+/usr/local/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1269: PerfectSeparationWarning: Perfect separation or prediction detected, parameter may not be identified
+  return self._fit_irls(
+/usr/local/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1269: PerfectSeparationWarning: Perfect separation or prediction detected, parameter may not be identified
+  return self._fit_irls(
+/usr/local/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1269: PerfectSeparationWarning: Perfect separation or prediction detected, parameter may not be identified
+  return self._fit_irls(
+/usr/local/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1269: PerfectSeparationWarning: Perfect separation or prediction detected, parameter may not be identified
+  return self._fit_irls(
+/usr/local/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1269: PerfectSeparationWarning: Perfect separation or prediction detected, parameter may not be identified
+  return self._fit_irls(
+/usr/local/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1269: PerfectSeparationWarning: Perfect separation or prediction detected, parameter may not be identified
+  return self._fit_irls(
+/usr/local/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1269: PerfectSeparationWarning: Perfect separation or prediction detected, parameter may not be identified
+  return self._fit_irls(
+/usr/local/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1269: PerfectSeparationWarning: Perfect separation or prediction detected, parameter may not be identified
+  return self._fit_irls(
+/usr/local/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1269: PerfectSeparationWarning: Perfect separation or prediction detected, parameter may not be identified
+  return self._fit_irls(
+/usr/local/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1269: PerfectSeparationWarning: Perfect separation or prediction detected, parameter may not be identified
+  return self._fit_irls(
+/usr/local/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1269: PerfectSeparationWarning: Perfect separation or prediction detected, parameter may not be identified
+  return self._fit_irls(
+/usr/local/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1269: PerfectSeparationWarning: Perfect separation or prediction detected, parameter may not be identified
+  return self._fit_irls(
+/usr/local/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1269: PerfectSeparationWarning: Perfect separation or prediction detected, parameter may not be identified
+  return self._fit_irls(
+research_project/code/12_results_generation.py:85: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  stab = pd.DataFrame({"mean_coef": CO.mean(1), "sd_coef": CO.std(1), "min": CO.min(1), "max": CO.max(1),
+research_project/code/12_results_generation.py:85: Pandas4Warning: Starting with pandas version 4.0 all arguments of std will be keyword-only.
+  stab = pd.DataFrame({"mean_coef": CO.mean(1), "sd_coef": CO.std(1), "min": CO.min(1), "max": CO.max(1),
+research_project/code/12_results_generation.py:85: Pandas4Warning: Starting with pandas version 4.0 all arguments of min will be keyword-only.
+  stab = pd.DataFrame({"mean_coef": CO.mean(1), "sd_coef": CO.std(1), "min": CO.min(1), "max": CO.max(1),
+research_project/code/12_results_generation.py:85: Pandas4Warning: Starting with pandas version 4.0 all arguments of max will be keyword-only.
+  stab = pd.DataFrame({"mean_coef": CO.mean(1), "sd_coef": CO.std(1), "min": CO.min(1), "max": CO.max(1),
+research_project/code/12_results_generation.py:86: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  "sign_consistency": (np.sign(CO).eq(np.sign(CO.mean(1)), axis=0)).mean(1)}).sort_values("mean_coef", key=abs, ascending=False)
+research_project/code/12_results_generation.py:86: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  "sign_consistency": (np.sign(CO).eq(np.sign(CO.mean(1)), axis=0)).mean(1)}).sort_values("mean_coef", key=abs, ascending=False)
+       scheme    feature_set          model     n  roc_auc  pr_auc  brier  brier_skill_vs_train_prior  calib_intercept  calib_slope
+0   random_cv        history    persistence  2582    0.718   0.924  0.113                       0.025           -0.060        0.259
+1   random_cv           none          prior  2582    0.500   0.866  0.116                       0.000            0.000       -3.999
+2   random_cv  retrospective        hist_gb  2582    0.923   0.987  0.071                       0.383           -0.115        0.848
+3   random_cv  retrospective         logreg  2582    0.915   0.986  0.072                       0.376            0.002        1.021
+4   random_cv  retrospective  random_forest  2582    0.916   0.986  0.073                       0.365            0.009        1.400
+5   random_cv      size_only        hist_gb  2582    0.805   0.962  0.098                       0.154           -0.012        0.803
+6   random_cv      size_only         logreg  2582    0.806   0.962  0.097                       0.165           -0.001        0.995
+7   random_cv      size_only  random_forest  2582    0.809   0.963  0.097                       0.161           -0.005        0.937
+8   random_cv         strict        hist_gb  2582    0.847   0.972  0.091                       0.213           -0.073        0.814
+9   random_cv         strict         logreg  2582    0.859   0.974  0.088                       0.236            0.001        0.999
+10  random_cv         strict  random_forest  2582    0.858   0.973  0.088                       0.239            0.019        1.068
+11   temporal        history    persistence  1721    0.742   0.950  0.080                       0.133            0.018        0.306
+12   temporal           none          prior  1721    0.504   0.902  0.093                       0.000            0.655        0.032
+13   temporal  retrospective        hist_gb  1721    0.923   0.991  0.059                       0.369            0.239        0.816
+14   temporal  retrospective         logreg  1721    0.924   0.991  0.057                       0.383            0.464        1.095
+15   temporal  retrospective  random_forest  1721    0.922   0.990  0.059                       0.367            0.503        1.588
+16   temporal      size_only        hist_gb  1721    0.818   0.977  0.081                       0.128            0.634        0.948
+17   temporal      size_only         logreg  1721    0.848   0.981  0.077                       0.174            0.678        1.395
+18   temporal      size_only  random_forest  1721    0.830   0.978  0.079                       0.152            0.634        1.102
+19   temporal         strict        hist_gb  1721    0.848   0.980  0.072                       0.218            0.166        0.746
+20   temporal         strict         logreg  1721    0.880   0.985  0.068                       0.268            0.484        1.198
+21   temporal         strict  random_forest  1721    0.863   0.981  0.071                       0.239            0.517        1.366
+22       lopo        history    persistence  2458    0.722   0.924  0.115                       0.041           -0.064        0.264
+23       lopo           none          prior  2458    0.243   0.774  0.119                       0.000           -0.017      -14.958
+24       lopo  retrospective        hist_gb  2458    0.913   0.984  0.074                       0.378           -0.099        0.825
+25       lopo  retrospective         logreg  2458    0.900   0.983  0.079                       0.339            0.025        0.874
+26       lopo  retrospective  random_forest  2458    0.902   0.982  0.078                       0.344            0.076        1.425
+27       lopo      size_only        hist_gb  2458    0.789   0.958  0.102                       0.144           -0.022        0.747
+28       lopo      size_only         logreg  2458    0.791   0.958  0.101                       0.157           -0.032        0.903
+29       lopo      size_only  random_forest  2458    0.790   0.958  0.102                       0.144           -0.025        0.810
+30       lopo         strict        hist_gb  2458    0.839   0.968  0.093                       0.220           -0.121        0.846
+31       lopo         strict         logreg  2458    0.847   0.971  0.092                       0.230           -0.046        0.947
+32       lopo         strict  random_forest  2458    0.837   0.966  0.094                       0.216            0.019        1.194
+33       loro        history    persistence  2582    0.718   0.924  0.113                       0.049           -0.060        0.259
+34       loro           none          prior  2582    0.308   0.813  0.119                       0.000           -0.010       -4.605
+35       loro      size_only        hist_gb  2582    0.773   0.955  0.105                       0.116            0.105        0.612
+36       loro      size_only         logreg  2582    0.788   0.958  0.100                       0.157            0.073        0.845
+37       loro      size_only  random_forest  2582    0.778   0.956  0.103                       0.137            0.085        0.745
+38       loro         strict        hist_gb  2582    0.814   0.964  0.099                       0.166            0.071        0.707
+39       loro         strict         logreg  2582    0.839   0.970  0.093                       0.215            0.133        0.875
+40       loro         strict  random_forest  2582    0.823   0.964  0.095                       0.204            0.100        1.113
+      feature_set          model  projects  mean_within_project_auc  median    min    max
+0         history    persistence        13                    0.580   0.580  0.372  0.769
+1            none          prior        13                    0.388   0.394  0.103  0.666
+2   retrospective        hist_gb        13                    0.881   0.876  0.765  0.973
+3   retrospective         logreg        13                    0.879   0.886  0.718  0.983
+4   retrospective  random_forest        13                    0.868   0.880  0.744  0.982
+5       size_only        hist_gb        13                    0.721   0.746  0.532  0.961
+6       size_only         logreg        13                    0.783   0.793  0.597  0.969
+7       size_only  random_forest        13                    0.730   0.748  0.538  0.961
+8          strict        hist_gb        13                    0.746   0.775  0.368  0.965
+9          strict         logreg        13                    0.780   0.785  0.576  0.971
+10         strict  random_forest        13                    0.765   0.792  0.556  0.964
+{
+ "temporal_bootstrap_ci": {
+  "history|persistence": {
+   "roc_auc": [
+    0.6974852846815179,
+    0.7806671727230121
+   ],
+   "pr_auc": [
+    0.9382319135499944,
+    0.960490109118797
+   ],
+   "brier": [
+    0.07120070369777669,
+    0.09084498580024619
+   ]
+  },
+  "none|prior": {
+   "roc_auc": [
+    0.45583783547595075,
+    0.5521600796307428
+   ],
+   "pr_auc": [
+    0.8844981329074857,
+    0.919510620507947
+   ],
+   "brier": [
+    0.08380484025724735,
+    0.10149250193221131
+   ]
+  },
+  "retrospective|hist_gb": {
+   "roc_auc": [
+    0.9030531209590197,
+    0.9398917572067231
+   ],
+   "pr_auc": [
+    0.9877571563245159,
+    0.993476964461714
+   ],
+   "brier": [
+    0.05142967724642444,
+    0.06661854576734431
+   ]
+  },
+  "retrospective|logreg": {
+   "roc_auc": [
+    0.9050159094548287,
+    0.9405850903954164
+   ],
+   "pr_auc": [
+    0.9880403247742575,
+    0.993392974929838
+   ],
+   "brier": [
+    0.05056033894042973,
+    0.06446848107668447
+   ]
+  },
+  "retrospective|random_forest": {
+   "roc_auc": [
+    0.9009104492700969,
+    0.9397528538686502
+   ],
+   "pr_auc": [
+    0.9867560734347208,
+    0.9933636119104082
+   ],
+   "brier": [
+    0.05248638860935366,
+    0.06509049321546272
+   ]
+  },
+  "size_only|hist_gb": {
+   "roc_auc": [
+    0.7894825678566139,
+    0.8463608812485335
+   ],
+   "pr_auc": [
+    0.9713617348867363,
+    0.9822352583463212
+   ],
+   "brier": [
+    0.07317017077297301,
+    0.0884331262975101
+   ]
+  },
+  "size_only|logreg": {
+   "roc_auc": [
+    0.8200678946445719,
+    0.8749024944848812
+   ],
+   "pr_auc": [
+    0.9758112746937068,
+    0.9855458614977204
+   ],
+   "brier": [
+    0.06932767196085304,
+    0.0835508726206354
+   ]
+  },
+  "size_only|random_forest": {
+   "roc_auc": [
+    0.8001187249389352,
+    0.859663590906195
+   ],
+   "pr_auc": [
+    0.972003315002176,
+    0.9832690934148312
+   ],
+   "brier": [
+    0.07105367945176962,
+    0.08579711950767441
+   ]
+  },
+  "strict|hist_gb": {
+   "roc_auc": [
+    0.8168424426520806,
+    0.8752351157415278
+   ],
+   "pr_auc": [
+    0.97383350966321,
+    0.9850358982051114
+   ],
+   "brier": [
+    0.06423498534201287,
+    0.08124677325725106
+   ]
+  },
+  "strict|logreg": {
+   "roc_auc": [
+    0.8554120863316229,
+    0.9032727279641737
+   ],
+   "pr_auc": [
+    0.9807555751629439,
+    0.9890213518057887
+   ],
+   "brier": [
+    0.0605517071628671,
+    0.0751740108607714
+   ]
+  },
+  "strict|random_forest": {
+   "roc_auc": [
+    0.8334294520313297,
+    0.8891745996919564
+   ],
+   "pr_auc": [
+    0.975151833453404,
+    0.986724121069004
+   ],
+   "brier": [
+    0.06324645287490809,
+    0.07739122007300096
+   ]
+  }
+ },
+ "temporal_paired_auc_differences": {
+  "strict|logreg-size_only|logreg": {
+   "mean_diff": 0.03193949606986925,
+   "ci95": [
+    0.01512269340921311,
+    0.05011330990876641
+   ],
+   "p_two_sided_approx": 0.001
+  },
+  "strict|logreg-history|persistence": {
+   "mean_diff": 0.13909247050187307,
+   "ci95": [
+    0.10233891476982113,
+    0.17898462153808475
+   ],
+   "p_two_sided_approx": 0.0
+  },
+  "retrospective|logreg-strict|logreg": {
+   "mean_diff": 0.04335798504515023,
+   "ci95": [
+    0.026597194446286217,
+    0.06000982410858185
+   ],
+   "p_two_sided_approx": 0.0
+  },
+  "strict|logreg-strict|hist_gb": {
+   "mean_diff": 0.03286164407811225,
+   "ci95": [
+    0.015186312628841455,
+    0.0514643883433181
+   ],
+   "p_two_sided_approx": 0.0
+  },
+  "strict|logreg-strict|random_forest": {
+   "mean_diff": 0.017392123263160572,
+   "ci95": [
+    0.004076898022788128,
+    0.030511931350410422
+   ],
+   "p_two_sided_approx": 0.011
+  },
+  "retrospective|hist_gb-strict|hist_gb": {
+   "mean_diff": 0.07530971149440915,
+   "ci95": [
+    0.0543771661014142,
+    0.09646940895514752
+   ],
+   "p_two_sided_approx": 0.0
+  }
+ },
+ "lopo_summary": [
+  {
+   "feature_set": "history",
+   "model": "persistence",
+   "projects_with_auc": 23,
+   "mean_auc": 0.5470463235674791,
+   "median_auc": 0.5803030303030303,
+   "min_auc": 0.2523148148148148,
+   "max_auc": 0.7693181818181818,
+   "projec

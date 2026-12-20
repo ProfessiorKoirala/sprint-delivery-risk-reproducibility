@@ -1,0 +1,92 @@
+{
+ "key": "CONFSERVER-58425",
+ "names": {
+  "customfield_11930": "Sprint",
+  "customfield_10653": "Story Points"
+ },
+ "fields": {
+  "created": "2019-06-13T12:47:04.183+0000",
+  "resolution": {
+   "name": "Fixed"
+  },
+  "resolutiondate": "2019-12-20T07:07:19.054+0000",
+  "customfield_11930": [
+   "com.atlassian.greenhopper.service.sprint.Sprint@redacted[id=5565,state=CLOSED,name=Juncusol diacetate,startDate=2019-12-15T23:13:03.427Z,endDate=2019-12-22T23:13:00.000Z,completeDate=2019-12-22T23:18:40.919Z,activatedDate=2019-12-15T23:13:03.427Z]"
+  ],
+  "customfield_10653": 2.0
+ },
+ "changelog": {
+  "histories": [
+   {
+    "created": "2019-12-17T05:42:52.466+0000",
+    "items": [
+     {
+      "field": "Sprint",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": null,
+      "fromString": null,
+      "to": "5565",
+      "toString": "Juncusol diacetate"
+     }
+    ]
+   },
+   {
+    "created": "2019-12-17T06:24:07.380+0000",
+    "items": [
+     {
+      "field": "Sprint",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": "5565",
+      "fromString": "Juncusol diacetate",
+      "to": "",
+      "toString": ""
+     }
+    ]
+   },
+   {
+    "created": "2019-12-20T07:04:18.607+0000",
+    "items": [
+     {
+      "field": "Sprint",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": null,
+      "fromString": null,
+      "to": "5565",
+      "toString": "Juncusol diacetate"
+     }
+    ]
+   },
+   {
+    "created": "2019-12-20T07:04:39.353+0000",
+    "items": [
+     {
+      "field": "Story Points",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": null,
+      "fromString": null,
+      "to": null,
+      "toString": "2"
+     }
+    ]
+   },
+   {
+    "created": "2019-12-20T07:07:19.067+0000",
+    "items": [
+     {
+      "field": "resolution",
+      "fieldtype": "jira",
+      "fieldId": null,
+      "from": null,
+      "fromString": null,
+      "to": "1",
+      "toString": "Fixed"
+     }
+    ]
+   }
+  ]
+ }
+}

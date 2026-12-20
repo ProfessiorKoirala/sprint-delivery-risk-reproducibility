@@ -1,0 +1,29 @@
+{
+  "strict|logreg - size_only|logreg": {
+    "projects": 13,
+    "mean_diff": -0.002459782321470073,
+    "ci95": [
+      -0.03813261450460054,
+      0.03171020637709163
+    ],
+    "projects_positive": 6
+  },
+  "retrospective|logreg - strict|logreg": {
+    "projects": 13,
+    "mean_diff": 0.09914214502215318,
+    "ci95": [
+      0.06172834264373911,
+      0.1425011768641498
+    ],
+    "projects_positive": 13
+  },
+  "strict|hist_gb - size_only|hist_gb": {
+    "projects": 13,
+    "mean_diff": 0.024243193364888723,
+    "ci95": [
+      -0.04092753100122611,
+      0.09452792103199645
+    ],
+    "projects_positive": 8
+  }
+}

@@ -1,0 +1,294 @@
+research_project/code/14_coprimary_outcome.py:132: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  pd.DataFrame({"mean_coef": CO.mean(1), "sign_consistency": np.sign(CO).eq(np.sign(CO.mean(1)), axis=0).mean(1)}).sort_values(
+research_project/code/14_coprimary_outcome.py:132: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  pd.DataFrame({"mean_coef": CO.mean(1), "sign_consistency": np.sign(CO).eq(np.sign(CO.mean(1)), axis=0).mean(1)}).sort_values(
+research_project/code/14_coprimary_outcome.py:132: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  pd.DataFrame({"mean_coef": CO.mean(1), "sign_consistency": np.sign(CO).eq(np.sign(CO.mean(1)), axis=0).mean(1)}).sort_values(
+       scheme    feature_set          model     n  prevalence  roc_auc  pr_auc  brier  brier_skill_vs_train_prior  calib_intercept  calib_slope
+0    temporal        history    persistence  1721       0.668    0.724   0.803  0.203                       0.164            0.057        0.227
+1    temporal           none          prior  1721       0.668    0.513   0.675  0.243                       0.000            0.595        0.260
+2    temporal  retrospective        hist_gb  1721       0.668    0.851   0.922  0.150                       0.383            0.277        0.834
+3    temporal  retrospective         logreg  1721       0.668    0.833   0.907  0.156                       0.358            0.287        0.969
+4    temporal  retrospective  random_forest  1721       0.668    0.849   0.914  0.151                       0.377            0.314        1.446
+5    temporal      size_only        hist_gb  1721       0.668    0.565   0.734  0.242                       0.005            0.551        0.399
+6    temporal      size_only         logreg  1721       0.668    0.536   0.724  0.242                       0.006            0.599        0.635
+7    temporal      size_only  random_forest  1721       0.668    0.560   0.735  0.238                       0.022            0.530        0.502
+8    temporal         strict        hist_gb  1721       0.668    0.710   0.819  0.199                       0.179            0.208        0.732
+9    temporal         strict         logreg  1721       0.668    0.723   0.818  0.196                       0.194            0.308        1.127
+10   temporal         strict  random_forest  1721       0.668    0.721   0.826  0.195                       0.197            0.298        1.127
+11       lopo        history    persistence  2458       0.596    0.732   0.763  0.216                       0.123            0.007        0.233
+12       lopo           none          prior  2458       0.596    0.289   0.473  0.246                       0.000            0.008      -12.902
+13       lopo  retrospective        hist_gb  2458       0.596    0.818   0.879  0.173                       0.297            0.181        0.783
+14       lopo  retrospective         logreg  2458       0.596    0.808   0.869  0.177                       0.280            0.051        0.810
+15       lopo      size_only        hist_gb  2458       0.596    0.519   0.645  0.249                      -0.013            0.020        0.235
+16       lopo      size_only         logreg  2458       0.596    0.438   0.532  0.250                      -0.016            0.019       -1.515
+17       lopo         strict        hist_gb  2458       0.596    0.687   0.739  0.217                       0.118            0.005        0.742
+18       lopo         strict         logreg  2458       0.596    0.704   0.756  0.212                       0.139            0.036        0.881
+19       loro        history    persistence  2582       0.596    0.731   0.765  0.217                       0.120            0.017        0.229
+20       loro           none          prior  2582       0.596    0.341   0.506  0.247                       0.000            0.023       -7.231
+21       loro      size_only        hist_gb  2582       0.596    0.500   0.627  0.260                      -0.052            0.114        0.070
+22       loro      size_only         logreg  2582       0.596    0.425   0.529  0.252                      -0.020            0.072       -1.084
+23       loro         strict        hist_gb  2582       0.596    0.668   0.728  0.225                       0.088            0.114        0.647
+24       loro         strict         logreg  2582       0.596    0.695   0.752  0.216                       0.124            0.114        0.825
+25  random_cv           none          prior  2582       0.596    0.499   0.596  0.241                       0.000           -0.000       -4.003
+26  random_cv  retrospective        hist_gb  2582       0.596    0.875   0.916  0.141                       0.414           -0.015        0.981
+27  random_cv  retrospective         logreg  2582       0.596    0.845   0.891  0.157                       0.346            0.001        1.004
+28  random_cv  retrospective  random_forest  2582       0.596    0.872   0.910  0.145                       0.397            0.001        1.419
+29  random_cv      size_only        hist_gb  2582       0.596    0.587   0.687  0.236                       0.020            0.001        0.622
+30  random_cv      size_only         logreg  2582       0.596    0.551   0.657  0.239                       0.009            0.000        0.995
+31  random_cv      size_only  random_forest  2582       0.596    0.595   0.694  0.233                       0.032           -0.000        0.944
+32  random_cv         strict        hist_gb  2582       0.596    0.758   0.813  0.194                       0.194            0.000        0.887
+33  random_cv         strict         logreg  2582       0.596    0.746   0.797  0.199                       0.175           -0.002        0.998
+34  random_cv         strict  random_forest  2582       0.596    0.769   0.826  0.190                       0.212            0.005        1.149
+{
+ "within_project_mean_auc": {
+  "history|persistence": {
+   "projects": 21,
+   "mean": 0.5711484772570788
+  },
+  "none|prior": {
+   "projects": 21,
+   "mean": 0.46567978664923676
+  },
+  "retrospective|hist_gb": {
+   "projects": 21,
+   "mean": 0.8183669237351762
+  },
+  "retrospective|logreg": {
+   "projects": 21,
+   "mean": 0.8012614401189976
+  },
+  "retrospective|random_forest": {
+   "projects": 21,
+   "mean": 0.80581200744117
+  },
+  "size_only|hist_gb": {
+   "projects": 21,
+   "mean": 0.5450955197637347
+  },
+  "size_only|logreg": {
+   "projects": 21,
+   "mean": 0.4819310829699331
+  },
+  "size_only|random_forest": {
+   "projects": 21,
+   "mean": 0.5333149758359651
+  },
+  "strict|hist_gb": {
+   "projects": 21,
+   "mean": 0.6066620196418938
+  },
+  "strict|logreg": {
+   "projects": 21,
+   "mean": 0.6067854466479079
+  },
+  "strict|random_forest": {
+   "projects": 21,
+   "mean": 0.6097961198831116
+  }
+ },
+ "within_project_differences": {
+  "strict|logreg - size_only|logreg": {
+   "projects": 21,
+   "mean_diff": 0.12485436367797483,
+   "ci95": [
+    0.03040623922173909,
+    0.2445382005983348
+   ],
+   "projects_positive": 13
+  },
+  "strict|logreg - history|persistence": {
+   "projects": 21,
+   "mean_diff": 0.035636969390829165,
+   "ci95": [
+    0.0005885385753677712,
+    0.06827203918329772
+   ],
+   "projects_positive": 16
+  },
+  "retrospective|logreg - strict|logreg": {
+   "projects": 21,
+   "mean_diff": 0.19447599347108963,
+   "ci95": [
+    0.147900565137982,
+    0.24401694180206837
+   ],
+   "projects_positive": 20
+  },
+  "strict|logreg - strict|hist_gb": {
+   "projects": 21,
+   "mean_diff": 0.0001234270060140557,
+   "ci95": [
+    -0.030360044393120452,
+    0.03517213607352645
+   ],
+   "projects_positive": 10
+  },
+  "strict|logreg - strict|random_forest": {
+   "projects": 21,
+   "mean_diff": -0.0030106732352034684,
+   "ci95": [
+    -0.023722473202816882,
+    0.019630251227492724
+   ],
+   "projects_positive": 8
+  },
+  "strict|hist_gb - size_only|hist_gb": {
+   "projects": 21,
+   "mean_diff": 0.06156649987815915,
+   "ci95": [
+    0.0037372764367388377,
+    0.13229764975273164
+   ],
+   "projects_positive": 14
+  }
+ },
+ "per_year_auc": {
+  "history|persistence": {
+   "2016": 0.6903942428035045,
+   "2017": 0.7161999508720216,
+   "2018": 0.8084156739618924,
+   "2019": 0.6609948466566113,
+   "2020": 0.7168812292358804
+  },
+  "retrospective|logreg": {
+   "2016": 0.8446182728410512,
+   "2017": 0.8228199459592238,
+   "2018": 0.8932496075353218,
+   "2019": 0.805524132730015,
+   "2020": 0.7549833887043189
+  },
+  "size_only|logreg": {
+   "2016": 0.5030819774718398,
+   "2017": 0.47531319086219603,
+   "2018": 0.5815249176593714,
+   "2019": 0.5855957767722473,
+   "2020": 0.6169019933554817
+  },
+  "strict|logreg": {
+   "2016": 0.7036295369211514,
+   "2017": 0.6976418570375829,
+   "2018": 0.8214054852710315,
+   "2019": 0.6946958270487682,
+   "2020": 0.7522840531561462
+  }
+ },
+ "lopo_per_project": [
+  {
+   "feature_set": "history",
+   "model": "persistence",
+   "projects": 25,
+   "mean_auc": 0.5898134923401549,
+   "median_auc": 0.5954388984509467,
+   "min_auc": 0.35096153846153844,
+   "max_auc": 0.934149184149184,
+   "worse_than_prior": 10
+  },
+  {
+   "feature_set": "none",
+   "model": "prior",
+   "projects": 25,
+   "mean_auc": 0.5,
+   "median_auc": 0.5,
+   "min_auc": 0.5,
+   "max_auc": 0.5,
+   "worse_than_prior": 0
+  },
+  {
+   "feature_set": "retrospective",
+   "model": "hist_gb",
+   "projects": 25,
+   "mean_auc": 0.8232017987918777,
+   "median_auc": 0.8305769230769231,
+   "min_auc": 0.6383141762452108,
+   "max_auc": 0.9523809523809523,
+   "worse_than_prior": 3
+  },
+  {
+   "feature_set": "retrospective",
+   "model": "logreg",
+   "projects": 25,
+   "mean_auc": 0.7987496422879765,
+   "median_auc": 0.8149038461538463,
+   "min_auc": 0.6295019157088123,
+   "max_auc": 0.9444444444444444,
+   "worse_than_prior": 1
+  },
+  {
+   "feature_set": "size_only",
+   "model": "hist_gb",
+   "projects": 25,
+   "mean_auc": 0.5662175689816891,
+   "median_auc": 0.5642857142857143,
+   "min_auc": 0.28846153846153844,
+   "max_auc": 0.7847222222222222,
+   "worse_than_prior": 14
+  },
+  {
+   "feature_set": "size_only",
+   "model": "logreg",
+   "projects": 25,
+   "mean_auc": 0.5523789994060507,
+   "median_auc": 0.5642857142857143,
+   "min_auc": 0.3380804953560372,
+   "max_auc": 0.8537296037296037,
+   "worse_than_prior": 13
+  },
+  {
+   "feature_set": "strict",
+   "model": "hist_gb",
+   "projects": 25,
+   "mean_auc": 0.6388060413454559,
+   "median_auc": 0.6162162162162161,
+   "min_auc": 0.47491638795986624,
+   "max_auc": 0.9125874125874125,
+   "worse_than_prior": 6
+  },
+  {
+   "feature_set": "strict",
+   "model": "logreg",
+   "projects": 25,
+   "mean_auc": 0.6204091808166247,
+   "median_auc": 0.6132692307692307,
+   "min_auc": 0.4594861660079051,
+   "max_auc": 0.9440559440559441,
+   "worse_than_prior": 3
+  }
+ ]
+}
+strict|logreg-size_only|logreg 0.187 [0.157, 0.218]
+strict|logreg-history|persistence -0.001 [-0.021, 0.02]
+retrospective|logreg-strict|logreg 0.109 [0.09, 0.13]
+strict|logreg-strict|hist_gb 0.013 [-0.003, 0.03]
+strict|logreg-strict|random_forest 0.002 [-0.011, 0.015]
+strict|hist_gb-size_only|hist_gb 0.146 [0.114, 0.176]
+history|persistence {'roc_auc': [0.698, 0.749], 'pr_auc': [0.779, 0.826], 'brier': [0.191, 0.216]}
+none|prior {'roc_auc': [0.483, 0.542], 'pr_auc': [0.648, 0.702], 'brier': [0.24, 0.246]}
+retrospective|hist_gb {'roc_auc': [0.833, 0.869], 'pr_auc': [0.908, 0.934], 'brier': [0.14, 0.161]}
+retrospective|logreg {'roc_auc': [0.813, 0.852], 'pr_auc': [0.891, 0.921], 'brier': [0.147, 0.166]}
+retrospective|random_forest {'roc_auc': [0.83, 0.867], 'pr_auc': [0.898, 0.927], 'brier': [0.144, 0.159]}
+size_only|hist_gb {'roc_auc': [0.538, 0.592], 'pr_auc': [0.706, 0.762], 'brier': [0.235, 0.248]}
+size_only|logreg {'roc_auc': [0.507, 0.566], 'pr_auc': [0.696, 0.751], 'brier': [0.239, 0.244]}
+size_only|random_forest {'roc_auc': [0.532, 0.587], 'pr_auc': [0.707, 0.762], 'brier': [0.232, 0.243]}
+strict|hist_gb {'roc_auc': [0.685, 0.734], 'pr_auc': [0.795, 0.843], 'brier': [0.19, 0.209]}
+strict|logreg {'roc_auc': [0.697, 0.749], 'pr_auc': [0.792, 0.844], 'brier': [0.189, 0.204]}
+strict|random_forest {'roc_auc': [0.695, 0.745], 'pr_auc': [0.802, 0.848], 'brier': [0.188, 0.203]}
+             method     n  roc_auc  brier  log_loss  calib_intercept  calib_slope  mean_pred  observed
+0  intercept_update  1721    0.718  0.194     0.573            0.089        1.246      0.649     0.668
+1             platt  1721    0.720  0.193     0.572            0.076        0.903      0.653     0.668
+2      uncalibrated  1721    0.723  0.196     0.577            0.308        1.127      0.604     0.668
+   threshold  precision  recall  specificity     f1
+0      0.500      0.761   0.808        0.491  0.784
+1      0.700      0.858   0.430        0.857  0.573
+2      0.527      0.772   0.770        0.544  0.771
+research_project/code/14_coprimary_outcome.py:140: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  print(CO.mean(1).sort_values(key=abs, ascending=False).head(8).round(3))
+h_prior_ratio_last3          -0.498
+s_max_sp                      0.417
+s_mean_issue_age_days         0.268
+s_log_committed_sp           -0.200
+h_prior_completed_sp_last3   -0.157
+h_n_concurrent_active         0.141
+s_frac_carried_over           0.135
+s_frac_in_progress           -0.134
+dtype: float64

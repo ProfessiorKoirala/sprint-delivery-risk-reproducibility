@@ -1,0 +1,36 @@
+{
+ "startAt": 0,
+ "maxResults": 100,
+ "total": 5,
+ "isLast": true,
+ "values": [
+  {
+   "created": "2017-06-07T03:00:07.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "533",
+     "fromString": "DRP S17-6",
+     "to": "534",
+     "toString": "DRP F17-1"
+    }
+   ]
+  },
+  {
+   "created": "2017-06-22T03:48:06.000-0700",
+   "items": [
+    {
+     "field": "resolution",
+     "fieldtype": "jira",
+     "fieldId": "resolution",
+     "from": null,
+     "fromString": null,
+     "to": "10000",
+     "toString": "Done"
+    }
+   ]
+  }
+ ]
+}

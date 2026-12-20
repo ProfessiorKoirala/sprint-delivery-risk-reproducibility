@@ -1,0 +1,47 @@
+{
+  "Apache": {
+    "matched_sprints": 71,
+    "issue_count_exact_match": 0.18309859154929578,
+    "issue_count_within_1": 0.29577464788732394,
+    "issue_count_spearman": 0.4207030508031197,
+    "sp_exact_match": 0.08450704225352113,
+    "sp_within_10pct": 0.14084507042253522,
+    "sp_spearman": 0.18953663767059306
+  },
+  "JIRA": {
+    "matched_sprints": 289,
+    "issue_count_exact_match": 0.4429065743944637,
+    "issue_count_within_1": 0.6401384083044983,
+    "issue_count_spearman": 0.6090352101617234,
+    "sp_exact_match": 0.3044982698961938,
+    "sp_within_10pct": 0.31833910034602075,
+    "sp_spearman": 0.36100376725564837
+  },
+  "MongoDB": {
+    "matched_sprints": 35,
+    "issue_count_exact_match": 0.45714285714285713,
+    "issue_count_within_1": 0.5714285714285714,
+    "issue_count_spearman": 0.6645072680964647,
+    "sp_exact_match": 0.2,
+    "sp_within_10pct": 0.22857142857142856,
+    "sp_spearman": 0.1779327434346455
+  },
+  "Spring": {
+    "matched_sprints": 75,
+    "issue_count_exact_match": 0.26666666666666666,
+    "issue_count_within_1": 0.4,
+    "issue_count_spearman": 0.2575379779673727,
+    "sp_exact_match": 0.12,
+    "sp_within_10pct": 0.41333333333333333,
+    "sp_spearman": 0.2900706201249986
+  },
+  "ALL": {
+    "matched_sprints": 470,
+    "issue_count_exact_match": 0.37659574468085105,
+    "issue_count_within_1": 0.5446808510638298,
+    "issue_count_spearman": 0.600992850615901,
+    "sp_exact_match": 0.23404255319148937,
+    "sp_within_10pct": 0.3,
+    "sp_spearman": 0.5104207098713329
+  }
+}

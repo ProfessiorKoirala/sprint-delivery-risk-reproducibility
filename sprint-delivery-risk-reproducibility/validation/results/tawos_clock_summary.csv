@@ -1,0 +1,11 @@
+repo,uk_season,pairs,matches_uk_clock,matches_utc,method
+Atlassian,BST (UTC+1),74,0.973,0.0,greedy (primary)
+Atlassian,GMT (UTC+0),49,1.0,1.0,greedy (primary)
+Lsstcorp,BST (UTC+1),29,1.0,0.0,greedy (primary)
+Lsstcorp,GMT (UTC+0),13,1.0,1.0,greedy (primary)
+MongoDB,BST (UTC+1),12,1.0,0.0,greedy (primary)
+MongoDB,GMT (UTC+0),26,1.0,1.0,greedy (primary)
+Moodle,BST (UTC+1),18,1.0,0.0,greedy (primary)
+Moodle,GMT (UTC+0),4,1.0,1.0,greedy (primary)
+ALL,ALL,225,0.9911,,minimum-cost assignment (sensitivity)
+ALL,ALL,225,0.9911,,greedy (primary)

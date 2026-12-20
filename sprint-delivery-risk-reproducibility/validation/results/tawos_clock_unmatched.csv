@@ -1,0 +1,78 @@
+issue,repo,side,field,transition,time,clock
+FE-1071,Atlassian,TAWOS,sp,"(nan, 1.0)",2012-08-29 02:21:15.000,TAWOS as stored
+FE-1071,Atlassian,live,sp,"(None, 1.0)",2012-08-29 01:21:15.293,UTC
+FE-4150,Atlassian,TAWOS,sp,"(nan, 5.0)",2012-09-12 01:35:31.000,TAWOS as stored
+FE-4150,Atlassian,live,sp,"(None, 5.0)",2012-09-12 00:35:30.508,UTC
+FE-2855,Atlassian,TAWOS,sp,"(nan, 1.0)",2012-07-25 01:22:24.000,TAWOS as stored
+FE-2855,Atlassian,live,sp,"(None, 1.0)",2012-07-25 00:22:23.589,UTC
+CWD-3345,Atlassian,TAWOS,sp,"(nan, 5.0)",2013-08-12 05:59:03.000,TAWOS as stored
+CWD-3345,Atlassian,live,sp,"(None, 5.0)",2013-08-12 04:59:03.476,UTC
+CWD-3388,Atlassian,TAWOS,sp,"(nan, 2.0)",2013-07-08 05:16:27.000,TAWOS as stored
+CWD-3388,Atlassian,live,sp,"(None, 2.0)",2013-07-08 04:16:27.197,UTC
+CWD-3495,Atlassian,TAWOS,sp,"(nan, 2.0)",2013-08-13 00:50:10.000,TAWOS as stored
+CWD-3495,Atlassian,live,sp,"(None, 2.0)",2013-08-12 23:50:10.476,UTC
+CWD-3522,Atlassian,TAWOS,sp,"(nan, 2.0)",2013-08-16 11:03:21.000,TAWOS as stored
+CWD-3522,Atlassian,live,sp,"(None, 2.0)",2013-08-16 10:03:21.425,UTC
+CONFSERVER-56186,Atlassian,TAWOS,sp,"(nan, 3.0)",2018-08-15 04:45:00.000,TAWOS as stored
+CONFSERVER-56186,Atlassian,live,sp,"(None, 3.0)",2018-08-15 03:45:00.254,UTC
+CONFSERVER-35681,Atlassian,TAWOS,sp,"(nan, 2.0)",2018-03-09 00:43:22.000,TAWOS as stored
+CONFSERVER-35681,Atlassian,live,sp,"(None, 2.0)",2018-03-09 00:43:22.235,UTC
+CONFSERVER-45189,Atlassian,TAWOS,sp,"(nan, 2.0)",2017-08-16 02:49:30.000,TAWOS as stored
+CONFSERVER-45189,Atlassian,live,sp,"(None, 2.0)",2017-08-16 01:49:30.394,UTC
+CONFSERVER-55981,Atlassian,TAWOS,sp,"(nan, 2.0)",2018-08-15 02:17:38.000,TAWOS as stored
+CONFSERVER-55981,Atlassian,live,sp,"(None, 2.0)",2018-08-15 01:17:37.650,UTC
+CONFSERVER-56135,Atlassian,TAWOS,sp,"(nan, 2.0)",2018-08-17 04:43:00.000,TAWOS as stored
+CONFSERVER-56135,Atlassian,live,sp,"(None, 2.0)",2018-08-17 03:42:59.568,UTC
+CONFSERVER-56252,Atlassian,TAWOS,sp,"(nan, 2.0)",2018-08-15 02:02:28.000,TAWOS as stored
+CONFSERVER-56252,Atlassian,live,sp,"(None, 2.0)",2018-08-15 01:02:27.589,UTC
+CONFSERVER-56238,Atlassian,TAWOS,sp,"(nan, 2.0)",2018-08-27 01:23:51.000,TAWOS as stored
+CONFSERVER-56238,Atlassian,live,sp,"(None, 2.0)",2018-08-27 00:23:51.079,UTC
+CONFSERVER-34990,Atlassian,TAWOS,sp,"(nan, 2.0)",2019-01-10 03:54:36.000,TAWOS as stored
+CONFSERVER-34990,Atlassian,live,sp,"(None, 2.0)",2019-01-10 03:54:35.971,UTC
+CONFSERVER-35478,Atlassian,TAWOS,sp,"(nan, 3.0)",2018-09-28 07:10:03.000,TAWOS as stored
+CONFSERVER-35478,Atlassian,live,sp,"(None, 3.0)",2018-09-28 06:10:02.712,UTC
+CONFSERVER-35478,Atlassian,live,res,"(None, 'Fixed')",2021-04-30 00:56:25.322,UTC
+CONFSERVER-54063,Atlassian,TAWOS,sp,"(nan, 2.0)",2019-01-08 01:06:01.000,TAWOS as stored
+CONFSERVER-54063,Atlassian,live,sp,"(None, 2.0)",2019-01-08 01:06:01.131,UTC
+CONFSERVER-35196,Atlassian,TAWOS,sp,"(nan, 3.0)",2019-10-01 08:17:45.000,TAWOS as stored
+CONFSERVER-35196,Atlassian,live,sp,"(None, 3.0)",2019-10-01 07:17:45.433,UTC
+CONFSERVER-59098,Atlassian,TAWOS,sp,"(nan, 3.0)",2019-12-17 04:18:54.000,TAWOS as stored
+CONFSERVER-59098,Atlassian,live,sp,"(None, 3.0)",2019-12-17 04:18:54.273,UTC
+CONFSERVER-58425,Atlassian,TAWOS,sp,"(nan, 2.0)",2019-12-20 07:04:39.000,TAWOS as stored
+CONFSERVER-58425,Atlassian,live,sp,"(None, 2.0)",2019-12-20 07:04:39.353,UTC
+CONFSERVER-59164,Atlassian,TAWOS,sp,"(nan, 3.0)",2019-12-17 04:18:59.000,TAWOS as stored
+CONFSERVER-59164,Atlassian,live,sp,"(None, 3.0)",2019-12-17 04:18:58.612,UTC
+DM-5776,Lsstcorp,TAWOS,sp,"(nan, 0.25)",2016-04-14 09:53:47.000,TAWOS as stored
+DM-5791,Lsstcorp,TAWOS,sp,"(nan, 1.0)",2016-04-15 17:18:25.000,TAWOS as stored
+DM-10619,Lsstcorp,TAWOS,sp,"(nan, 10.0)",2017-06-07 13:22:43.000,TAWOS as stored
+DM-10619,Lsstcorp,live,sp,"(None, 10.0)",2017-06-07 12:22:43.000,UTC
+DM-10813,Lsstcorp,TAWOS,sp,"(nan, 2.0)",2017-06-05 11:59:32.000,TAWOS as stored
+DM-11166,Lsstcorp,TAWOS,sp,"(nan, 0.0)",2017-07-10 07:07:32.000,TAWOS as stored
+DM-10964,Lsstcorp,TAWOS,sp,"(nan, 10.0)",2017-06-26 04:34:31.000,TAWOS as stored
+JAVA-1282,MongoDB,TAWOS,sp,"(nan, 1.0)",2014-09-29 15:05:53.000,TAWOS as stored
+JAVA-1282,MongoDB,live,sp,"(None, 1.0)",2014-09-29 14:05:53.000,UTC
+JAVA-2032,MongoDB,live,res,"(None, ""Won't Fix"")",2022-05-24 12:18:22.000,UTC
+MDL-67812,Moodle,TAWOS,sp,"(nan, 15.0)",2020-02-21 03:30:34.000,TAWOS as stored
+MDL-67812,Moodle,live,sp,"(None, 15.0)",2020-02-21 03:30:34.000,UTC
+MDL-68141,Moodle,TAWOS,sp,"(nan, 7.0)",2020-03-16 03:37:53.000,TAWOS as stored
+MDL-68141,Moodle,TAWOS,sp,"(nan, 7.0)",2020-03-30 04:21:32.000,TAWOS as stored
+MDL-68141,Moodle,live,sp,"(None, 7.0)",2020-03-16 03:37:53.000,UTC
+MDL-68141,Moodle,live,sp,"(None, 7.0)",2020-03-30 03:21:32.000,UTC
+MDL-67884,Moodle,TAWOS,sp,"(nan, 15.0)",2020-03-06 03:36:12.000,TAWOS as stored
+MDL-67884,Moodle,live,sp,"(None, 15.0)",2020-03-06 03:36:12.000,UTC
+MDL-68360,Moodle,TAWOS,sp,"(nan, 7.0)",2020-04-08 01:53:49.000,TAWOS as stored
+MDL-68360,Moodle,live,sp,"(None, 7.0)",2020-04-08 00:53:49.000,UTC
+MDL-68360,Moodle,live,res,"(None, 'Deferred')",2025-08-21 22:02:49.461,UTC
+MDL-68358,Moodle,TAWOS,sp,"(nan, 7.0)",2020-04-08 01:53:16.000,TAWOS as stored
+MDL-68358,Moodle,live,sp,"(None, 7.0)",2020-04-08 00:53:16.000,UTC
+MDL-67587,Moodle,TAWOS,sp,"(nan, 5.0)",2019-12-27 05:46:39.000,TAWOS as stored
+MDL-67587,Moodle,live,sp,"(None, 5.0)",2019-12-27 05:46:39.000,UTC
+MDL-68235,Moodle,TAWOS,sp,"(nan, 3.0)",2020-04-03 04:14:46.000,TAWOS as stored
+MDL-68235,Moodle,live,sp,"(None, 3.0)",2020-04-03 03:14:46.000,UTC
+MDL-68129,Moodle,TAWOS,sp,"(nan, 5.0)",2020-03-10 02:44:10.000,TAWOS as stored
+MDL-68129,Moodle,live,sp,"(None, 5.0)",2020-03-10 02:44:10.000,UTC
+MDL-68112,Moodle,TAWOS,sp,"(nan, 1.0)",2020-03-09 22:34:55.000,TAWOS as stored
+MDL-68112,Moodle,live,sp,"(None, 1.0)",2020-03-09 22:34:55.000,UTC
+MDL-68370,Moodle,TAWOS,sp,"(nan, 5.0)",2020-04-08 01:55:07.000,TAWOS as stored
+MDL-68370,Moodle,live,sp,"(None, 5.0)",2020-04-08 00:55:07.000,UTC
+MDL-68370,Moodle,live,res,"(None, 'Deferred')",2025-08-21 22:02:54.689,UTC

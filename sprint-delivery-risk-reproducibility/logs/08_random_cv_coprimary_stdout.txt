@@ -1,0 +1,16 @@
+random_cv 0 2065 517
+random_cv 1 2065 517
+random_cv 2 2066 516
+random_cv 3 2066 516
+random_cv 4 2066 516
+     feature_set          model     n  roc_auc  pr_auc  brier
+0           none          prior  2582    0.499   0.596  0.241
+1  retrospective        hist_gb  2582    0.875   0.916  0.141
+2  retrospective         logreg  2582    0.845   0.891  0.157
+3  retrospective  random_forest  2582    0.872   0.910  0.145
+4      size_only        hist_gb  2582    0.587   0.687  0.236
+5      size_only         logreg  2582    0.551   0.657  0.239
+6      size_only  random_forest  2582    0.595   0.694  0.233
+7         strict        hist_gb  2582    0.758   0.813  0.194
+8         strict         logreg  2582    0.746   0.797  0.199
+9         strict  random_forest  2582    0.769   0.826  0.190

@@ -1,0 +1,13 @@
+User-agent: *
+Disallow: /sr/
+Disallow: /si/
+Disallow: /charts
+Disallow: /secure/ConfigureReport.jspa
+Disallow: /secure/ConfigureReport!default.jspa
+Disallow: /secure/attachmentzip/
+Disallow: /issues/?jql=*
+Disallow: /login.jsp
+Disallow: /plugins/servlet/mobile
+Disallow: /secure/admin/
+Disallow: /secure/attachment/
+Disallow: /secure/Dashboard.jspa

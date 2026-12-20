@@ -1,0 +1,154 @@
+{
+ "key": "CONFSERVER-35681",
+ "names": {
+  "customfield_11930": "Sprint",
+  "customfield_10653": "Story Points"
+ },
+ "fields": {
+  "created": "2014-11-19T00:41:31.457+0000",
+  "resolution": {
+   "name": "Fixed"
+  },
+  "resolutiondate": "2018-09-10T06:18:59.598+0000",
+  "customfield_11930": [
+   "com.atlassian.greenhopper.service.sprint.Sprint@redacted[id=4936,state=CLOSED,name=Three,startDate=2018-03-01T20:32:14.683Z,endDate=2018-03-08T20:32:00.000Z,completeDate=2018-03-09T00:41:13.466Z,activatedDate=2018-03-01T20:32:14.683Z]",
+   "com.atlassian.greenhopper.service.sprint.Sprint@redacted[id=4938,state=CLOSED,name=Four,startDate=2018-03-09T00:54:46.620Z,endDate=2018-03-15T04:00:00.000Z,completeDate=2018-04-03T00:44:55.130Z,activatedDate=2018-03-09T00:54:46.620Z]",
+   "com.atlassian.greenhopper.service.sprint.Sprint@redacted[id=4966,state=CLOSED,name=Five,startDate=2018-04-03T01:47:20.862Z,endDate=2018-04-17T01:47:00.000Z,completeDate=2018-04-17T01:58:37.828Z,activatedDate=2018-04-03T01:47:20.862Z]",
+   "com.atlassian.greenhopper.service.sprint.Sprint@redacted[id=4974,state=CLOSED,name=Six,startDate=2018-04-17T02:09:55.951Z,endDate=2018-05-01T02:09:00.000Z,completeDate=2018-05-01T01:59:02.700Z,activatedDate=2018-04-17T02:09:55.951Z]",
+   "com.atlassian.greenhopper.service.sprint.Sprint@redacted[id=5117,state=CLOSED,name=Eleven,startDate=2018-07-06T06:32:41.252Z,endDate=2018-07-22T06:32:00.000Z,completeDate=2018-07-24T01:29:29.814Z,activatedDate=2018-07-06T06:32:41.252Z]",
+   "com.atlassian.greenhopper.service.sprint.Sprint@redacted[id=5118,state=CLOSED,name=Twelve,startDate=2018-07-24T01:37:26.788Z,endDate=2018-08-07T01:37:00.000Z,completeDate=2018-08-07T01:22:51.798Z,activatedDate=2018-07-24T01:37:26.788Z]",
+   "com.atlassian.greenhopper.service.sprint.Sprint@redacted[id=5119,state=CLOSED,name=Thirteen,startDate=2018-08-07T01:23:16.289Z,endDate=2018-08-21T01:23:00.000Z,completeDate=2018-08-29T05:31:08.820Z,activatedDate=2018-08-07T01:23:16.289Z]"
+  ],
+  "customfield_10653": 2.0
+ },
+ "changelog": {
+  "histories": [
+   {
+    "created": "2018-03-07T06:00:44.979+0000",
+    "items": [
+     {
+      "field": "Sprint",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": null,
+      "fromString": null,
+      "to": "4936",
+      "toString": "Three"
+     }
+    ]
+   },
+   {
+    "created": "2018-03-09T00:41:14.278+0000",
+    "items": [
+     {
+      "field": "Sprint",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": "4936",
+      "fromString": "Three",
+      "to": "4936, 4938",
+      "toString": "Three, Four"
+     }
+    ]
+   },
+   {
+    "created": "2018-03-09T00:43:22.235+0000",
+    "items": [
+     {
+      "field": "Story Points",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": null,
+      "fromString": null,
+      "to": null,
+      "toString": "2"
+     }
+    ]
+   },
+   {
+    "created": "2018-04-03T00:44:55.554+0000",
+    "items": [
+     {
+      "field": "Sprint",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": "4936, 4938",
+      "fromString": "Three, Four",
+      "to": "4936, 4938, 4966",
+      "toString": "Three, Four, Five"
+     }
+    ]
+   },
+   {
+    "created": "2018-04-17T01:58:38.271+0000",
+    "items": [
+     {
+      "field": "Sprint",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": "4936, 4938, 4966",
+      "fromString": "Three, Four, Five",
+      "to": "4936, 4938, 4966, 4974",
+      "toString": "Three, Four, Five, Six"
+     }
+    ]
+   },
+   {
+    "created": "2018-07-04T00:50:54.317+0000",
+    "items": [
+     {
+      "field": "Sprint",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": "4936, 4938, 4966, 4974",
+      "fromString": "Three, Four, Five, Six",
+      "to": "4936, 4938, 4966, 4974, 5117",
+      "toString": "Three, Four, Five, Six, Eleven"
+     }
+    ]
+   },
+   {
+    "created": "2018-07-24T01:29:30.249+0000",
+    "items": [
+     {
+      "field": "Sprint",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": "4936, 4938, 4966, 4974, 5117",
+      "fromString": "Three, Four, Five, Six, Eleven",
+      "to": "4936, 4938, 4966, 4974, 5117, 5118",
+      "toString": "Three, Four, Five, Six, Eleven, Twelve"
+     }
+    ]
+   },
+   {
+    "created": "2018-08-07T01:22:52.216+0000",
+    "items": [
+     {
+      "field": "Sprint",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": "4936, 4938, 4966, 4974, 5117, 5118",
+      "fromString": "Three, Four, Five, Six, Eleven, Twelve",
+      "to": "4936, 4938, 4966, 4974, 5117, 5118, 5119",
+      "toString": "Three, Four, Five, Six, Eleven, Twelve, Thirteen"
+     }
+    ]
+   },
+   {
+    "created": "2018-09-10T06:18:59.620+0000",
+    "items": [
+     {
+      "field": "resolution",
+      "fieldtype": "jira",
+      "fieldId": null,
+      "from": null,
+      "fromString": null,
+      "to": "1",
+      "toString": "Fixed"
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,186 @@
+sample_no,sprint,issue_key,url,recon_class,recon_sp,recon_completed
+1,Mesosphere Sprint 57,MESOS-6905,https://issues.apache.org/jira/browse/MESOS-6905,committed,3.0,Y
+1,Mesosphere Sprint 57,MESOS-7364,https://issues.apache.org/jira/browse/MESOS-7364,added,,n/a
+1,Mesosphere Sprint 57,MESOS-7595,https://issues.apache.org/jira/browse/MESOS-7595,added,,n/a
+1,Mesosphere Sprint 57,MESOS-7312,https://issues.apache.org/jira/browse/MESOS-7312,added,3.0,n/a
+2,Studio 1: RI-24 65,MESOS-10050,https://issues.apache.org/jira/browse/MESOS-10050,committed,5.0,N
+2,Studio 1: RI-24 65,MESOS-10076,https://issues.apache.org/jira/browse/MESOS-10076,committed,3.0,N
+2,Studio 1: RI-24 65,MESOS-10077,https://issues.apache.org/jira/browse/MESOS-10077,committed,3.0,N
+2,Studio 1: RI-24 65,MESOS-10079,https://issues.apache.org/jira/browse/MESOS-10079,committed,5.0,N
+2,Studio 1: RI-24 65,MESOS-9847,https://issues.apache.org/jira/browse/MESOS-9847,committed,5.0,Y
+2,Studio 1: RI-24 65,MESOS-10064,https://issues.apache.org/jira/browse/MESOS-10064,committed,3.0,N
+2,Studio 1: RI-24 65,MESOS-10067,https://issues.apache.org/jira/browse/MESOS-10067,committed,1.0,N
+2,Studio 1: RI-24 65,MESOS-10045,https://issues.apache.org/jira/browse/MESOS-10045,committed,3.0,N
+2,Studio 1: RI-24 65,MESOS-10051,https://issues.apache.org/jira/browse/MESOS-10051,committed,2.0,N
+2,Studio 1: RI-24 65,MESOS-10093,https://issues.apache.org/jira/browse/MESOS-10093,added,,n/a
+3,2014 Sprint 08,TISTUD-6127,https://jira.appcelerator.org/browse/TISTUD-6127,committed,13.0,Y
+3,2014 Sprint 08,TISTUD-4689,https://jira.appcelerator.org/browse/TISTUD-4689,committed,8.0,N
+3,2014 Sprint 08,TISTUD-6234,https://jira.appcelerator.org/browse/TISTUD-6234,committed,5.0,Y
+3,2014 Sprint 08,TISTUD-3374,https://jira.appcelerator.org/browse/TISTUD-3374,committed,5.0,Y
+3,2014 Sprint 08,TISTUD-6299,https://jira.appcelerator.org/browse/TISTUD-6299,committed,8.0,Y
+3,2014 Sprint 08,TISTUD-6198,https://jira.appcelerator.org/browse/TISTUD-6198,committed,3.0,Y
+3,2014 Sprint 08,TISTUD-6317,https://jira.appcelerator.org/browse/TISTUD-6317,committed,5.0,Y
+3,2014 Sprint 08,TISTUD-6345,https://jira.appcelerator.org/browse/TISTUD-6345,added,,n/a
+3,2014 Sprint 08,TISTUD-6330,https://jira.appcelerator.org/browse/TISTUD-6330,added,,n/a
+3,2014 Sprint 08,TISTUD-6265,https://jira.appcelerator.org/browse/TISTUD-6265,added,5.0,n/a
+4,2014 Sprint 25 Documentation,TIDOC-1935,https://jira.appcelerator.org/browse/TIDOC-1935,committed,3.0,N
+4,2014 Sprint 25 Documentation,TIDOC-2040,https://jira.appcelerator.org/browse/TIDOC-2040,committed,8.0,N
+4,2014 Sprint 25 Documentation,TIDOC-2008,https://jira.appcelerator.org/browse/TIDOC-2008,committed,2.0,N
+4,2014 Sprint 25 Documentation,TIDOC-2009,https://jira.appcelerator.org/browse/TIDOC-2009,committed,3.0,Y
+4,2014 Sprint 25 Documentation,TIDOC-1999,https://jira.appcelerator.org/browse/TIDOC-1999,committed,3.0,N
+4,2014 Sprint 25 Documentation,TIDOC-1849,https://jira.appcelerator.org/browse/TIDOC-1849,committed,13.0,Y
+4,2014 Sprint 25 Documentation,TIDOC-2041,https://jira.appcelerator.org/browse/TIDOC-2041,committed,13.0,N
+4,2014 Sprint 25 Documentation,TIDOC-2046,https://jira.appcelerator.org/browse/TIDOC-2046,added,,n/a
+4,2014 Sprint 25 Documentation,TIDOC-2049,https://jira.appcelerator.org/browse/TIDOC-2049,added,,n/a
+4,2014 Sprint 25 Documentation,TIDOC-1930,https://jira.appcelerator.org/browse/TIDOC-1930,added,,n/a
+5,2015 Sprint 14 Tooling,TIMOB-18840,https://jira.appcelerator.org/browse/TIMOB-18840,committed,5.0,N
+5,2015 Sprint 14 Tooling,TIMOB-18873,https://jira.appcelerator.org/browse/TIMOB-18873,committed,5.0,Y
+5,2015 Sprint 14 Tooling,TIMOB-18351,https://jira.appcelerator.org/browse/TIMOB-18351,committed,5.0,Y
+5,2015 Sprint 14 Tooling,CLI-624,https://jira.appcelerator.org/browse/CLI-624,committed,5.0,N
+5,2015 Sprint 14 Tooling,CLI-517,https://jira.appcelerator.org/browse/CLI-517,committed,5.0,N
+5,2015 Sprint 14 Tooling,TIMOB-19000,https://jira.appcelerator.org/browse/TIMOB-19000,committed,8.0,N
+5,2015 Sprint 14 Tooling,CLI-700,https://jira.appcelerator.org/browse/CLI-700,committed,5.0,N
+5,2015 Sprint 14 Tooling,ALOY-1226,https://jira.appcelerator.org/browse/ALOY-1226,added,3.0,n/a
+5,2015 Sprint 14 Tooling,TIMOB-19226,https://jira.appcelerator.org/browse/TIMOB-19226,added,,n/a
+5,2015 Sprint 14 Tooling,CLI-734,https://jira.appcelerator.org/browse/CLI-734,added,,n/a
+6,2017 Sprint 11 Studio,TISTUD-8746,https://jira.appcelerator.org/browse/TISTUD-8746,committed,5.0,N
+6,2017 Sprint 11 Studio,TISTUD-8770,https://jira.appcelerator.org/browse/TISTUD-8770,committed,5.0,N
+6,2017 Sprint 11 Studio,TISTUD-8765,https://jira.appcelerator.org/browse/TISTUD-8765,committed,8.0,N
+6,2017 Sprint 11 Studio,TISTUD-8726,https://jira.appcelerator.org/browse/TISTUD-8726,committed,8.0,N
+6,2017 Sprint 11 Studio,TISTUD-8747,https://jira.appcelerator.org/browse/TISTUD-8747,added,5.0,n/a
+6,2017 Sprint 11 Studio,TISTUD-8745,https://jira.appcelerator.org/browse/TISTUD-8745,added,,n/a
+6,2017 Sprint 11 Studio,TISTUD-8740,https://jira.appcelerator.org/browse/TISTUD-8740,added,8.0,n/a
+7,sprint 32 2019 - Sentinel,TIDOC-3358,https://jira.appcelerator.org/browse/TIDOC-3358,committed,2.0,N
+7,sprint 32 2019 - Sentinel,TIDOC-484,https://jira.appcelerator.org/browse/TIDOC-484,committed,,N
+7,sprint 32 2019 - Sentinel,TIDOC-3354,https://jira.appcelerator.org/browse/TIDOC-3354,committed,,N
+7,sprint 32 2019 - Sentinel,TIDOC-3334,https://jira.appcelerator.org/browse/TIDOC-3334,committed,16.0,N
+8,2.9.0 m3,FE-1071,https://jira.atlassian.com/browse/FE-1071,committed,1.0,Y
+8,2.9.0 m3,FE-4150,https://jira.atlassian.com/browse/FE-4150,committed,5.0,Y
+8,2.9.0 m3,FE-2855,https://jira.atlassian.com/browse/FE-2855,committed,1.0,N
+9,Sprint 35,CWD-3345,https://jira.atlassian.com/browse/CWD-3345,committed,5.0,N
+9,Sprint 35,CWD-3388,https://jira.atlassian.com/browse/CWD-3388,committed,2.0,N
+9,Sprint 35,CWD-3495,https://jira.atlassian.com/browse/CWD-3495,added,,n/a
+9,Sprint 35,CWD-3522,https://jira.atlassian.com/browse/CWD-3522,added,,n/a
+10,Thirteen,CONFSERVER-56186,https://jira.atlassian.com/browse/CONFSERVER-56186,committed,,N
+10,Thirteen,CONFSERVER-35681,https://jira.atlassian.com/browse/CONFSERVER-35681,committed,2.0,N
+10,Thirteen,CONFSERVER-45189,https://jira.atlassian.com/browse/CONFSERVER-45189,committed,8.0,N
+10,Thirteen,CONFSERVER-55981,https://jira.atlassian.com/browse/CONFSERVER-55981,committed,,Y
+10,Thirteen,CONFSERVER-56135,https://jira.atlassian.com/browse/CONFSERVER-56135,added,,n/a
+10,Thirteen,CONFSERVER-56252,https://jira.atlassian.com/browse/CONFSERVER-56252,added,,n/a
+10,Thirteen,CONFSERVER-56238,https://jira.atlassian.com/browse/CONFSERVER-56238,added,,n/a
+11,Ice cream - Experience,CONFSERVER-34990,https://jira.atlassian.com/browse/CONFSERVER-34990,committed,,N
+11,Ice cream - Experience,CONFSERVER-35478,https://jira.atlassian.com/browse/CONFSERVER-35478,committed,3.0,N
+11,Ice cream - Experience,CONFSERVER-54063,https://jira.atlassian.com/browse/CONFSERVER-54063,committed,2.0,N
+12,Juncusol diacetate,CONFSERVER-35196,https://jira.atlassian.com/browse/CONFSERVER-35196,committed,3.0,N
+12,Juncusol diacetate,CONFSERVER-59098,https://jira.atlassian.com/browse/CONFSERVER-59098,committed,,Y
+12,Juncusol diacetate,CONFSERVER-58425,https://jira.atlassian.com/browse/CONFSERVER-58425,added,,n/a
+12,Juncusol diacetate,CONFSERVER-59164,https://jira.atlassian.com/browse/CONFSERVER-59164,added,,n/a
+13,12,INDY-479,https://jira.hyperledger.org/browse/INDY-479,committed,13.0,N
+13,12,INDY-476,https://jira.hyperledger.org/browse/INDY-476,committed,,N
+13,12,INDY-796,https://jira.hyperledger.org/browse/INDY-796,committed,,N
+13,12,INDY-744,https://jira.hyperledger.org/browse/INDY-744,committed,,N
+13,12,INDY-756,https://jira.hyperledger.org/browse/INDY-756,committed,3.0,N
+13,12,INDY-754,https://jira.hyperledger.org/browse/INDY-754,committed,5.0,N
+13,12,INDY-484,https://jira.hyperledger.org/browse/INDY-484,committed,,N
+13,12,INDY-808,https://jira.hyperledger.org/browse/INDY-808,added,,n/a
+13,12,INDY-26,https://jira.hyperledger.org/browse/INDY-26,added,,n/a
+13,12,INDY-840,https://jira.hyperledger.org/browse/INDY-840,added,,n/a
+14,Indy Aries 20.01,IS-1413,https://jira.hyperledger.org/browse/IS-1413,committed,,Y
+14,Indy Aries 20.01,IS-1408,https://jira.hyperledger.org/browse/IS-1408,committed,5.0,N
+14,Indy Aries 20.01,IS-1349,https://jira.hyperledger.org/browse/IS-1349,committed,,N
+14,Indy Aries 20.01,IS-1467,https://jira.hyperledger.org/browse/IS-1467,committed,,N
+14,Indy Aries 20.01,IS-1387,https://jira.hyperledger.org/browse/IS-1387,committed,,N
+14,Indy Aries 20.01,IS-1422,https://jira.hyperledger.org/browse/IS-1422,committed,,N
+14,Indy Aries 20.01,IS-1468,https://jira.hyperledger.org/browse/IS-1468,committed,3.0,Y
+14,Indy Aries 20.01,IS-1472,https://jira.hyperledger.org/browse/IS-1472,added,,n/a
+14,Indy Aries 20.01,IS-1450,https://jira.hyperledger.org/browse/IS-1450,added,8.0,n/a
+14,Indy Aries 20.01,IS-1415,https://jira.hyperledger.org/browse/IS-1415,added,,n/a
+15,Alert Production X16 - 04,DM-3704,https://jira.lsstcorp.org/browse/DM-3704,committed,10.0,N
+15,Alert Production X16 - 04,DM-5695,https://jira.lsstcorp.org/browse/DM-5695,committed,8.0,N
+15,Alert Production X16 - 04,DM-5414,https://jira.lsstcorp.org/browse/DM-5414,committed,2.0,Y
+15,Alert Production X16 - 04,DM-5298,https://jira.lsstcorp.org/browse/DM-5298,committed,8.0,Y
+15,Alert Production X16 - 04,DM-5701,https://jira.lsstcorp.org/browse/DM-5701,committed,2.0,Y
+15,Alert Production X16 - 04,DM-5101,https://jira.lsstcorp.org/browse/DM-5101,committed,1.0,Y
+15,Alert Production X16 - 04,DM-5702,https://jira.lsstcorp.org/browse/DM-5702,committed,8.0,Y
+15,Alert Production X16 - 04,DM-5776,https://jira.lsstcorp.org/browse/DM-5776,added,,n/a
+15,Alert Production X16 - 04,DM-5791,https://jira.lsstcorp.org/browse/DM-5791,added,,n/a
+15,Alert Production X16 - 04,DM-5798,https://jira.lsstcorp.org/browse/DM-5798,added,4.0,n/a
+16,DRP F17-1,DM-10517,https://jira.lsstcorp.org/browse/DM-10517,committed,1.0,Y
+16,DRP F17-1,DM-10878,https://jira.lsstcorp.org/browse/DM-10878,committed,1.0,Y
+16,DRP F17-1,DM-10005,https://jira.lsstcorp.org/browse/DM-10005,committed,8.0,N
+16,DRP F17-1,DM-10872,https://jira.lsstcorp.org/browse/DM-10872,committed,1.5,Y
+16,DRP F17-1,DM-10860,https://jira.lsstcorp.org/browse/DM-10860,committed,10.0,N
+16,DRP F17-1,DM-10619,https://jira.lsstcorp.org/browse/DM-10619,committed,10.0,N
+16,DRP F17-1,DM-10813,https://jira.lsstcorp.org/browse/DM-10813,committed,2.0,Y
+16,DRP F17-1,DM-11166,https://jira.lsstcorp.org/browse/DM-11166,added,,n/a
+16,DRP F17-1,DM-11091,https://jira.lsstcorp.org/browse/DM-11091,added,1.0,n/a
+16,DRP F17-1,DM-11012,https://jira.lsstcorp.org/browse/DM-11012,added,1.0,n/a
+17,DRP S18-2,DM-10964,https://jira.lsstcorp.org/browse/DM-10964,committed,10.0,Y
+17,DRP S18-2,DM-12424,https://jira.lsstcorp.org/browse/DM-12424,committed,4.0,Y
+17,DRP S18-2,DM-11909,https://jira.lsstcorp.org/browse/DM-11909,committed,10.0,N
+17,DRP S18-2,DM-12592,https://jira.lsstcorp.org/browse/DM-12592,committed,10.0,N
+17,DRP S18-2,DM-11173,https://jira.lsstcorp.org/browse/DM-11173,committed,1.0,N
+17,DRP S18-2,DM-11316,https://jira.lsstcorp.org/browse/DM-11316,committed,13.0,N
+17,DRP S18-2,DM-12426,https://jira.lsstcorp.org/browse/DM-12426,committed,3.0,Y
+17,DRP S18-2,DM-13224,https://jira.lsstcorp.org/browse/DM-13224,added,0.5,n/a
+17,DRP S18-2,DM-13268,https://jira.lsstcorp.org/browse/DM-13268,added,3.0,n/a
+17,DRP S18-2,DM-13267,https://jira.lsstcorp.org/browse/DM-13267,added,2.0,n/a
+18,Java Sprint 29,JAVA-1711,https://jira.mongodb.org/browse/JAVA-1711,committed,,N
+18,Java Sprint 29,JAVA-2041,https://jira.mongodb.org/browse/JAVA-2041,committed,,Y
+18,Java Sprint 29,JAVA-1282,https://jira.mongodb.org/browse/JAVA-1282,committed,1.0,N
+18,Java Sprint 29,JAVA-2032,https://jira.mongodb.org/browse/JAVA-2032,committed,,N
+18,Java Sprint 29,JAVA-1987,https://jira.mongodb.org/browse/JAVA-1987,committed,,Y
+18,Java Sprint 29,JAVA-2009,https://jira.mongodb.org/browse/JAVA-2009,added,,n/a
+18,Java Sprint 29,JAVA-2051,https://jira.mongodb.org/browse/JAVA-2051,added,,n/a
+18,Java Sprint 29,JAVA-2054,https://jira.mongodb.org/browse/JAVA-2054,added,,n/a
+19,Activity Sprint 11,MDL-67812,https://tracker.moodle.org/browse/MDL-67812,committed,7.0,N
+19,Activity Sprint 11,MDL-68141,https://tracker.moodle.org/browse/MDL-68141,committed,3.0,Y
+19,Activity Sprint 11,MDL-67884,https://tracker.moodle.org/browse/MDL-67884,committed,3.0,N
+19,Activity Sprint 11,MDL-68360,https://tracker.moodle.org/browse/MDL-68360,committed,5.0,N
+19,Activity Sprint 11,MDL-68358,https://tracker.moodle.org/browse/MDL-68358,committed,7.0,N
+19,Activity Sprint 11,MDL-67587,https://tracker.moodle.org/browse/MDL-67587,committed,1.0,Y
+19,Activity Sprint 11,MDL-68235,https://tracker.moodle.org/browse/MDL-68235,committed,3.0,N
+19,Activity Sprint 11,MDL-68129,https://tracker.moodle.org/browse/MDL-68129,committed,1.0,N
+19,Activity Sprint 11,MDL-68112,https://tracker.moodle.org/browse/MDL-68112,committed,1.0,Y
+19,Activity Sprint 11,MDL-68370,https://tracker.moodle.org/browse/MDL-68370,added,5.0,n/a
+20,ESB Everest 4,MULE-7467,https://www.mulesoft.org/jira/browse/MULE-7467,committed,0.0,N
+20,ESB Everest 4,MULE-7145,https://www.mulesoft.org/jira/browse/MULE-7145,committed,5.0,Y
+20,ESB Everest 4,MULE-7258,https://www.mulesoft.org/jira/browse/MULE-7258,committed,8.0,Y
+20,ESB Everest 4,MULE-7543,https://www.mulesoft.org/jira/browse/MULE-7543,committed,1.0,Y
+20,ESB Everest 4,MULE-7280,https://www.mulesoft.org/jira/browse/MULE-7280,committed,5.0,N
+20,ESB Everest 4,MULE-7559,https://www.mulesoft.org/jira/browse/MULE-7559,added,,n/a
+20,ESB Everest 4,MULE-7574,https://www.mulesoft.org/jira/browse/MULE-7574,added,,n/a
+20,ESB Everest 4,MULE-7575,https://www.mulesoft.org/jira/browse/MULE-7575,added,,n/a
+21,ESB Fitz Roy 3,MULE-7620,https://www.mulesoft.org/jira/browse/MULE-7620,committed,13.0,N
+21,ESB Fitz Roy 3,MULE-7650,https://www.mulesoft.org/jira/browse/MULE-7650,committed,8.0,Y
+21,ESB Fitz Roy 3,MULE-7644,https://www.mulesoft.org/jira/browse/MULE-7644,committed,8.0,Y
+21,ESB Fitz Roy 3,MULE-7642,https://www.mulesoft.org/jira/browse/MULE-7642,committed,0.0,Y
+21,ESB Fitz Roy 3,MULE-7638,https://www.mulesoft.org/jira/browse/MULE-7638,committed,8.0,Y
+21,ESB Fitz Roy 3,MULE-7646,https://www.mulesoft.org/jira/browse/MULE-7646,committed,8.0,N
+21,ESB Fitz Roy 3,MULE-7661,https://www.mulesoft.org/jira/browse/MULE-7661,added,,n/a
+21,ESB Fitz Roy 3,MULE-7673,https://www.mulesoft.org/jira/browse/MULE-7673,added,,n/a
+21,ESB Fitz Roy 3,MULE-7663,https://www.mulesoft.org/jira/browse/MULE-7663,added,,n/a
+22,Mule 4 Beta Release 2 06/08,MULE-12500,https://www.mulesoft.org/jira/browse/MULE-12500,committed,8.0,N
+22,Mule 4 Beta Release 2 06/08,MULE-12945,https://www.mulesoft.org/jira/browse/MULE-12945,committed,2.0,N
+22,Mule 4 Beta Release 2 06/08,MULE-12240,https://www.mulesoft.org/jira/browse/MULE-12240,committed,4.0,N
+22,Mule 4 Beta Release 2 06/08,MULE-12491,https://www.mulesoft.org/jira/browse/MULE-12491,committed,4.0,N
+22,Mule 4 Beta Release 2 06/08,MULE-12616,https://www.mulesoft.org/jira/browse/MULE-12616,committed,1.0,Y
+22,Mule 4 Beta Release 2 06/08,MULE-12603,https://www.mulesoft.org/jira/browse/MULE-12603,committed,0.0,Y
+22,Mule 4 Beta Release 2 06/08,MULE-12614,https://www.mulesoft.org/jira/browse/MULE-12614,committed,2.0,Y
+22,Mule 4 Beta Release 2 06/08,MULE-12693,https://www.mulesoft.org/jira/browse/MULE-12693,added,,n/a
+22,Mule 4 Beta Release 2 06/08,MULE-12635,https://www.mulesoft.org/jira/browse/MULE-12635,added,,n/a
+22,Mule 4 Beta Release 2 06/08,MULE-12692,https://www.mulesoft.org/jira/browse/MULE-12692,added,,n/a
+23,Formats Team - Sprint 95,NEXUS-12711,https://issues.sonatype.org/browse/NEXUS-12711,committed,3.0,N
+23,Formats Team - Sprint 95,NEXUS-13137,https://issues.sonatype.org/browse/NEXUS-13137,added,,n/a
+23,Formats Team - Sprint 95,NEXUS-12869,https://issues.sonatype.org/browse/NEXUS-12869,added,3.0,n/a
+23,Formats Team - Sprint 95,NEXUS-13140,https://issues.sonatype.org/browse/NEXUS-13140,added,,n/a
+24,Sprint 2,XD-23,https://jira.spring.io/browse/XD-23,committed,1.0,Y
+24,Sprint 2,XD-43,https://jira.spring.io/browse/XD-43,committed,2.0,N
+24,Sprint 2,XD-45,https://jira.spring.io/browse/XD-45,committed,1.0,N
+24,Sprint 2,XD-47,https://jira.spring.io/browse/XD-47,committed,1.0,Y
+24,Sprint 2,XD-1,https://jira.spring.io/browse/XD-1,committed,1.0,Y
+24,Sprint 2,XD-13,https://jira.spring.io/browse/XD-13,committed,2.0,N
+24,Sprint 2,XD-11,https://jira.spring.io/browse/XD-11,committed,3.0,N
+24,Sprint 2,XD-54,https://jira.spring.io/browse/XD-54,added,1.0,n/a
+24,Sprint 2,XD-57,https://jira.spring.io/browse/XD-57,added,1.0,n/a
+24,Sprint 2,XD-51,https://jira.spring.io/browse/XD-51,added,1.0,n/a

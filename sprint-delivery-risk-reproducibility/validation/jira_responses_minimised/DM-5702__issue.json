@@ -1,0 +1,25 @@
+{
+ "key": "DM-5702",
+ "names": {
+  "customfield_10020": "Sprint",
+  "customfield_10034": "Story Points"
+ },
+ "fields": {
+  "created": "2016-04-01T07:40:55.000-0700",
+  "resolution": {
+   "name": "Done"
+  },
+  "resolutiondate": "2016-04-20T09:59:18.000-0700",
+  "customfield_10020": [
+   {
+    "id": 208,
+    "name": "Alert Production X16 - 04",
+    "state": "closed",
+    "startDate": "2016-04-01T23:27:14.724Z",
+    "endDate": "2016-04-29T22:27:00.000Z",
+    "completeDate": "2016-05-02T19:39:40.368Z"
+   }
+  ],
+  "customfield_10034": 8.0
+ }
+}

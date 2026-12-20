@@ -1,0 +1,1041 @@
+issue_key,source_file,created_day,resolved_day,status,type,priority,resolution,sprint,story_points
+MESOS-6905,0a0fdb55-MESOS-6905_1.doc,2017-01-11,2017-05-22,Resolved,Improvement,Major,Fixed,Mesosphere Sprint 57,3.0
+MESOS-7647,69479b38-ASF_Jira_2026-12-16T07_56_19_0000.doc,2017-06-08,2017-10-12,Resolved,Task,Major,Fixed,Mesosphere Sprint 57,
+MESOS-7640,69479b38-ASF_Jira_2026-12-16T07_56_19_0000.doc,2017-06-07,2017-06-13,Resolved,Bug,Blocker,Fixed,Mesosphere Sprint 57,2.0
+MESOS-7631,69479b38-ASF_Jira_2026-12-16T07_56_19_0000.doc,2017-06-06,2017-06-16,Resolved,Task,Major,Fixed,"Mesosphere Sprint 57, Mesosphere Sprint 58",
+MESOS-7624,69479b38-ASF_Jira_2026-12-16T07_56_19_0000.doc,2017-06-05,2017-06-13,Resolved,Task,Major,Fixed,Mesosphere Sprint 57,3.0
+MESOS-7594,69479b38-ASF_Jira_2026-12-16T07_56_19_0000.doc,2017-05-31,2017-11-23,Resolved,Task,Major,Done,"Mesosphere Sprint 57, Mesosphere Sprint 62, Mesosphere Sprint 63, Mesosphere Sprint 64, Mesosphere Sprint 66, Mesosphere Sprint 67, Mesosphere Sprint 68",5.0
+MESOS-7593,69479b38-ASF_Jira_2026-12-16T07_56_19_0000.doc,2017-05-31,2017-07-11,Resolved,Task,Major,Won't Do,Mesosphere Sprint 57,
+MESOS-7581,69479b38-ASF_Jira_2026-12-16T07_56_19_0000.doc,2017-05-29,2017-06-08,Resolved,Bug,Major,Fixed,Mesosphere Sprint 57,1.0
+MESOS-7578,69479b38-ASF_Jira_2026-12-16T07_56_19_0000.doc,2017-05-26,2017-10-14,Resolved,Task,Major,Fixed,Mesosphere Sprint 57,5.0
+MESOS-7575,69479b38-ASF_Jira_2026-12-16T07_56_19_0000.doc,2017-05-26,,Accepted,Epic,Major,Unresolved,Mesosphere Sprint 57,12.0
+MESOS-7571,69479b38-ASF_Jira_2026-12-16T07_56_19_0000.doc,2017-05-26,2017-06-30,Resolved,Task,Major,Fixed,Mesosphere Sprint 57,2.0
+MESOS-7570,69479b38-ASF_Jira_2026-12-16T07_56_19_0000.doc,2017-05-26,2017-10-12,Resolved,Task,Major,Fixed,Mesosphere Sprint 57,5.0
+MESOS-7546,69479b38-ASF_Jira_2026-12-16T07_56_19_0000.doc,2017-05-22,2017-05-30,Resolved,Bug,Critical,Fixed,Mesosphere Sprint 57,3.0
+MESOS-7542,69479b38-ASF_Jira_2026-12-16T07_56_19_0000.doc,2017-05-22,2017-06-02,Resolved,Improvement,Major,Duplicate,Mesosphere Sprint 57,3.0
+MESOS-7540,69479b38-ASF_Jira_2026-12-16T07_56_19_0000.doc,2017-05-22,2017-05-27,Resolved,Improvement,Major,Implemented,Mesosphere Sprint 57,1.0
+MESOS-7514,69479b38-ASF_Jira_2026-12-16T07_56_19_0000.doc,2017-05-16,2017-08-14,Resolved,Bug,Major,Fixed,"Mesosphere Sprint 57, Mesosphere Sprint 58, Mesosphere Sprint 59, Mesosphere Sprint 60, Mesosphere Sprint 61",5.0
+MESOS-7502,69479b38-ASF_Jira_2026-12-16T07_56_19_0000.doc,2017-05-11,2017-05-12,Resolved,Bug,Major,Fixed,Mesosphere Sprint 57,1.0
+MESOS-7488,69479b38-ASF_Jira_2026-12-16T07_56_19_0000.doc,2017-05-10,2017-07-07,Resolved,Task,Major,Fixed,"Mesosphere Sprint 57, Mesosphere Sprint 58",5.0
+MESOS-7449,69479b38-ASF_Jira_2026-12-16T07_56_19_0000.doc,2017-05-01,2017-05-26,Resolved,Task,Major,Fixed,"Mesosphere Sprint 55, Mesosphere Sprint 56, Mesosphere Sprint 57",5.0
+MESOS-7444,69479b38-ASF_Jira_2026-12-16T07_56_19_0000.doc,2017-05-01,2017-09-29,Resolved,Task,Major,Fixed,"Mesosphere Sprint 56, Mesosphere Sprint 57, Mesosphere Sprint 58",5.0
+MESOS-7443,69479b38-ASF_Jira_2026-12-16T07_56_19_0000.doc,2017-05-01,2017-09-29,Resolved,Task,Major,Fixed,"Mesosphere Sprint 56, Mesosphere Sprint 57, Mesosphere Sprint 58",2.0
+MESOS-7431,69479b38-ASF_Jira_2026-12-16T07_56_19_0000.doc,2017-04-27,2017-05-16,Resolved,Bug,Blocker,Fixed,Mesosphere Sprint 57,5.0
+MESOS-7423,69479b38-ASF_Jira_2026-12-16T07_56_19_0000.doc,2017-04-25,,In Progress,Task,Major,Unresolved,Mesosphere Sprint 57,3.0
+MESOS-7418,69479b38-ASF_Jira_2026-12-16T07_56_19_0000.doc,2017-04-24,2017-05-22,Resolved,Improvement,Major,Fixed,"Mesosphere Sprint 55, Mesosphere Sprint 57",
+MESOS-7417,69479b38-ASF_Jira_2026-12-16T07_56_19_0000.doc,2017-04-24,2017-05-25,Resolved,Task,Major,Fixed,"Mesosphere Sprint 55, Mesosphere Sprint 56, Mesosphere Sprint 57",8.0
+MESOS-7416,69479b38-ASF_Jira_2026-12-16T07_56_19_0000.doc,2017-04-24,2017-08-02,Resolved,Task,Major,Fixed,"Mesosphere Sprint 56, Mesosphere Sprint 57, Mesosphere Sprint 58, Mesosphere Sprint 59",5.0
+MESOS-7415,69479b38-ASF_Jira_2026-12-16T07_56_19_0000.doc,2017-04-24,2017-06-16,Resolved,Task,Major,Fixed,"Mesosphere Sprint 56, Mesosphere Sprint 57, Mesosphere Sprint 58",3.0
+MESOS-7414,69479b38-ASF_Jira_2026-12-16T07_56_19_0000.doc,2017-04-24,2017-06-22,Resolved,Task,Major,Fixed,"Mesosphere Sprint 56, Mesosphere Sprint 57, Mesosphere Sprint 58",5.0
+MESOS-7374,69479b38-ASF_Jira_2026-12-16T07_56_19_0000.doc,2017-04-10,2017-08-02,Resolved,Bug,Blocker,Fixed,"Mesosphere Sprint 57, Mesosphere Sprint 58, Mesosphere Sprint 59, Mesosphere Sprint 60",3.0
+MESOS-7364,69479b38-ASF_Jira_2026-12-16T07_56_19_0000.doc,2017-04-06,2017-05-17,Resolved,Improvement,Major,Fixed,"Mesosphere Sprint 54, Mesosphere Sprint 55, Mesosphere Sprint 56, Mesosphere Sprint 57",3.0
+MESOS-7347,69479b38-ASF_Jira_2026-12-16T07_56_19_0000.doc,2017-04-05,2017-05-31,Resolved,Task,Major,Done,"Mesosphere Sprint 55, Mesosphere Sprint 56, Mesosphere Sprint 57",8.0
+MESOS-7327,69479b38-ASF_Jira_2026-12-16T07_56_19_0000.doc,2017-03-30,2017-06-15,Resolved,Improvement,Major,Fixed,"Mesosphere Sprint 54, Mesosphere Sprint 55, Mesosphere Sprint 56, Mesosphere Sprint 57, Mesosphere Sprint 58",2.0
+MESOS-7314,69479b38-ASF_Jira_2026-12-16T07_56_19_0000.doc,2017-03-27,2017-10-13,Resolved,Task,Major,Done,"Mesosphere Sprint 55, Mesosphere Sprint 56, Mesosphere Sprint 57",5.0
+MESOS-7305,69479b38-ASF_Jira_2026-12-16T07_56_19_0000.doc,2017-03-24,2017-11-15,Resolved,Task,Major,Fixed,"Mesosphere Sprint 57, Mesosphere Sprint 58, Mesosphere Sprint 59, Mesosphere Sprint 60, Mesosphere Sprint 61, Mesosphere Sprint 62, Mesosphere Sprint 63, Mesosphere Sprint 64, Mesosphere Sprint 65, Mesosphere Sprint 66, Mesosphere Sprint 67, Mesosphere Sprint 68",8.0
+MESOS-7304,69479b38-ASF_Jira_2026-12-16T07_56_19_0000.doc,2017-03-24,2017-05-26,Resolved,Task,Major,Fixed,"Mesosphere Sprint 55, Mesosphere Sprint 56, Mesosphere Sprint 57",3.0
+MESOS-7193,69479b38-ASF_Jira_2026-12-16T07_56_19_0000.doc,2017-03-01,2017-05-17,Resolved,Bug,Major,Fixed,"Mesosphere Sprint 54, Mesosphere Sprint 55, Mesosphere Sprint 56, Mesosphere Sprint 57",5.0
+MESOS-7092,69479b38-ASF_Jira_2026-12-16T07_56_19_0000.doc,2017-02-09,2017-06-09,Resolved,Improvement,Major,Fixed,"Mesosphere Sprint 54, Mesosphere Sprint 55, Mesosphere Sprint 56, Mesosphere Sprint 57",5.0
+MESOS-7088,69479b38-ASF_Jira_2026-12-16T07_56_19_0000.doc,2017-02-09,2017-08-18,Resolved,Epic,Major,Fixed,"Mesosphere Sprint 56, Mesosphere Sprint 57",13.0
+MESOS-7007,69479b38-ASF_Jira_2026-12-16T07_56_19_0000.doc,2017-01-26,2017-12-22,Resolved,Bug,Major,Fixed,"Mesosphere Sprint 57, Mesosphere Sprint 58",3.0
+MESOS-6961,69479b38-ASF_Jira_2026-12-16T07_56_19_0000.doc,2017-01-20,2017-06-07,Resolved,Bug,Major,Fixed,Mesosphere Sprint 57,1.0
+MESOS-6916,69479b38-ASF_Jira_2026-12-16T07_56_19_0000.doc,2017-01-13,2017-06-09,Resolved,Bug,Major,Fixed,Mesosphere Sprint 57,2.0
+MESOS-8400,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-01-05,,Reviewable,Improvement,Blocker,Unresolved,Storage: RI-18 54,5.0
+MESOS-9857,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-06-24,,Open,Task,Blocker,Unresolved,,
+MESOS-7386,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-04-13,,Accepted,Bug,Critical,Unresolved,,
+MESOS-10233,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2021-10-29,,Open,Bug,Critical,Unresolved,,
+MESOS-9671,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-03-22,,In Progress,Task,Critical,Unresolved,,
+MESOS-7566,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-05-25,,Accepted,Bug,Critical,Unresolved,,
+MESOS-8038,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-09-28,,Reviewable,Bug,Critical,Unresolved,,
+MESOS-10105,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2020-03-20,,Open,Wish,Critical,Unresolved,,
+MESOS-10194,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2020-10-19,,Accepted,Bug,Critical,Unresolved,,
+MESOS-9006,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-06-18,,Accepted,Bug,Critical,Unresolved,,3.0
+MESOS-8096,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-10-15,,Accepted,Bug,Critical,Unresolved,"Mesosphere Sprint 66, Mesosphere Sprint 67, Mesosphere Sprint 68, Mesosphere Sprint 69, Mesosphere Sprint 70",5.0
+MESOS-10066,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-12-05,,Open,Bug,Critical,Unresolved,,
+MESOS-6405,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-10-17,,Accepted,Improvement,Critical,Unresolved,Mesosphere Sprint 45,3.0
+MESOS-10011,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-10-11,,Accepted,Bug,Critical,Unresolved,,
+MESOS-9967,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-09-15,,Open,Bug,Critical,Unresolved,,
+MESOS-8840,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-04-25,,Accepted,Bug,Critical,Unresolved,Containerization: RI-18 54,5.0
+MESOS-9536,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-01-25,,Accepted,Bug,Critical,Unresolved,"Containerization RI10 Spr 38, Containerization RI12 Sp 43, Containerization: RI-13 Sp 44, Containerization: RI13 Sp 45, Containerization: RI-18 54",3.0
+MESOS-9365,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-10-31,,Accepted,Bug,Critical,Unresolved,,
+MESOS-9781,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-05-13,,Open,Improvement,Critical,Unresolved,,
+MESOS-9355,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-10-25,,Accepted,Bug,Critical,Unresolved,Containerization: RI13 Sp 45,3.0
+MESOS-9393,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-11-16,,Accepted,Bug,Critical,Unresolved,,3.0
+MESOS-4664,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-02-12,,Accepted,Epic,Critical,Unresolved,,
+MESOS-8257,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-11-23,,Accepted,Bug,Critical,Unresolved,,
+MESOS-7911,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-08-23,,Accepted,Bug,Critical,Unresolved,"Mesosphere Sprint 74, Mesosphere Sprint 75",5.0
+MESOS-7721,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-06-26,,Accepted,Bug,Critical,Unresolved,,3.0
+MESOS-9579,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-02-15,,Accepted,Bug,Critical,Unresolved,,2.0
+MESOS-9500,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-12-21,,Open,Bug,Critical,Unresolved,,
+MESOS-9426,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-11-29,,Accepted,Bug,Critical,Unresolved,,5.0
+MESOS-7568,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-05-26,,Accepted,Improvement,Critical,Unresolved,,
+MESOS-1718,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2014-08-18,,Accepted,Improvement,Critical,Unresolved,"Twitter Mesos Q4 Sprint 3, Twitter Mesos Q4 Sprint 4, Twitter Mesos Q4 Sprint 5, Twitter Mesos Q4 Sprint 6",3.0
+MESOS-9053,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-07-06,,Accepted,Bug,Critical,Unresolved,,
+MESOS-7971,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-09-12,,Accepted,Bug,Critical,Unresolved,"Resource Mgmt R8 Sprint 35, Mesos Foundations R10 Sp 38",2.0
+MESOS-8803,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-04-18,,Accepted,Bug,Critical,Unresolved,,
+MESOS-7748,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-06-30,,Accepted,Bug,Critical,Unresolved,Mesosphere Sprint 58,8.0
+MESOS-8256,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-11-23,,Accepted,Bug,Critical,Unresolved,,
+MESOS-9071,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-07-11,,Open,Task,Critical,Unresolved,,3.0
+MESOS-7826,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-07-25,,Accepted,Improvement,Critical,Unresolved,,
+MESOS-6082,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-08-24,,Reviewable,Improvement,Critical,Unresolved,,
+MESOS-7191,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-02-28,,Open,Improvement,Critical,Unresolved,,
+MESOS-6136,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-09-07,,Open,Improvement,Critical,Unresolved,,
+MESOS-4770,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-02-24,,Accepted,Improvement,Critical,Unresolved,Mesosphere Sprint 32,
+MESOS-5183,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-04-12,,Open,Epic,Critical,Unresolved,,
+MESOS-1426,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2014-05-28,,Accepted,Improvement,Critical,Unresolved,,
+MESOS-4884,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-03-07,,Open,Improvement,Critical,Unresolved,,
+MESOS-3530,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-09-27,,Open,Improvement,Critical,Unresolved,,
+MESOS-3353,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-09-01,,Open,Improvement,Critical,Unresolved,,
+MESOS-1654,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2014-07-30,,Open,Story,Critical,Unresolved,,
+MESOS-10245,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2024-10-28,,Open,Bug,Major,Unresolved,,
+MESOS-10244,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2024-09-24,,Open,Bug,Major,Unresolved,,
+MESOS-9045,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-07-02,,Open,Bug,Major,Unresolved,,
+MESOS-10242,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2024-05-11,,Open,Bug,Major,Unresolved,,
+MESOS-7685,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-06-16,,Accepted,Bug,Major,Unresolved,,
+MESOS-7187,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-02-27,,Open,Bug,Major,Unresolved,,
+MESOS-8451,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-01-17,,Open,Bug,Major,Unresolved,,
+MESOS-8273,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-11-29,,Open,Bug,Major,Unresolved,,
+MESOS-1743,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2014-08-28,,Open,Bug,Major,Unresolved,,
+MESOS-9752,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-05-01,,Open,Task,Major,Unresolved,,
+MESOS-10241,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2023-07-30,,Open,Bug,Major,Unresolved,,
+MESOS-10240,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2023-07-30,,Open,Bug,Major,Unresolved,,
+MESOS-10239,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2022-09-13,,Open,Task,Major,Unresolved,,
+MESOS-10219,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2021-04-28,,Accepted,Bug,Major,Unresolved,,
+MESOS-8597,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-02-20,,Open,Task,Major,Unresolved,,
+MESOS-10227,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2021-08-19,,Open,Task,Major,Unresolved,,
+MESOS-10226,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2021-07-28,,Open,Bug,Major,Unresolved,,
+MESOS-10101,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2020-03-06,,Open,Improvement,Major,Unresolved,,
+MESOS-1648,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2014-07-28,,Reviewable,Improvement,Major,Unresolved,,
+MESOS-6127,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-09-05,,Open,Epic,Major,Unresolved,,
+MESOS-8817,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-04-21,,Open,Task,Major,Unresolved,,
+MESOS-10182,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2020-08-28,,Open,Bug,Major,Unresolved,,
+MESOS-10202,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2020-12-02,,Open,Improvement,Major,Unresolved,,
+MESOS-10201,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2020-11-23,,Open,Bug,Major,Unresolved,,
+MESOS-8823,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-04-23,,Accepted,Epic,Major,Unresolved,,
+MESOS-8729,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-03-23,,Accepted,Bug,Major,Unresolved,,5.0
+MESOS-9743,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-04-25,,Open,Bug,Major,Unresolved,,1.0
+MESOS-6608,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-11-18,,Open,Bug,Major,Unresolved,,
+MESOS-10197,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2020-11-04,,Open,Bug,Major,Unresolved,,
+MESOS-9322,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-10-16,,Open,Bug,Major,Unresolved,,
+MESOS-10195,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2020-11-03,,Open,Epic,Major,Unresolved,,
+MESOS-10181,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2020-08-28,,Open,Improvement,Major,Unresolved,,
+MESOS-10180,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2020-08-25,,Open,Task,Major,Unresolved,,
+MESOS-10178,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2020-08-18,,Open,Task,Major,Unresolved,,
+MESOS-10188,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2020-09-14,,Accepted,Bug,Major,Unresolved,,
+MESOS-10191,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2020-09-30,,Accepted,Task,Major,Unresolved,,
+MESOS-10185,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2020-09-07,,Open,Improvement,Major,Unresolved,,
+MESOS-10160,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2020-07-20,,Open,Improvement,Major,Unresolved,,
+MESOS-10085,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2020-01-06,,Accepted,Bug,Major,Unresolved,,
+MESOS-10158,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2020-07-07,,Open,Bug,Major,Unresolved,,
+MESOS-10145,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2020-07-01,,Open,Epic,Major,Unresolved,,
+MESOS-9636,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-03-07,,Open,Epic,Major,Unresolved,,
+MESOS-8590,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-02-16,,Open,Bug,Major,Unresolved,,
+MESOS-8370,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-01-02,,Open,Bug,Major,Unresolved,,
+MESOS-7866,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-08-08,,Open,Epic,Major,Unresolved,,
+MESOS-8689,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-03-19,,Open,Improvement,Major,Unresolved,,
+MESOS-9329,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-10-17,,Open,Bug,Major,Unresolved,,
+MESOS-3105,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-07-21,,Accepted,Task,Major,Unresolved,,3.0
+MESOS-8929,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-05-17,,Open,Improvement,Major,Unresolved,,
+MESOS-8996,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-06-14,,Open,Bug,Major,Unresolved,,
+MESOS-9005,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-06-18,,Open,Bug,Major,Unresolved,,
+MESOS-8118,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-10-20,,Accepted,Improvement,Major,Unresolved,,
+MESOS-8993,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-06-14,,Open,Bug,Major,Unresolved,,
+MESOS-7935,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-09-04,,Reviewable,Improvement,Major,Unresolved,,
+MESOS-9117,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-07-27,,Open,Task,Major,Unresolved,,
+MESOS-7528,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-05-19,,Open,Improvement,Major,Unresolved,,
+MESOS-9503,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-12-31,,Open,Wish,Major,Unresolved,,
+MESOS-9271,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-09-27,,Open,Bug,Major,Unresolved,,
+MESOS-10144,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2020-06-23,,Open,Bug,Major,Unresolved,,3.0
+MESOS-10133,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2020-05-26,,Open,Bug,Major,Unresolved,,
+MESOS-10138,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2020-06-06,,Open,Bug,Major,Unresolved,,
+MESOS-10139,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2020-06-10,,Open,Bug,Major,Unresolved,,
+MESOS-7884,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-08-11,,Open,Epic,Major,Unresolved,,
+MESOS-10136,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2020-05-28,,Open,Bug,Major,Unresolved,,
+MESOS-5795,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-07-06,,Open,Epic,Major,Unresolved,,
+MESOS-10130,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2020-05-18,,Open,Improvement,Major,Unresolved,,
+MESOS-10127,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2020-05-13,,Open,Bug,Major,Unresolved,,
+MESOS-8464,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-01-19,,Reviewable,Bug,Major,Unresolved,,
+MESOS-10091,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2020-01-28,,Open,Bug,Major,Unresolved,Studio 4: RI-23 64,
+MESOS-5011,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-03-23,,In Progress,Epic,Major,Unresolved,,
+MESOS-10093,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2020-02-05,,Accepted,Bug,Major,Unresolved,"Studio 1: RI-24 65, Studio 1: RI-23 66, Studio 1: RI-23 67, Studio 1: RI-23 68",2.0
+MESOS-8500,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-01-26,,In Progress,Epic,Major,Unresolved,,
+MESOS-10122,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2020-04-21,,Reviewable,Bug,Major,Unresolved,,
+MESOS-9109,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-07-24,,Accepted,Bug,Major,Unresolved,,
+MESOS-8824,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-04-23,,Reviewable,Bug,Major,Unresolved,,
+MESOS-9191,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-08-29,,Accepted,Bug,Major,Unresolved,"Mesosphere Sprint 2018-29, Mesosphere RI-6 Sprint 2018-30, Mesosphere RI-6 Sprint 2018-31",3.0
+MESOS-9189,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-08-29,,Accepted,Improvement,Major,Unresolved,,
+MESOS-9553,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-02-05,,Open,Improvement,Major,Unresolved,,
+MESOS-9654,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-03-15,,Open,Bug,Major,Unresolved,,
+MESOS-6568,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-11-09,,Reviewable,Improvement,Major,Unresolved,"Studio 4: RI-21 61, Studio 4: RI-22 62, Studio 4: RI-22 63, Studio 4: RI-23 64",3.0
+MESOS-10121,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2020-04-21,,Open,Task,Major,Unresolved,,
+MESOS-10108,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2020-04-02,,Open,Epic,Major,Unresolved,,13.0
+MESOS-10072,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-12-17,,Open,Task,Major,Unresolved,,3.0
+MESOS-10069,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-12-16,,Open,Task,Major,Unresolved,,3.0
+MESOS-7933,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-09-01,,Open,Bug,Major,Unresolved,,
+MESOS-7932,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-09-01,,Open,Bug,Major,Unresolved,,
+MESOS-7931,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-09-01,,Open,Bug,Major,Unresolved,,
+MESOS-6770,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-12-09,,Accepted,Improvement,Major,Unresolved,,2.0
+MESOS-5999,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-08-05,,Open,Bug,Major,Unresolved,,3.0
+MESOS-8757,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-04-03,,Accepted,Task,Major,Unresolved,,
+MESOS-10106,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2020-03-25,,Open,Epic,Major,Unresolved,,
+MESOS-9999,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-10-01,,Open,Task,Major,Unresolved,,2.0
+MESOS-9998,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-10-01,,Open,Task,Major,Unresolved,,3.0
+MESOS-9997,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-10-01,,Open,Task,Major,Unresolved,,3.0
+MESOS-9996,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-10-01,,Open,Task,Major,Unresolved,,1.0
+MESOS-9995,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-10-01,,Open,Task,Major,Unresolved,,1.0
+MESOS-9994,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-10-01,,Open,Task,Major,Unresolved,,1.0
+MESOS-9942,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-08-20,,Open,Improvement,Major,Unresolved,"Resource Mgmt: RI-17 Sprint 53, Resource Mgmt: RI-18 54, Resource Mgmt: RI-18 55",8.0
+MESOS-9943,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-08-20,,Open,Improvement,Major,Unresolved,,5.0
+MESOS-9674,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-03-22,,Open,Bug,Major,Unresolved,,
+MESOS-9927,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-08-06,,Open,Bug,Major,Unresolved,,
+MESOS-10014,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-10-18,,Accepted,Bug,Major,Unresolved,,
+MESOS-5255,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-04-22,,Accepted,Task,Major,Unresolved,,3.0
+MESOS-10099,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2020-02-27,,Open,Bug,Major,Unresolved,,
+MESOS-4659,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-02-11,,Accepted,Bug,Major,Unresolved,,
+MESOS-8895,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-05-08,,Open,Bug,Major,Unresolved,,
+MESOS-3865,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-11-10,,In Progress,Epic,Major,Unresolved,,
+MESOS-7747,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-06-30,,Reviewable,Improvement,Major,Unresolved,"Mesosphere Sprint 58, Mesosphere Sprint 59, Mesosphere Sprint 60, Mesosphere Sprint 61",3.0
+MESOS-7601,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-06-01,,Reviewable,Bug,Major,Unresolved,"Mesosphere Sprint 59, Mesosphere Sprint 62, Mesosphere Sprint 63, Mesosphere Sprint 64, Mesosphere Sprint 66",5.0
+MESOS-3982,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-11-23,,In Progress,Epic,Major,Unresolved,,
+MESOS-7425,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-04-25,,Accepted,Bug,Major,Unresolved,Mesosphere Sprint 69,3.0
+MESOS-4393,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-01-15,,Accepted,Task,Major,Unresolved,Mesosphere Sprint 28,8.0
+MESOS-3967,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-11-20,,Accepted,Task,Major,Unresolved,,8.0
+MESOS-4073,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-12-07,,Accepted,Improvement,Major,Unresolved,,3.0
+MESOS-4074,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-12-07,,Accepted,Task,Major,Unresolved,,5.0
+MESOS-4443,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-01-20,,Open,Improvement,Major,Unresolved,Mesosphere Sprint 28,3.0
+MESOS-5355,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-05-10,,Accepted,Bug,Major,Unresolved,,
+MESOS-8578,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-02-13,,Accepted,Bug,Major,Unresolved,,
+MESOS-10089,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2020-01-23,,Open,Bug,Major,Unresolved,,
+MESOS-6352,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-10-10,,Accepted,Bug,Major,Unresolved,,
+MESOS-9556,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-02-06,,Accepted,Improvement,Major,Unresolved,,8.0
+MESOS-7426,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-04-25,,Accepted,Epic,Major,Unresolved,,
+MESOS-1807,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2014-09-17,,Accepted,Improvement,Major,Unresolved,"Twitter Q4 Sprint 1, Twitter Mesos Q4 Sprint 2, Twitter Mesos Q4 Sprint 3",3.0
+MESOS-9848,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-06-17,,Open,Improvement,Major,Unresolved,,
+MESOS-9939,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-08-14,,Accepted,Bug,Major,Unresolved,Resource Mgmt: RI-17 Sprint 53,1.0
+MESOS-5074,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-03-31,,Open,Bug,Major,Unresolved,,
+MESOS-4574,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-02-01,,Open,Bug,Major,Unresolved,,
+MESOS-7517,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-05-17,,Open,Bug,Major,Unresolved,,
+MESOS-7516,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-05-16,,Open,Bug,Major,Unresolved,,
+MESOS-6773,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-12-10,,Open,Improvement,Major,Unresolved,,
+MESOS-6007,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-08-08,,Open,Epic,Major,Unresolved,,
+MESOS-8727,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-03-23,,Open,Bug,Major,Unresolved,,
+MESOS-10040,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-11-21,,Open,Improvement,Major,Unresolved,,
+MESOS-8163,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-11-02,,Accepted,Improvement,Major,Unresolved,,
+MESOS-10032,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-11-08,,Open,Improvement,Major,Unresolved,,
+MESOS-9896,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-07-17,,Accepted,Task,Major,Unresolved,,
+MESOS-9940,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-08-15,,Open,Bug,Major,Unresolved,Foundations: RI-18 54,
+MESOS-10024,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-10-31,,Accepted,Bug,Major,Unresolved,,
+MESOS-10029,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-11-05,,Accepted,Bug,Major,Unresolved,,
+MESOS-10030,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-11-05,,Open,Improvement,Major,Unresolved,,
+MESOS-8448,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-01-16,,Open,Story,Major,Unresolved,,
+MESOS-7694,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-06-19,,Accepted,Bug,Major,Unresolved,,
+MESOS-3210,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-08-05,,Accepted,Improvement,Major,Unresolved,,
+MESOS-9140,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-08-07,,Accepted,Improvement,Major,Unresolved,,
+MESOS-7974,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-09-13,,Accepted,Bug,Major,Unresolved,,
+MESOS-1360,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2014-05-13,,Open,Improvement,Major,Unresolved,,
+MESOS-9977,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-09-21,,Accepted,Bug,Major,Unresolved,,3.0
+MESOS-10020,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-10-24,,Open,Bug,Major,Unresolved,,
+MESOS-10025,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-11-01,,Open,Bug,Major,Unresolved,,
+MESOS-9880,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-07-03,,Accepted,Improvement,Major,Unresolved,Resource Mgmt: RI-17 Sprint 53,3.0
+MESOS-6481,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-10-25,,Open,Bug,Major,Unresolved,,
+MESOS-9359,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-10-27,,Open,Bug,Major,Unresolved,,
+MESOS-8879,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-05-04,,Open,Bug,Major,Unresolved,,
+MESOS-10022,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-10-30,,Open,Bug,Major,Unresolved,,
+MESOS-10021,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-10-30,,Open,Bug,Major,Unresolved,,
+MESOS-9391,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-11-15,,Open,Bug,Major,Unresolved,,
+MESOS-6620,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-11-21,,Open,Bug,Major,Unresolved,,
+MESOS-6515,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-10-31,,Open,Improvement,Major,Unresolved,,
+MESOS-6387,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-10-13,,Accepted,Improvement,Major,Unresolved,,
+MESOS-6897,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-01-10,,Open,Bug,Major,Unresolved,,
+MESOS-6554,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-11-04,,Accepted,Wish,Major,Unresolved,,
+MESOS-2916,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-06-23,,Accepted,Story,Major,Unresolved,,
+MESOS-8176,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-11-07,,Accepted,Bug,Major,Unresolved,,
+MESOS-9483,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-12-17,,Open,Bug,Major,Unresolved,,
+MESOS-10019,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-10-24,,Open,Bug,Major,Unresolved,,
+MESOS-9664,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-03-19,,Open,Bug,Major,Unresolved,,
+MESOS-9962,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-09-04,,Open,Bug,Major,Unresolved,"Foundations: RI-19 56, Foundations: RI-19 57",5.0
+MESOS-9773,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-05-07,,Accepted,Improvement,Major,Unresolved,,
+MESOS-9767,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-05-03,,Open,Task,Major,Unresolved,,
+MESOS-10005,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-10-04,,Accepted,Improvement,Major,Unresolved,,
+MESOS-9963,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-09-06,,Reviewable,Improvement,Major,Unresolved,"Containerization: RI-18 55, Containerization: RI-19 56, Containerization: RI-19 57",3.0
+MESOS-9595,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-02-21,,Open,Improvement,Major,Unresolved,,
+MESOS-10006,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-10-04,,Open,Bug,Major,Unresolved,,
+MESOS-1961,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2014-10-22,,Accepted,Epic,Major,Unresolved,,
+MESOS-6480,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-10-25,,Open,Task,Major,Unresolved,,
+MESOS-10000,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-10-01,,Open,Bug,Major,Unresolved,,
+MESOS-9780,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-05-12,,Open,Improvement,Major,Unresolved,,
+MESOS-8069,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-10-10,,Accepted,Bug,Major,Unresolved,"Mesosphere Sprint 75, Mesosphere Sprint 76",8.0
+MESOS-8802,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-04-18,,Accepted,Improvement,Major,Unresolved,"Mesosphere Sprint 2018-23, Mesosphere Sprint 2018-24, Mesosphere Sprint 2018-25, Mesosphere Sprint 2018-26, Mesosphere Sprint 2018-27, Mesosphere Sprint 2018-28",3.0
+MESOS-9957,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-08-30,,Open,Task,Major,Unresolved,Foundations: RI-18 55,5.0
+MESOS-9926,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-08-06,,Accepted,Bug,Major,Unresolved,Resource Mgmt: RI-17 Sprint 53,3.0
+MESOS-9460,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-12-07,,Accepted,Bug,Major,Unresolved,"Mesos Foundations R8 Sprint 35, Mesos Foundations R9 Sprint 36, Mesos Foundations R9 Sprint 37, Mesos Foundations R10 Sp 38, Mesos Foundations RI11 Sp 40, Mesos Foundations RI11 Sp 41",5.0
+MESOS-4553,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-01-29,,Accepted,Epic,Major,Unresolved,,
+MESOS-9976,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-09-20,,Open,Bug,Major,Unresolved,,
+MESOS-8582,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-02-14,,Accepted,Improvement,Major,Unresolved,,3.0
+MESOS-9859,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-06-24,,Open,Task,Major,Unresolved,,
+MESOS-5342,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-05-09,,Accepted,Improvement,Major,Unresolved,,
+MESOS-9970,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-09-17,,Open,Improvement,Major,Unresolved,,
+MESOS-9960,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-09-04,,Open,Bug,Major,Unresolved,,
+MESOS-8807,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-04-19,,Accepted,Bug,Major,Unresolved,,
+MESOS-9915,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-07-30,,Open,Improvement,Major,Unresolved,Resource Mgmt: RI-17 Sprint 53,8.0
+MESOS-9954,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-08-26,,Open,Bug,Major,Unresolved,,5.0
+MESOS-9242,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-09-18,,Accepted,Bug,Major,Unresolved,,
+MESOS-9282,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-10-01,,Accepted,Bug,Major,Unresolved,,
+MESOS-9569,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-02-13,,Open,Bug,Major,Unresolved,,
+MESOS-9855,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-06-21,,Open,Improvement,Major,Unresolved,,
+MESOS-9858,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-06-24,,Open,Improvement,Major,Unresolved,,
+MESOS-9955,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-08-28,,Reviewable,Improvement,Major,Unresolved,,
+MESOS-9959,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-09-04,,Open,Improvement,Major,Unresolved,,
+MESOS-9705,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-04-05,,Open,Epic,Major,Unresolved,,13.0
+MESOS-9744,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-04-26,,Open,Epic,Major,Unresolved,,
+MESOS-9923,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-08-02,,Accepted,Bug,Major,Unresolved,,
+MESOS-8983,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-06-06,,Accepted,Bug,Major,Unresolved,Mesos Foundations R9 Sprint 37,3.0
+MESOS-9953,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-08-24,,Open,Task,Major,Unresolved,,1.0
+MESOS-9951,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-08-22,,Open,Bug,Major,Unresolved,,
+MESOS-9899,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-07-19,,Open,Bug,Major,Unresolved,,2.0
+MESOS-9946,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-08-21,,Open,Bug,Major,Unresolved,,
+MESOS-9924,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-08-02,,Open,Bug,Major,Unresolved,,
+MESOS-9883,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-07-09,,Accepted,Improvement,Major,Unresolved,,
+MESOS-7353,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-04-06,,Open,Epic,Major,Unresolved,,
+MESOS-9945,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-08-20,,Accepted,Improvement,Major,Unresolved,,
+MESOS-7352,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-04-06,,Open,Epic,Major,Unresolved,,
+MESOS-5805,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-07-07,,Accepted,Bug,Major,Unresolved,,
+MESOS-9083,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-07-17,,Accepted,Bug,Major,Unresolved,"Resource Mgmt R8 Sprint 35, Mesos Foundations R10 Sp 38",2.0
+MESOS-9264,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-09-26,,Open,Bug,Major,Unresolved,,
+MESOS-7434,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-04-28,,Accepted,Bug,Major,Unresolved,Mesosphere Sprint 58,5.0
+MESOS-9467,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-12-11,,Open,Bug,Major,Unresolved,,
+MESOS-7441,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-04-30,,Accepted,Bug,Major,Unresolved,,
+MESOS-9936,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-08-13,,Open,Bug,Major,Unresolved,,
+MESOS-9912,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-07-29,,Accepted,Bug,Major,Unresolved,,
+MESOS-9339,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-10-21,,Accepted,Bug,Major,Unresolved,,
+MESOS-9575,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-02-14,,Accepted,Bug,Major,Unresolved,,
+MESOS-5542,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-06-03,,Open,Improvement,Major,Unresolved,,
+MESOS-2238,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-01-21,,Accepted,Improvement,Major,Unresolved,,
+MESOS-5122,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-04-05,,Open,Bug,Major,Unresolved,,
+MESOS-8254,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-11-21,,Accepted,Bug,Major,Unresolved,,
+MESOS-3968,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-11-20,,Accepted,Bug,Major,Unresolved,,
+MESOS-9921,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-08-01,,Open,Improvement,Major,Unresolved,,
+MESOS-9421,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-11-28,,Open,Bug,Major,Unresolved,Mesos Foundations R9 Sprint 37,3.0
+MESOS-9410,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-11-20,,Open,Bug,Major,Unresolved,,
+MESOS-9920,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-08-01,,Open,Bug,Major,Unresolved,,
+MESOS-9851,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-06-19,,Open,Bug,Major,Unresolved,,5.0
+MESOS-9918,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-07-31,,Open,Task,Major,Unresolved,,
+MESOS-1607,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2014-07-16,,Accepted,Epic,Major,Unresolved,,
+MESOS-7580,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-05-27,,Open,Wish,Major,Unresolved,,
+MESOS-9910,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-07-29,,Open,Bug,Major,Unresolved,,
+MESOS-7178,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-02-25,,Open,Task,Major,Unresolved,,
+MESOS-8501,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-01-26,,Accepted,Task,Major,Unresolved,,
+MESOS-9904,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-07-24,,Open,Bug,Major,Unresolved,,
+MESOS-9898,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-07-19,,Open,Improvement,Major,Unresolved,,
+MESOS-9897,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-07-19,,Accepted,Task,Major,Unresolved,,
+MESOS-8636,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-03-05,,Reviewable,Improvement,Major,Unresolved,,
+MESOS-9755,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-05-01,,Accepted,Wish,Major,Unresolved,,
+MESOS-8745,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-03-28,,Open,Improvement,Major,Unresolved,"Mesosphere Sprint 76, Mesosphere Sprint 77, Mesosphere Sprint 78, Mesosphere Sprint 79, Mesosphere Sprint 2018-20",2.0
+MESOS-9869,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-06-27,,Accepted,Task,Major,Unresolved,,
+MESOS-9800,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-05-28,,Open,Bug,Major,Unresolved,,
+MESOS-9891,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-07-12,,Open,Task,Major,Unresolved,,3.0
+MESOS-6566,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-11-09,,Accepted,Bug,Major,Unresolved,,
+MESOS-8342,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-12-18,,Accepted,Improvement,Major,Unresolved,,
+MESOS-5037,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-03-26,,Open,Bug,Major,Unresolved,,
+MESOS-9885,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-07-10,,Open,Bug,Major,Unresolved,,
+MESOS-9884,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-07-09,,Open,Task,Major,Unresolved,,
+MESOS-7473,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-05-08,,In Progress,Task,Major,Unresolved,,
+MESOS-9260,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-09-26,,Open,Bug,Major,Unresolved,,
+MESOS-9435,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-12-01,,Open,Bug,Major,Unresolved,,
+MESOS-9867,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-06-26,,Accepted,Bug,Major,Unresolved,,3.0
+MESOS-9877,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-07-02,,Open,Bug,Major,Unresolved,,
+MESOS-9873,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-07-01,,Open,Documentation,Major,Unresolved,,5.0
+MESOS-4781,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-02-25,,Reviewable,Bug,Major,Unresolved,"Mesosphere Sprint 30, Mesosphere Sprint 31, Mesosphere Sprint 32, Mesosphere Sprint 33, Mesosphere Sprint 34, Mesosphere Sprint 35, Mesosphere Sprint 36",3.0
+MESOS-8529,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-02-01,,Accepted,Epic,Major,Unresolved,,
+MESOS-9866,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-06-26,,Accepted,Task,Major,Unresolved,,
+MESOS-9107,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-07-23,,Accepted,Bug,Major,Unresolved,,
+MESOS-9824,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-06-05,,Open,Task,Major,Unresolved,,8.0
+MESOS-9863,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-06-25,,Open,Bug,Major,Unresolved,,
+MESOS-8914,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-05-14,,Accepted,Epic,Major,Unresolved,,
+MESOS-6375,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-10-12,,Reviewable,Epic,Major,Unresolved,,
+MESOS-9850,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-06-18,,Open,Documentation,Major,Unresolved,,
+MESOS-9763,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-05-02,,Open,Bug,Major,Unresolved,,
+MESOS-7103,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-02-10,,Open,Epic,Major,Unresolved,,
+MESOS-9838,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-06-12,,Open,Bug,Major,Unresolved,,
+MESOS-9834,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-06-07,,Open,Task,Major,Unresolved,,
+MESOS-9832,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-06-06,,Open,Bug,Major,Unresolved,,
+MESOS-8374,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-01-03,,Accepted,Epic,Major,Unresolved,,
+MESOS-9297,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-10-05,,Accepted,Improvement,Major,Unresolved,,5.0
+MESOS-9738,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-04-23,,Open,Improvement,Major,Unresolved,,
+MESOS-9801,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-05-28,,Accepted,Improvement,Major,Unresolved,,
+MESOS-9797,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-05-27,,Open,Improvement,Major,Unresolved,,
+MESOS-7908,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-08-23,,Open,Bug,Major,Unresolved,,
+MESOS-9796,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-05-23,,Open,Task,Major,Unresolved,,
+MESOS-9777,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-05-09,,Accepted,Improvement,Major,Unresolved,,
+MESOS-4260,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-12-30,,Open,Bug,Major,Unresolved,,
+MESOS-7645,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-06-08,,Accepted,Bug,Major,Unresolved,,
+MESOS-9792,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-05-22,,Open,Bug,Major,Unresolved,,
+MESOS-9747,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-04-26,,Open,Improvement,Major,Unresolved,,
+MESOS-703,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2013-09-25,,Accepted,Epic,Major,Unresolved,"Mesosphere Q1 Sprint 7 - 4/17, Mesosphere Q2 Sprint 8 - 5/1",
+MESOS-9686,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-03-27,,Open,Bug,Major,Unresolved,,
+MESOS-9768,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-05-07,,Open,Improvement,Major,Unresolved,,
+MESOS-9638,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-03-07,,Open,Improvement,Major,Unresolved,,
+MESOS-9772,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-05-07,,Open,Bug,Major,Unresolved,,
+MESOS-8522,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-02-01,,Open,Bug,Major,Unresolved,,
+MESOS-7697,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-06-20,,Accepted,Bug,Major,Unresolved,,
+MESOS-9725,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-04-10,,Accepted,Improvement,Major,Unresolved,Resource Mgmt: RI-13 Sp 44,3.0
+MESOS-9722,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-04-10,,Accepted,Improvement,Major,Unresolved,Resource Mgmt: RI-13 Sp 44,3.0
+MESOS-9762,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-05-02,,Open,Improvement,Major,Unresolved,,1.0
+MESOS-9303,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-10-09,,Accepted,Improvement,Major,Unresolved,,
+MESOS-8515,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-01-31,,Accepted,Bug,Major,Unresolved,,
+MESOS-9019,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-06-22,,Open,Improvement,Major,Unresolved,,2.0
+MESOS-8354,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-12-22,,In Progress,Epic,Major,Unresolved,,
+MESOS-9764,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-05-02,,Open,Task,Major,Unresolved,,
+MESOS-2840,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-06-09,,Accepted,Epic,Major,Unresolved,"Mesosphere Sprint 12, Mesosphere Sprint 13, Mesosphere Sprint 14, Mesosphere Sprint 15, Mesosphere Sprint 16, Mesosphere Sprint 17",
+MESOS-9235,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-09-15,,Accepted,Improvement,Major,Unresolved,,
+MESOS-9702,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-04-04,,Accepted,Bug,Major,Unresolved,,
+MESOS-5754,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-06-30,,Accepted,Improvement,Major,Unresolved,,3.0
+MESOS-8511,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-01-30,,Reviewable,Improvement,Major,Unresolved,,
+MESOS-9457,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-12-05,,Open,Bug,Major,Unresolved,,5.0
+MESOS-9072,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-07-12,,Accepted,Task,Major,Unresolved,,5.0
+MESOS-9735,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-04-22,,Open,Task,Major,Unresolved,,8.0
+MESOS-6394,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-10-14,,Accepted,Epic,Major,Unresolved,,
+MESOS-8151,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-10-31,,Open,Bug,Major,Unresolved,,
+MESOS-8615,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-02-27,,Accepted,Improvement,Major,Unresolved,,
+MESOS-9718,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-04-10,,Open,Bug,Major,Unresolved,,
+MESOS-9689,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-03-28,,Open,Improvement,Major,Unresolved,,
+MESOS-6943,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-01-18,,Open,Bug,Major,Unresolved,,
+MESOS-9659,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-03-18,,Open,Bug,Major,Unresolved,,
+MESOS-7914,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-08-24,,Accepted,Improvement,Major,Unresolved,"Mesosphere Sprint 62, Mesosphere Sprint 63, Mesosphere Sprint 64",
+MESOS-144,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2012-01-30,,Open,Improvement,Major,Unresolved,,
+MESOS-3249,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-08-10,,Accepted,Task,Major,Unresolved,,
+MESOS-6674,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-12-02,,In Progress,Task,Major,Unresolved,,
+MESOS-9336,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-10-19,,Accepted,Improvement,Major,Unresolved,,
+MESOS-9381,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-11-08,,Open,Wish,Major,Unresolved,,13.0
+MESOS-8655,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-03-09,,Open,Bug,Major,Unresolved,,
+MESOS-8014,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-09-25,,Open,Epic,Major,Unresolved,,
+MESOS-9030,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-06-26,,Open,Task,Major,Unresolved,,
+MESOS-7943,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-09-06,,Accepted,Task,Major,Unresolved,,
+MESOS-8763,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-04-06,,Open,Improvement,Major,Unresolved,,
+MESOS-5574,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-06-08,,Open,Bug,Major,Unresolved,,
+MESOS-5426,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-05-20,,Accepted,Task,Major,Unresolved,,5.0
+MESOS-7874,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-08-09,,Open,Improvement,Major,Unresolved,,
+MESOS-1680,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2014-08-07,,Open,Bug,Major,Unresolved,,
+MESOS-8661,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-03-11,,Open,Bug,Major,Unresolved,,
+MESOS-5220,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-04-14,,Accepted,Improvement,Major,Unresolved,,
+MESOS-6835,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-12-22,,In Progress,Bug,Major,Unresolved,,
+MESOS-4918,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-03-11,,Open,Task,Major,Unresolved,,3.0
+MESOS-5090,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-04-03,,Reviewable,Task,Major,Unresolved,,
+MESOS-7852,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-08-02,,Open,Bug,Major,Unresolved,,
+MESOS-4816,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-02-29,,Open,Improvement,Major,Unresolved,,
+MESOS-8828,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-04-24,,Accepted,Bug,Major,Unresolved,,
+MESOS-7913,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-08-24,,Open,Epic,Major,Unresolved,,
+MESOS-9298,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-10-07,,Open,Epic,Major,Unresolved,,
+MESOS-7965,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-09-11,,Open,Bug,Major,Unresolved,,
+MESOS-7286,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-03-22,,Accepted,Wish,Major,Unresolved,,
+MESOS-7002,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-01-26,,Accepted,Task,Major,Unresolved,,3.0
+MESOS-1776,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2014-09-08,,Open,Bug,Major,Unresolved,,
+MESOS-4086,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-12-07,,In Progress,Epic,Major,Unresolved,,
+MESOS-5095,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-04-03,,Reviewable,Task,Major,Unresolved,,
+MESOS-8909,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-05-11,,Open,Task,Major,Unresolved,,
+MESOS-7010,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-01-26,,Accepted,Task,Major,Unresolved,,2.0
+MESOS-2222,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-01-15,,Accepted,Task,Major,Unresolved,,3.0
+MESOS-5086,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-04-03,,Reviewable,Task,Major,Unresolved,,
+MESOS-7184,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-02-27,,Open,Bug,Major,Unresolved,,
+MESOS-5099,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-04-03,,Reviewable,Task,Major,Unresolved,,
+MESOS-7530,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-05-22,,Open,Bug,Major,Unresolved,,
+MESOS-2022,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2014-10-31,,Accepted,Bug,Major,Unresolved,,
+MESOS-5088,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-04-03,,Reviewable,Task,Major,Unresolved,,
+MESOS-8172,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-11-06,,Open,Bug,Major,Unresolved,,
+MESOS-5714,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-06-27,,Open,Improvement,Major,Unresolved,,
+MESOS-5100,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-04-03,,Reviewable,Task,Major,Unresolved,,
+MESOS-7886,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-08-14,,Open,Improvement,Major,Unresolved,,
+MESOS-707,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2013-09-26,,Open,Bug,Major,Unresolved,,
+MESOS-8922,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-05-16,,Accepted,Epic,Major,Unresolved,,
+MESOS-7893,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-08-15,,Open,Improvement,Major,Unresolved,,
+MESOS-9139,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-08-07,,Accepted,Improvement,Major,Unresolved,,8.0
+MESOS-7743,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-06-29,,Open,Bug,Major,Unresolved,,
+MESOS-7437,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-04-28,,Open,Bug,Major,Unresolved,,
+MESOS-5329,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-05-04,,Open,Bug,Major,Unresolved,,
+MESOS-9606,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-02-25,,Accepted,Improvement,Major,Unresolved,,
+MESOS-8214,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-11-13,,Open,Improvement,Major,Unresolved,,
+MESOS-7732,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-06-28,,Open,Bug,Major,Unresolved,,
+MESOS-6354,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-10-10,,Open,Bug,Major,Unresolved,,
+MESOS-6642,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-11-24,,Open,Improvement,Major,Unresolved,,
+MESOS-8213,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-11-13,,Open,Improvement,Major,Unresolved,,
+MESOS-9243,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-09-18,,Accepted,Improvement,Major,Unresolved,,8.0
+MESOS-1681,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2014-08-07,,Open,Bug,Major,Unresolved,,
+MESOS-6925,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-01-14,,Open,Task,Major,Unresolved,,
+MESOS-9100,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-07-20,,Open,Bug,Major,Unresolved,,
+MESOS-7928,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-08-31,,Open,Bug,Major,Unresolved,,
+MESOS-7763,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-07-06,,Open,Documentation,Major,Unresolved,,
+MESOS-3161,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-07-28,,Accepted,Improvement,Major,Unresolved,,3.0
+MESOS-7190,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-02-28,,Open,Improvement,Major,Unresolved,,3.0
+MESOS-7292,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-03-23,,Accepted,Improvement,Major,Unresolved,,
+MESOS-6832,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-12-22,,Open,Improvement,Major,Unresolved,,
+MESOS-9586,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-02-19,,Open,Improvement,Major,Unresolved,,
+MESOS-4690,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-02-16,,In Progress,Epic,Major,Unresolved,"Mesosphere Sprint 33, Mesosphere Sprint 34, Mesosphere Sprint 35, Mesosphere Sprint 36, Mesosphere Sprint 37, Mesosphere Sprint 38, Mesosphere Sprint 39, Mesosphere Sprint 40, Mesosphere Sprint 41, Mesosphere Sprint 42",5.0
+MESOS-5096,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-04-03,,Reviewable,Task,Major,Unresolved,,
+MESOS-5829,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-07-10,,Accepted,Bug,Major,Unresolved,,
+MESOS-5091,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-04-03,,Reviewable,Task,Major,Unresolved,,
+MESOS-7999,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-09-21,,Open,Wish,Major,Unresolved,,
+MESOS-4917,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-03-11,,Open,Task,Major,Unresolved,,3.0
+MESOS-9041,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-06-30,,Open,Task,Major,Unresolved,,
+MESOS-5085,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-04-03,,Reviewable,Task,Major,Unresolved,,
+MESOS-5145,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-04-07,,Accepted,Bug,Major,Unresolved,,
+MESOS-5730,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-06-28,,Open,Bug,Major,Unresolved,Mesosphere Sprint 38,
+MESOS-1047,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2014-02-28,,Open,Bug,Major,Unresolved,,
+MESOS-8127,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-10-24,,Open,Bug,Major,Unresolved,,
+MESOS-8696,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-03-19,,Open,Improvement,Major,Unresolved,,
+MESOS-5098,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-04-03,,Reviewable,Task,Major,Unresolved,,
+MESOS-6834,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-12-22,,In Progress,Bug,Major,Unresolved,,
+MESOS-9732,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-04-16,,Open,Bug,Major,Unresolved,,
+MESOS-601,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2013-07-30,,Open,Improvement,Major,Unresolved,,
+MESOS-9428,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-11-29,,Accepted,Task,Major,Unresolved,,3.0
+MESOS-3704,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-10-12,,Open,Task,Major,Unresolved,,
+MESOS-1602,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2014-07-15,,Accepted,Bug,Major,Unresolved,,
+MESOS-8019,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-09-26,,Open,Bug,Major,Unresolved,,
+MESOS-7412,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-04-21,,Open,Epic,Major,Unresolved,,
+MESOS-9562,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-02-08,,Accepted,Improvement,Major,Unresolved,,5.0
+MESOS-5406,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-05-17,,Accepted,Improvement,Major,Unresolved,,
+MESOS-8864,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-05-02,,Open,Task,Major,Unresolved,,
+MESOS-7203,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-03-03,,Open,Improvement,Major,Unresolved,,
+MESOS-7041,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-01-31,,Open,Bug,Major,Unresolved,,
+MESOS-5327,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-05-04,,Accepted,Bug,Major,Unresolved,,
+MESOS-8969,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-05-31,,Open,Bug,Major,Unresolved,,
+MESOS-8077,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-10-12,,Open,Improvement,Major,Unresolved,,
+MESOS-6924,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-01-14,,Open,Task,Major,Unresolved,,
+MESOS-8472,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-01-22,,Open,Bug,Major,Unresolved,,
+MESOS-9161,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-08-16,,Accepted,Bug,Major,Unresolved,,
+MESOS-8142,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-10-27,,Accepted,Improvement,Major,Unresolved,,
+MESOS-7887,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-08-14,,Accepted,Improvement,Major,Unresolved,,3.0
+MESOS-7551,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-05-23,,Accepted,Bug,Major,Unresolved,,
+MESOS-2657,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-04-22,,Open,Improvement,Major,Unresolved,,
+MESOS-6213,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-09-20,,Accepted,Bug,Major,Unresolved,,
+MESOS-6373,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-10-12,,Accepted,Improvement,Major,Unresolved,,
+MESOS-9566,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-02-12,,Accepted,Bug,Major,Unresolved,,
+MESOS-8756,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-04-03,,Open,Bug,Major,Unresolved,,
+MESOS-3108,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-07-21,,Accepted,Task,Major,Unresolved,,3.0
+MESOS-7950,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-09-08,,Open,Task,Major,Unresolved,,
+MESOS-7678,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-06-15,,Open,Improvement,Major,Unresolved,,
+MESOS-9663,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-03-19,,Open,Improvement,Major,Unresolved,,
+MESOS-5092,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-04-03,,Reviewable,Task,Major,Unresolved,,
+MESOS-9347,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-10-22,,Accepted,Improvement,Major,Unresolved,,
+MESOS-8104,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-10-17,,Open,Bug,Major,Unresolved,,
+MESOS-6368,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-10-11,,Open,Epic,Major,Unresolved,,
+MESOS-6786,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-12-13,,Open,Improvement,Major,Unresolved,,
+MESOS-1384,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2014-05-17,,Accepted,Epic,Major,Unresolved,,
+MESOS-7981,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-09-15,,Accepted,Epic,Major,Unresolved,,
+MESOS-1582,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2014-07-14,,Accepted,Epic,Major,Unresolved,,
+MESOS-5097,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-04-03,,Reviewable,Task,Major,Unresolved,,
+MESOS-7054,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-02-02,,Accepted,Task,Major,Unresolved,,3.0
+MESOS-6256,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-09-26,,Open,Improvement,Major,Unresolved,,
+MESOS-7467,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-05-06,,Accepted,Task,Major,Unresolved,,
+MESOS-8768,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-04-09,,Open,Improvement,Major,Unresolved,,
+MESOS-8944,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-05-23,,Accepted,Task,Major,Unresolved,,
+MESOS-5087,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-04-03,,Reviewable,Task,Major,Unresolved,,
+MESOS-3973,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-11-20,,Accepted,Bug,Major,Unresolved,,2.0
+MESOS-7222,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-03-08,,Open,Improvement,Major,Unresolved,,
+MESOS-543,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2013-07-09,,Open,Improvement,Major,Unresolved,,
+MESOS-7169,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-02-24,,Open,Bug,Major,Unresolved,,
+MESOS-7409,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-04-21,,Open,Bug,Major,Unresolved,,
+MESOS-8826,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-04-24,,Accepted,Task,Major,Unresolved,,
+MESOS-7938,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-09-05,,Open,Improvement,Major,Unresolved,,
+MESOS-9096,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-07-19,,Open,Improvement,Major,Unresolved,,
+MESOS-9658,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-03-15,,Open,Improvement,Major,Unresolved,,
+MESOS-7822,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-07-21,,Open,Bug,Major,Unresolved,,
+MESOS-3709,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-10-12,,Accepted,Epic,Major,Unresolved,,
+MESOS-5094,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-04-03,,Reviewable,Task,Major,Unresolved,,
+MESOS-7322,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-03-29,,Open,Improvement,Major,Unresolved,,
+MESOS-5089,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-04-03,,Reviewable,Task,Major,Unresolved,,
+MESOS-8923,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-05-16,,Accepted,Task,Major,Unresolved,,
+MESOS-9748,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-04-26,,Open,Improvement,Major,Unresolved,,
+MESOS-9739,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-04-23,,Open,Improvement,Major,Unresolved,,
+MESOS-9746,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-04-26,,Open,Improvement,Major,Unresolved,,
+MESOS-9745,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-04-26,,Open,Improvement,Major,Unresolved,,
+MESOS-9548,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-02-01,,Open,Improvement,Major,Unresolved,,
+MESOS-9721,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-04-10,,Open,Improvement,Major,Unresolved,,
+MESOS-9388,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-11-14,,Open,Improvement,Major,Unresolved,,5.0
+MESOS-9387,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-11-14,,Open,Improvement,Major,Unresolved,,5.0
+MESOS-4388,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-01-15,,Accepted,Bug,Major,Unresolved,,
+MESOS-9742,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-04-24,,Open,Bug,Major,Unresolved,,
+MESOS-6778,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-12-12,,Open,Improvement,Major,Unresolved,,
+MESOS-9646,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-03-11,,In Progress,Improvement,Major,Unresolved,"Mesos Foundations: RI-13 Sp 44, Mesos Foundations: RI13 Sp 45",2.0
+MESOS-8524,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-02-01,,Open,Bug,Major,Unresolved,"Mesosphere Sprint 74, Mesosphere Sprint 75, Mesosphere Sprint 76",2.0
+MESOS-7309,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-03-24,,Open,Improvement,Major,Unresolved,,
+MESOS-8384,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-01-03,,Open,Task,Major,Unresolved,,
+MESOS-8397,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-01-04,,Open,Documentation,Major,Unresolved,,
+MESOS-8437,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-01-11,,Open,Improvement,Major,Unresolved,,
+MESOS-9741,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-04-24,,Open,Bug,Major,Unresolved,,
+MESOS-9737,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-04-23,,Open,Improvement,Major,Unresolved,,
+MESOS-9736,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-04-23,,Open,Bug,Major,Unresolved,,
+MESOS-5828,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-07-10,,Reviewable,Bug,Major,Unresolved,,8.0
+MESOS-9734,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-04-19,,Open,Bug,Major,Unresolved,,
+MESOS-9394,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-11-16,,Open,Bug,Major,Unresolved,,
+MESOS-8571,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-02-13,,Accepted,Bug,Major,Unresolved,,
+MESOS-9703,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-04-05,,Open,Improvement,Major,Unresolved,,5.0
+MESOS-7617,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-06-02,,Reviewable,Bug,Major,Unresolved,,3.0
+MESOS-8773,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-04-11,,Open,Bug,Major,Unresolved,,
+MESOS-9680,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-03-27,,Accepted,Improvement,Major,Unresolved,,
+MESOS-6355,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-10-10,,Accepted,Epic,Major,Unresolved,"Mesosphere Sprint 49, Mesosphere Sprint 50, Mesosphere Sprint 51",
+MESOS-9452,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-12-04,,In Progress,Epic,Major,Unresolved,Resource Mgmt RI12 Sp 43,
+MESOS-9087,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-07-18,,In Progress,Epic,Major,Unresolved,,
+MESOS-2856,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-06-11,,Accepted,Bug,Major,Unresolved,,
+MESOS-9717,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-04-10,,Open,Task,Major,Unresolved,,
+MESOS-9716,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-04-10,,Open,Task,Major,Unresolved,,
+MESOS-9714,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-04-10,,Open,Task,Major,Unresolved,,
+MESOS-9539,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-01-28,,Accepted,Epic,Major,Unresolved,,
+MESOS-9004,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-06-16,,Open,Task,Major,Unresolved,,
+MESOS-8561,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-02-09,,Open,Task,Major,Unresolved,,3.0
+MESOS-8560,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-02-09,,Open,Task,Major,Unresolved,,2.0
+MESOS-9003,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-06-15,,Open,Task,Major,Unresolved,,
+MESOS-7554,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-05-24,,Open,Task,Major,Unresolved,,
+MESOS-8509,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-01-30,,Open,Bug,Major,Unresolved,,
+MESOS-8800,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-04-18,,Open,Task,Major,Unresolved,,
+MESOS-9082,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-07-17,,Open,Task,Major,Unresolved,Mesosphere Sprint 2018-26,5.0
+MESOS-9641,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-03-08,,Accepted,Improvement,Major,Unresolved,Containerization RI11 Sp 41,3.0
+MESOS-8202,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-11-09,,Open,Task,Major,Unresolved,Mesosphere Sprint 77,3.0
+MESOS-9679,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-03-26,,Open,Improvement,Major,Unresolved,,
+MESOS-9563,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-02-11,,Open,Improvement,Major,Unresolved,,
+MESOS-9558,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-02-06,,Open,Improvement,Major,Unresolved,,
+MESOS-8441,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-01-12,,Open,Task,Major,Unresolved,,3.0
+MESOS-8436,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-01-11,,Open,Improvement,Major,Unresolved,,3.0
+MESOS-8296,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-12-02,,Open,Task,Major,Unresolved,,
+MESOS-9541,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-01-29,,Open,Improvement,Major,Unresolved,Mesos Foundations RI10 Sp 39,5.0
+MESOS-9649,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-03-11,,Open,Task,Major,Unresolved,,5.0
+MESOS-8767,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-04-09,,Accepted,Epic,Major,Unresolved,,
+MESOS-6798,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-12-15,,In Progress,Bug,Major,Unresolved,,
+MESOS-7141,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-02-17,,Accepted,Task,Major,Unresolved,,
+MESOS-9700,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-04-04,,Open,Bug,Major,Unresolved,,
+MESOS-9313,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-10-12,,Open,Documentation,Major,Unresolved,,
+MESOS-7428,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-04-26,,Open,Improvement,Major,Unresolved,,
+MESOS-7278,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-03-22,,Open,Task,Major,Unresolved,,
+MESOS-7776,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-07-10,,Open,Documentation,Major,Unresolved,,
+MESOS-9673,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-03-22,,Open,Improvement,Major,Unresolved,,
+MESOS-8621,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-02-28,,Accepted,Improvement,Major,Unresolved,,8.0
+MESOS-9665,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-03-20,,Open,Bug,Major,Unresolved,,
+MESOS-9690,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-03-28,,Accepted,Bug,Major,Unresolved,,
+MESOS-9576,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-02-14,,Accepted,Task,Major,Unresolved,"Mesos Foundations RI11 Sp 40, Mesos Foundations RI11 Sp 41",3.0
+MESOS-8148,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-10-30,,Accepted,Improvement,Major,Unresolved,,
+MESOS-7523,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-05-18,,Accepted,Improvement,Major,Unresolved,,
+MESOS-8026,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-09-27,,Open,Improvement,Major,Unresolved,,
+MESOS-9678,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-03-26,,Open,Bug,Major,Unresolved,,
+MESOS-7404,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-04-19,,Open,Improvement,Major,Unresolved,,
+MESOS-7385,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-04-13,,Open,Bug,Major,Unresolved,,
+MESOS-8029,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-09-27,,Open,Improvement,Major,Unresolved,,
+MESOS-7150,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-02-21,,Open,Task,Major,Unresolved,,
+MESOS-7055,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-02-02,,Accepted,Task,Major,Unresolved,,
+MESOS-7033,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-01-30,,Open,Task,Major,Unresolved,,
+MESOS-7715,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-06-22,,Open,Bug,Major,Unresolved,,2.0
+MESOS-7705,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-06-22,,Accepted,Bug,Major,Unresolved,,3.0
+MESOS-8299,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-12-05,,Open,Bug,Major,Unresolved,,
+MESOS-9681,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-03-27,,Open,Improvement,Major,Unresolved,,
+MESOS-7801,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-07-17,,Accepted,Improvement,Major,Unresolved,Mesosphere Sprint 59,3.0
+MESOS-9666,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-03-21,,Open,Bug,Major,Unresolved,,3.0
+MESOS-9580,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-02-16,,Accepted,Bug,Major,Unresolved,,
+MESOS-8305,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-12-06,,Accepted,Bug,Major,Unresolved,"Mesosphere Sprint 72, Mesosphere Sprint 73",2.0
+MESOS-3123,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-07-21,,Accepted,Bug,Major,Unresolved,,
+MESOS-7750,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-06-30,,Open,Bug,Major,Unresolved,,
+MESOS-8902,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-05-10,,Open,Bug,Major,Unresolved,,
+MESOS-8248,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-11-17,,Accepted,Improvement,Major,Unresolved,,
+MESOS-9653,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-03-14,,Accepted,Improvement,Major,Unresolved,,
+MESOS-8639,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-03-05,,Open,Improvement,Major,Unresolved,,
+MESOS-7651,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-06-09,,Open,Improvement,Major,Unresolved,,
+MESOS-4719,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-02-19,,Accepted,Improvement,Major,Unresolved,"Mesosphere Sprint 29, Mesosphere Sprint 30, Mesosphere Sprint 31",2.0
+MESOS-9660,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-03-18,,Open,Improvement,Major,Unresolved,,
+MESOS-9656,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-03-15,,Open,Bug,Major,Unresolved,,
+MESOS-9652,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-03-14,,Open,Bug,Major,Unresolved,,
+MESOS-9634,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-03-06,,Open,Wish,Major,Unresolved,,
+MESOS-9198,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-08-31,,Accepted,Bug,Major,Unresolved,,
+MESOS-7432,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-04-27,,Open,Bug,Major,Unresolved,,
+MESOS-9650,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-03-12,,Open,Improvement,Major,Unresolved,,
+MESOS-9647,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-03-11,,Accepted,Improvement,Major,Unresolved,,
+MESOS-9269,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-09-26,,Open,Bug,Major,Unresolved,,
+MESOS-9645,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-03-11,,Open,Improvement,Major,Unresolved,,
+MESOS-9644,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-03-11,,Open,Bug,Major,Unresolved,,
+MESOS-8888,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-05-07,,Open,Improvement,Major,Unresolved,,
+MESOS-8475,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-01-22,,Open,Improvement,Major,Unresolved,,
+MESOS-5588,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-06-09,,Open,Improvement,Major,Unresolved,,
+MESOS-8158,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-11-01,,Open,Bug,Major,Unresolved,,
+MESOS-8811,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-04-20,,Reviewable,Task,Major,Unresolved,"Mesosphere Sprint 2018-25, Containerization RI10 Spr 38",3.0
+MESOS-8812,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-04-20,,Reviewable,Task,Major,Unresolved,"Mesosphere Sprint 2018-25, Containerization RI10 Spr 38",3.0
+MESOS-9633,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-03-05,,Open,Task,Major,Unresolved,,
+MESOS-8292,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-12-01,,Accepted,Task,Major,Unresolved,,
+MESOS-9631,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-03-04,,Open,Bug,Major,Unresolved,,
+MESOS-9617,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-02-28,,Open,Improvement,Major,Unresolved,,
+MESOS-9456,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-12-05,,Open,Task,Major,Unresolved,,3.0
+MESOS-9614,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-02-27,,Open,Task,Major,Unresolved,,
+MESOS-9611,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-02-26,,Open,Improvement,Major,Unresolved,,
+MESOS-3240,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-08-08,,Accepted,Improvement,Major,Unresolved,,5.0
+MESOS-2918,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-06-23,,Accepted,Bug,Major,Unresolved,,
+MESOS-9593,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-02-21,,Accepted,Improvement,Major,Unresolved,,
+MESOS-9591,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-02-21,,Open,Improvement,Major,Unresolved,,
+MESOS-8878,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-05-04,,Accepted,Epic,Major,Unresolved,,
+MESOS-8927,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-05-16,,Accepted,Bug,Major,Unresolved,,
+MESOS-9589,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-02-20,,Accepted,Bug,Major,Unresolved,,
+MESOS-8930,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-05-17,,Accepted,Bug,Major,Unresolved,,
+MESOS-9587,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-02-20,,Open,Bug,Major,Unresolved,,
+MESOS-9490,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-12-18,,Accepted,Bug,Major,Unresolved,,
+MESOS-9585,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-02-19,,Open,Bug,Major,Unresolved,,
+MESOS-9584,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-02-19,,Open,Bug,Major,Unresolved,,
+MESOS-9577,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-02-14,,Accepted,Improvement,Major,Unresolved,,
+MESOS-959,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2014-01-31,,Open,Improvement,Major,Unresolved,,
+MESOS-8633,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-03-03,,Accepted,Task,Major,Unresolved,,
+MESOS-9453,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-12-05,,Accepted,Bug,Major,Unresolved,,
+MESOS-9567,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-02-12,,Accepted,Improvement,Major,Unresolved,,
+MESOS-7493,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-05-10,,Accepted,Improvement,Major,Unresolved,,
+MESOS-8762,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-04-06,,Accepted,Bug,Major,Unresolved,,
+MESOS-8262,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-11-23,,Accepted,Bug,Major,Unresolved,,
+MESOS-6843,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-12-28,,Accepted,Bug,Major,Unresolved,,
+MESOS-9174,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-08-21,,Open,Bug,Major,Unresolved,,
+MESOS-9097,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-07-19,,Open,Bug,Major,Unresolved,,
+MESOS-9511,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-01-07,,Accepted,Bug,Major,Unresolved,,
+MESOS-9476,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-12-13,,Open,Bug,Major,Unresolved,,
+MESOS-3986,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-11-23,,Open,Task,Major,Unresolved,Mesosphere Sprint 28,5.0
+MESOS-9182,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-08-24,,Open,Improvement,Major,Unresolved,"Mesosphere Sprint 2018-27, Mesosphere Sprint 2018-28",5.0
+MESOS-3509,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-09-24,,Accepted,Bug,Major,Unresolved,,
+MESOS-527,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2013-06-25,,Reviewable,Bug,Major,Unresolved,,
+MESOS-8124,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-10-23,,Open,Bug,Major,Unresolved,,
+MESOS-8255,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-11-23,,Open,Bug,Major,Unresolved,,
+MESOS-4053,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-12-02,,Accepted,Bug,Major,Unresolved,"Mesosphere Sprint 26, Mesosphere Sprint 27, Mesosphere Sprint 31, Mesosphere Sprint 32",3.0
+MESOS-4350,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-01-12,,Accepted,Bug,Major,Unresolved,,2.0
+MESOS-4890,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-03-07,,Accepted,Bug,Major,Unresolved,,
+MESOS-5635,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-06-17,,Open,Bug,Major,Unresolved,,
+MESOS-5638,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-06-18,,Open,Bug,Major,Unresolved,,5.0
+MESOS-5677,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-06-21,,Open,Bug,Major,Unresolved,,3.0
+MESOS-5924,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-07-28,,Open,Bug,Major,Unresolved,,2.0
+MESOS-6135,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-09-07,,Open,Bug,Major,Unresolved,,1.0
+MESOS-6137,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-09-08,,Open,Bug,Major,Unresolved,,
+MESOS-9132,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-08-03,,Open,Improvement,Major,Unresolved,,
+MESOS-6178,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-09-16,,Open,Bug,Major,Unresolved,,
+MESOS-6179,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-09-16,,Open,Bug,Major,Unresolved,,
+MESOS-5886,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-07-22,,Accepted,Bug,Major,Unresolved,,5.0
+MESOS-6120,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-09-02,,Accepted,Bug,Major,Unresolved,,
+MESOS-6254,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-09-26,,Accepted,Bug,Major,Unresolved,,
+MESOS-6913,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-01-11,,Accepted,Bug,Major,Unresolved,,
+MESOS-7192,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-03-01,,Accepted,Bug,Major,Unresolved,,
+MESOS-7273,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-03-21,,Accepted,Bug,Major,Unresolved,,
+MESOS-7301,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-03-24,,Accepted,Bug,Major,Unresolved,,
+MESOS-7773,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-07-10,,Accepted,Improvement,Major,Unresolved,,
+MESOS-8177,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-11-07,,Accepted,Bug,Major,Unresolved,,
+MESOS-8252,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-11-21,,Accepted,Bug,Major,Unresolved,,
+MESOS-8491,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-01-25,,Accepted,Bug,Major,Unresolved,,
+MESOS-8707,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-03-21,,Accepted,Bug,Major,Unresolved,,
+MESOS-8708,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-03-21,,Accepted,Bug,Major,Unresolved,,
+MESOS-8709,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-03-21,,Accepted,Bug,Major,Unresolved,,
+MESOS-8723,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-03-22,,Accepted,Bug,Major,Unresolved,,
+MESOS-8458,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-01-18,,Accepted,Bug,Major,Unresolved,,3.0
+MESOS-7234,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-03-13,,Accepted,Bug,Major,Unresolved,,
+MESOS-8531,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-02-01,,Accepted,Bug,Major,Unresolved,,3.0
+MESOS-8532,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-02-01,,Accepted,Bug,Major,Unresolved,,5.0
+MESOS-6336,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-10-07,,Reviewable,Bug,Major,Unresolved,,
+MESOS-6662,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-12-01,,Accepted,Bug,Major,Unresolved,,2.0
+MESOS-6919,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-01-13,,Accepted,Bug,Major,Unresolved,"Mesosphere Sprint 52, Mesosphere Sprint 53, Mesosphere Sprint 54, Mesosphere Sprint 55",2.0
+MESOS-7023,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-01-27,,Open,Bug,Major,Unresolved,,
+MESOS-8543,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-02-05,,Accepted,Bug,Major,Unresolved,,3.0
+MESOS-7629,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-06-06,,Open,Bug,Major,Unresolved,,3.0
+MESOS-8557,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-02-09,,Accepted,Bug,Major,Unresolved,,5.0
+MESOS-8891,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-05-08,,Open,Bug,Major,Unresolved,,
+MESOS-8239,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-11-15,,Accepted,Bug,Major,Unresolved,,
+MESOS-8852,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-04-27,,Accepted,Bug,Major,Unresolved,,
+MESOS-8666,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-03-13,,Accepted,Bug,Major,Unresolved,,
+MESOS-8726,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-03-23,,Accepted,Bug,Major,Unresolved,,
+MESOS-9552,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-02-02,,Accepted,Bug,Major,Unresolved,,
+MESOS-9330,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-10-17,,Accepted,Bug,Major,Unresolved,,
+MESOS-9551,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-02-02,,Open,Task,Major,Unresolved,,
+MESOS-9550,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-02-02,,Open,Task,Major,Unresolved,,
+MESOS-8149,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-10-30,,Accepted,Improvement,Major,Unresolved,,
+MESOS-9547,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-02-01,,Open,Bug,Major,Unresolved,,
+MESOS-4559,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-01-29,,Open,Task,Major,Unresolved,,2.0
+MESOS-9458,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-12-05,,Accepted,Bug,Major,Unresolved,"Resource Mgmt R8 Sprint 35, Mesos Foundations R10 Sp 38",2.0
+MESOS-9478,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-12-14,,Open,Bug,Major,Unresolved,,
+MESOS-9484,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-12-17,,Open,Bug,Major,Unresolved,,
+MESOS-9496,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-12-20,,Open,Bug,Major,Unresolved,,
+MESOS-9515,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-01-09,,Open,Bug,Major,Unresolved,,
+MESOS-9461,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-12-07,,Open,Bug,Major,Unresolved,,
+MESOS-8210,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-11-13,,Accepted,Bug,Major,Unresolved,,
+MESOS-6623,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-11-22,,In Progress,Improvement,Major,Unresolved,,5.0
+MESOS-685,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2013-09-10,,Accepted,Bug,Major,Unresolved,,
+MESOS-8507,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-01-30,,Open,Bug,Major,Unresolved,,
+MESOS-6755,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-12-08,,Open,Epic,Major,Unresolved,,
+MESOS-9530,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-01-22,,Open,Improvement,Major,Unresolved,,
+MESOS-8572,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-02-13,,Accepted,Epic,Major,Unresolved,"Mesosphere Sprint 74, Mesosphere Sprint 75, Mesosphere Sprint 76, Mesosphere Sprint 77, Mesosphere Sprint 78, Mesosphere Sprint 79, Mesosphere Sprint 2018-20, Mesosphere Sprint 2018-21, Mesosphere Sprint 2018-22",13.0
+MESOS-8850,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-04-26,,Open,Bug,Major,Unresolved,,
+MESOS-5163,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-04-11,,Open,Epic,Major,Unresolved,,
+MESOS-4372,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-01-14,,Accepted,Epic,Major,Unresolved,,
+MESOS-3544,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-09-28,,Accepted,Epic,Major,Unresolved,,
+MESOS-9528,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-01-18,,Open,Bug,Major,Unresolved,,
+MESOS-9527,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-01-17,,Open,Bug,Major,Unresolved,,
+MESOS-3542,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-09-28,,Accepted,Epic,Major,Unresolved,,
+MESOS-9526,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-01-16,,Open,Task,Major,Unresolved,,
+MESOS-2554,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-03-25,,Accepted,Bug,Major,Unresolved,,
+MESOS-9028,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-06-26,,In Progress,Improvement,Major,Unresolved,Resource Mgmt R8 Sprint 34,5.0
+MESOS-9491,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-12-18,,Open,Wish,Major,Unresolved,,
+MESOS-9470,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-12-11,,Open,Bug,Major,Unresolved,,3.0
+MESOS-9499,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-12-21,,Accepted,Improvement,Major,Unresolved,,
+MESOS-6780,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-12-12,,Accepted,Bug,Major,Unresolved,Mesosphere Sprint 48,
+MESOS-7121,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-02-13,,Open,Improvement,Major,Unresolved,,5.0
+MESOS-8751,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-03-31,,Open,Epic,Major,Unresolved,,
+MESOS-9512,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2019-01-07,,Open,Improvement,Major,Unresolved,,
+MESOS-9338,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-10-21,,Accepted,Improvement,Major,Unresolved,,
+MESOS-7337,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-04-03,,Accepted,Bug,Major,Unresolved,,
+MESOS-6417,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-10-19,,Accepted,Improvement,Major,Unresolved,,5.0
+MESOS-5956,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-08-01,,Open,Improvement,Major,Unresolved,,
+MESOS-5786,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-07-05,,Reviewable,Bug,Major,Unresolved,,
+MESOS-1281,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2014-05-01,,Open,Bug,Major,Unresolved,,
+MESOS-5285,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-04-26,,Open,Improvement,Major,Unresolved,,
+MESOS-9498,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-12-21,,Open,Improvement,Major,Unresolved,,
+MESOS-9481,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-12-17,,Accepted,Bug,Major,Unresolved,,
+MESOS-9494,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-12-19,,Open,Improvement,Major,Unresolved,,
+MESOS-9493,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-12-19,,Open,Improvement,Major,Unresolved,,
+MESOS-9463,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-12-09,,Open,Bug,Major,Unresolved,,
+MESOS-2623,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-04-16,,Accepted,Bug,Major,Unresolved,,
+MESOS-9488,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-12-18,,Open,Task,Major,Unresolved,,
+MESOS-9487,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-12-18,,Open,Task,Major,Unresolved,,
+MESOS-7073,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-02-07,,Open,Bug,Major,Unresolved,,
+MESOS-7939,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-09-06,,Open,Bug,Major,Unresolved,"Mesosphere Sprint 63, Mesosphere Sprint 64, Mesosphere Sprint 65, Mesosphere Sprint 66",2.0
+MESOS-6291,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-09-30,,Accepted,Improvement,Major,Unresolved,"Mesosphere Sprint 44, Mesosphere Sprint 45, Mesosphere Sprint 46, Mesosphere Sprint 47, Mesosphere Sprint 48, Mesosphere Sprint 49",
+MESOS-9475,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-12-13,,Open,Bug,Major,Unresolved,,
+MESOS-9468,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-12-11,,Open,Bug,Major,Unresolved,,
+MESOS-9466,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-12-11,,Open,Bug,Major,Unresolved,,
+MESOS-9465,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-12-11,,Open,Bug,Major,Unresolved,,
+MESOS-7357,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-04-06,,Open,Improvement,Major,Unresolved,,1.0
+MESOS-9464,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-12-09,,Open,Bug,Major,Unresolved,,
+MESOS-5231,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-04-19,,Accepted,Task,Major,Unresolved,"Mesosphere Sprint 74, Mesosphere Sprint 75",5.0
+MESOS-9455,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-12-05,,Open,Task,Major,Unresolved,,
+MESOS-6804,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-12-15,,Accepted,Improvement,Major,Unresolved,,2.0
+MESOS-9450,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-12-04,,Open,Bug,Major,Unresolved,,
+MESOS-4646,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-02-11,,Open,Bug,Major,Unresolved,,
+MESOS-7702,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-06-21,,Open,Bug,Major,Unresolved,,
+MESOS-3852,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-11-08,,Accepted,Improvement,Major,Unresolved,,
+MESOS-9103,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-07-20,,In Progress,Improvement,Major,Unresolved,"Mesosphere Sprint 2018-25, Mesosphere Sprint 2018-27, Mesosphere Sprint 2018-28",3.0
+MESOS-9445,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-12-02,,Open,Bug,Major,Unresolved,,
+MESOS-9444,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-12-02,,Open,Bug,Major,Unresolved,,
+MESOS-9442,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-12-02,,Open,Bug,Major,Unresolved,,
+MESOS-9439,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-12-02,,Open,Bug,Major,Unresolved,,
+MESOS-2831,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-06-08,,Accepted,Bug,Major,Unresolved,,0.0
+MESOS-5139,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-04-07,,Accepted,Bug,Major,Unresolved,Mesosphere Sprint 33,2.0
+MESOS-8896,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-05-09,,Open,Bug,Major,Unresolved,,
+MESOS-3747,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-10-15,,Accepted,Bug,Major,Unresolved,,
+MESOS-3235,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-08-07,,Open,Bug,Major,Unresolved,"Mesosphere Sprint 20, Mesosphere Sprint 26, Mesosphere Sprint 33",2.0
+MESOS-9429,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-11-30,,Open,Bug,Major,Unresolved,,
+MESOS-9422,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-11-29,,Open,Bug,Major,Unresolved,,
+MESOS-8495,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-01-26,,Accepted,Task,Major,Unresolved,,
+MESOS-4017,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-11-26,,Accepted,Bug,Major,Unresolved,,
+MESOS-3193,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-08-03,,Accepted,Task,Major,Unresolved,"Mesosphere Sprint 27, Mesosphere Sprint 28",5.0
+MESOS-3895,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-11-11,,Accepted,Bug,Major,Unresolved,,13.0
+MESOS-3125,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-07-22,,Accepted,Bug,Major,Unresolved,,2.0
+MESOS-2718,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-05-12,,Accepted,Bug,Major,Unresolved,,
+MESOS-3100,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-07-20,,Accepted,Improvement,Major,Unresolved,,3.0
+MESOS-3220,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-08-06,,Accepted,Improvement,Major,Unresolved,,
+MESOS-4307,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-01-07,,Accepted,Improvement,Major,Unresolved,,5.0
+MESOS-3891,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-11-11,,Accepted,Bug,Major,Unresolved,,5.0
+MESOS-4609,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-02-05,,Accepted,Bug,Major,Unresolved,Mesosphere Sprint 28,2.0
+MESOS-3114,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-07-21,,Accepted,Task,Major,Unresolved,Mesosphere Sprint 15,3.0
+MESOS-3180,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-07-30,,Accepted,Improvement,Major,Unresolved,,
+MESOS-3768,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-10-20,,Accepted,Bug,Major,Unresolved,,
+MESOS-3215,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-08-06,,Accepted,Bug,Major,Unresolved,,3.0
+MESOS-3574,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-10-02,,Accepted,Improvement,Major,Unresolved,,
+MESOS-2859,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-06-11,,Accepted,Documentation,Major,Unresolved,,
+MESOS-4630,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-02-09,,Accepted,Task,Major,Unresolved,,5.0
+MESOS-3548,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-09-29,,Accepted,Improvement,Major,Unresolved,,
+MESOS-3901,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-11-11,,Accepted,Improvement,Major,Unresolved,,
+MESOS-4970,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-03-17,,Accepted,Documentation,Major,Unresolved,,1.0
+MESOS-3534,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-09-28,,Accepted,Improvement,Major,Unresolved,,
+MESOS-3898,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-11-11,,Accepted,Bug,Major,Unresolved,,13.0
+MESOS-2513,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-03-17,,Accepted,Bug,Major,Unresolved,,
+MESOS-2959,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-06-30,,Accepted,Improvement,Major,Unresolved,,
+MESOS-3420,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-09-14,,Accepted,Task,Major,Unresolved,,
+MESOS-4441,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-01-20,,Accepted,Improvement,Major,Unresolved,,8.0
+MESOS-3621,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-10-08,,Accepted,Task,Major,Unresolved,,
+MESOS-3059,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-07-16,,Accepted,Wish,Major,Unresolved,,
+MESOS-3592,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-10-06,,Accepted,Bug,Major,Unresolved,,
+MESOS-3889,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-11-11,,Accepted,Bug,Major,Unresolved,,2.0
+MESOS-4113,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-12-10,,Accepted,Bug,Major,Unresolved,,
+MESOS-3547,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-09-28,,Accepted,Improvement,Major,Unresolved,,
+MESOS-3083,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-07-19,,Accepted,Bug,Major,Unresolved,,5.0
+MESOS-4709,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-02-18,,Accepted,Improvement,Major,Unresolved,,
+MESOS-3880,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-11-10,,Accepted,Documentation,Major,Unresolved,,5.0
+MESOS-4308,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-01-07,,Accepted,Improvement,Major,Unresolved,"Mesosphere Sprint 24, Mesosphere Sprint 25",5.0
+MESOS-3186,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-07-31,,Accepted,Task,Major,Unresolved,,
+MESOS-4101,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-12-08,,Accepted,Improvement,Major,Unresolved,,
+MESOS-4104,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-12-09,,Accepted,Task,Major,Unresolved,,4.0
+MESOS-3894,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-11-11,,Accepted,Bug,Major,Unresolved,,13.0
+MESOS-4476,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-01-22,,Accepted,Improvement,Major,Unresolved,,
+MESOS-4632,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-02-09,,Accepted,Documentation,Major,Unresolved,,
+MESOS-4522,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-01-27,,Accepted,Documentation,Major,Unresolved,,
+MESOS-3401,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-09-09,,Accepted,Improvement,Major,Unresolved,,
+MESOS-4819,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-02-29,,Accepted,Documentation,Major,Unresolved,,3.0
+MESOS-3904,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-11-12,,Accepted,Bug,Major,Unresolved,,
+MESOS-3990,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-11-23,,Accepted,Bug,Major,Unresolved,,
+MESOS-2606,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-04-10,,Accepted,Task,Major,Unresolved,,
+MESOS-2756,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-05-20,,Accepted,Improvement,Major,Unresolved,,1.0
+MESOS-3740,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-10-14,,Accepted,Bug,Major,Unresolved,Mesosphere Sprint 21,
+MESOS-2923,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-06-24,,Accepted,Bug,Major,Unresolved,,2.0
+MESOS-5054,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-03-28,,Accepted,Improvement,Major,Unresolved,,2.0
+MESOS-4068,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-12-04,,Accepted,Bug,Major,Unresolved,,
+MESOS-4194,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-12-18,,Accepted,Bug,Major,Unresolved,,2.0
+MESOS-2678,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-04-29,,Accepted,Task,Major,Unresolved,,
+MESOS-4117,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-12-10,,Accepted,Improvement,Major,Unresolved,,
+MESOS-4477,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-01-22,,Accepted,Documentation,Major,Unresolved,,
+MESOS-2619,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-04-15,,Accepted,Bug,Major,Unresolved,,
+MESOS-4065,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-12-03,,Accepted,Bug,Major,Unresolved,,
+MESOS-3814,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-10-30,,Accepted,Bug,Major,Unresolved,,2.0
+MESOS-2811,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-06-04,,Accepted,Improvement,Major,Unresolved,,
+MESOS-3787,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-10-21,,Accepted,Wish,Major,Unresolved,Mesosphere Sprint 26,
+MESOS-4577,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-02-02,,Accepted,Bug,Major,Unresolved,,
+MESOS-2738,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-05-15,,Accepted,Improvement,Major,Unresolved,,3.0
+MESOS-3917,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-11-13,,Accepted,Bug,Major,Unresolved,,
+MESOS-4016,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-11-26,,Accepted,Bug,Major,Unresolved,,
+MESOS-3531,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-09-28,,Accepted,Improvement,Major,Unresolved,,
+MESOS-3283,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-08-17,,Accepted,Improvement,Major,Unresolved,,
+MESOS-2694,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-05-05,,Accepted,Improvement,Major,Unresolved,,
+MESOS-4120,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-12-10,,Accepted,Improvement,Major,Unresolved,,
+MESOS-4012,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-11-25,,Accepted,Documentation,Major,Unresolved,,
+MESOS-2406,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-02-26,,Accepted,Task,Major,Unresolved,,
+MESOS-3527,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-09-26,,Accepted,Bug,Major,Unresolved,,
+MESOS-4794,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-02-26,,Accepted,Documentation,Major,Unresolved,,1.0
+MESOS-4153,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-12-15,,Accepted,Bug,Major,Unresolved,,
+MESOS-2460,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-03-06,,Accepted,Improvement,Major,Unresolved,,
+MESOS-2865,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-06-12,,Accepted,Bug,Major,Unresolved,,
+MESOS-4050,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-12-02,,Accepted,Improvement,Major,Unresolved,,
+MESOS-3896,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-11-11,,Accepted,Bug,Major,Unresolved,,13.0
+MESOS-2560,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-03-26,,Accepted,Task,Major,Unresolved,,
+MESOS-3006,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-07-07,,Accepted,Task,Major,Unresolved,,2.0
+MESOS-4223,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-12-21,,Accepted,Documentation,Major,Unresolved,,4.0
+MESOS-3878,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-11-10,,Accepted,Task,Major,Unresolved,,
+MESOS-3772,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-10-20,,Accepted,Bug,Major,Unresolved,,3.0
+MESOS-3794,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-10-22,,Accepted,Improvement,Major,Unresolved,,3.0
+MESOS-3828,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-11-04,,Accepted,Story,Major,Unresolved,,
+MESOS-3572,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-10-01,,Accepted,Improvement,Major,Unresolved,,
+MESOS-4075,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-12-07,,Accepted,Improvement,Major,Unresolved,,8.0
+MESOS-3826,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-11-04,,Accepted,Improvement,Major,Unresolved,,
+MESOS-3523,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-09-25,,Accepted,Improvement,Major,Unresolved,,
+MESOS-3893,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-11-11,,Accepted,Bug,Major,Unresolved,,8.0
+MESOS-3535,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-09-28,,Accepted,Task,Major,Unresolved,,
+MESOS-4098,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-12-08,,Accepted,Story,Major,Unresolved,,10.0
+MESOS-4288,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-01-04,,Accepted,Task,Major,Unresolved,,
+MESOS-2459,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-03-06,,Accepted,Improvement,Major,Unresolved,,
+MESOS-4334,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-01-11,,Accepted,Documentation,Major,Unresolved,,
+MESOS-2814,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-06-04,,Accepted,Improvement,Major,Unresolved,,3.0
+MESOS-2802,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-06-02,,Accepted,Improvement,Major,Unresolved,,
+MESOS-3568,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-10-01,,In Progress,Documentation,Major,Unresolved,"Mesosphere Sprint 26, Mesosphere Sprint 27, Mesosphere Sprint 28",
+MESOS-4430,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-01-19,,In Progress,Bug,Major,Unresolved,,
+MESOS-3092,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-07-20,,In Progress,Improvement,Major,Unresolved,"Mesosphere Sprint 15, Mesosphere Sprint 16, Mesosphere Sprint 17",2.0
+MESOS-4882,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-03-07,,In Progress,Improvement,Major,Unresolved,Mesosphere Sprint 33,5.0
+MESOS-3688,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-10-09,,In Progress,Improvement,Major,Unresolved,,3.0
+MESOS-3313,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-08-26,,Reviewable,Task,Major,Unresolved,"Mesosphere Sprint 17, Mesosphere Sprint 18, Mesosphere Sprint 19, Mesosphere Sprint 20",3.0
+MESOS-4521,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-01-27,,Reviewable,Bug,Major,Unresolved,,
+MESOS-2610,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-04-10,,Reviewable,Task,Major,Unresolved,,
+MESOS-3926,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-11-13,,Reviewable,Task,Major,Unresolved,,3.0
+MESOS-4340,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-01-12,,Reviewable,Bug,Major,Unresolved,,
+MESOS-3086,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-07-20,,Reviewable,Bug,Major,Unresolved,"Mesosphere Sprint 15, Mesosphere Sprint 16, Mesosphere Sprint 17, Mesosphere Sprint 18, Mesosphere Sprint 19, Mesosphere Sprint 20, Mesosphere Sprint 21, Mesosphere Sprint 22",
+MESOS-3011,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-07-08,,Reviewable,Documentation,Major,Unresolved,Mesosphere Sprint 30,
+MESOS-3890,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-11-11,,Reviewable,Bug,Major,Unresolved,,2.0
+MESOS-3291,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-08-18,,Reviewable,Task,Major,Unresolved,,
+MESOS-4778,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-02-25,,Reviewable,Task,Major,Unresolved,"Mesosphere Sprint 40, Mesosphere Sprint 41, Mesosphere Sprint 42",13.0
+MESOS-3887,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-11-11,,Reviewable,Bug,Major,Unresolved,,3.0
+MESOS-9413,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-11-22,,Open,Bug,Major,Unresolved,,
+MESOS-9369,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-11-02,,Open,Improvement,Major,Unresolved,,
+MESOS-9016,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-06-21,,Open,Task,Major,Unresolved,,2.0
+MESOS-9402,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-11-19,,Open,Improvement,Major,Unresolved,,
+MESOS-9401,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-11-19,,Open,Bug,Major,Unresolved,,
+MESOS-9389,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-11-15,,Open,Bug,Major,Unresolved,,
+MESOS-9385,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-11-13,,Open,Bug,Major,Unresolved,,
+MESOS-9383,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-11-11,,Open,Improvement,Major,Unresolved,,
+MESOS-8368,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-01-02,,Open,Improvement,Major,Unresolved,,
+MESOS-9044,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-07-02,,Open,Bug,Major,Unresolved,,
+MESOS-9372,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-11-08,,Open,Epic,Major,Unresolved,,
+MESOS-9380,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-11-08,,Open,Task,Major,Unresolved,,8.0
+MESOS-9375,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-11-08,,Open,Task,Major,Unresolved,,5.0
+MESOS-9377,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-11-08,,Open,Task,Major,Unresolved,,8.0
+MESOS-9379,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-11-08,,Open,Task,Major,Unresolved,,8.0
+MESOS-9378,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-11-08,,Open,Task,Major,Unresolved,,8.0
+MESOS-9373,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-11-08,,Open,Task,Major,Unresolved,,8.0
+MESOS-9374,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-11-08,,Open,Task,Major,Unresolved,,5.0
+MESOS-9376,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-11-08,,Open,Task,Major,Unresolved,,8.0
+MESOS-9371,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-11-07,,Open,Bug,Major,Unresolved,,
+MESOS-9285,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-10-02,,Open,Bug,Major,Unresolved,,
+MESOS-9368,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-11-02,,Open,Bug,Major,Unresolved,,
+MESOS-9364,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-10-30,,Open,Bug,Major,Unresolved,,
+MESOS-9361,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-10-29,,Open,Bug,Major,Unresolved,,
+MESOS-9309,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-10-11,,Open,Bug,Major,Unresolved,,
+MESOS-9348,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-10-22,,Open,Bug,Major,Unresolved,,
+MESOS-9335,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-10-19,,Open,Bug,Major,Unresolved,,
+MESOS-9328,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-10-17,,Accepted,Bug,Major,Unresolved,,
+MESOS-9323,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-10-16,,Open,Bug,Major,Unresolved,,
+MESOS-9326,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-10-17,,Open,Bug,Major,Unresolved,,
+MESOS-8313,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-12-07,,Accepted,Improvement,Major,Unresolved,,
+MESOS-8752,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-03-31,,Open,Improvement,Major,Unresolved,,
+MESOS-7693,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-06-18,,Accepted,Bug,Major,Unresolved,,
+MESOS-9311,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-10-11,,Open,Documentation,Major,Unresolved,,
+MESOS-9310,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-10-11,,Open,Improvement,Major,Unresolved,,
+MESOS-6364,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-10-11,,In Progress,Epic,Major,Unresolved,,
+MESOS-9307,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-10-11,,Open,Improvement,Major,Unresolved,,
+MESOS-8890,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-05-07,,Open,Improvement,Major,Unresolved,,2.0
+MESOS-9108,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-07-24,,Open,Bug,Major,Unresolved,,1.0
+MESOS-9299,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-10-08,,Open,Bug,Major,Unresolved,,
+MESOS-2077,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2014-11-11,,Reviewable,Improvement,Major,Unresolved,,3.0
+MESOS-6340,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-10-07,,Accepted,Bug,Major,Unresolved,,
+MESOS-9294,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-10-04,,Open,Documentation,Major,Unresolved,,2.0
+MESOS-9288,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-10-02,,Open,Improvement,Major,Unresolved,,3.0
+MESOS-9291,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-10-04,,Open,Bug,Major,Unresolved,,
+MESOS-8566,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-02-10,,Open,Bug,Major,Unresolved,,
+MESOS-6695,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-12-05,,Accepted,Epic,Major,Unresolved,,
+MESOS-8632,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-03-02,,Accepted,Task,Major,Unresolved,,
+MESOS-8275,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-11-29,,Accepted,Task,Major,Unresolved,,
+MESOS-5994,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-08-04,,Accepted,Improvement,Major,Unresolved,,
+MESOS-6838,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-12-24,,Open,Improvement,Major,Unresolved,,
+MESOS-7949,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-09-08,,Open,Epic,Major,Unresolved,,
+MESOS-8168,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-11-02,,Open,Task,Major,Unresolved,,
+MESOS-8287,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-12-01,,Open,Bug,Major,Unresolved,,
+MESOS-8861,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-05-02,,Open,Task,Major,Unresolved,,
+MESOS-9286,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-10-02,,Open,Bug,Major,Unresolved,,
+MESOS-8753,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-03-31,,Open,Improvement,Major,Unresolved,,
+MESOS-9280,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-10-01,,Open,Improvement,Major,Unresolved,,
+MESOS-9276,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-09-28,,Open,Bug,Major,Unresolved,,
+MESOS-9273,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-09-27,,Open,Bug,Major,Unresolved,,
+MESOS-9257,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-09-25,,Open,Bug,Major,Unresolved,,
+MESOS-9261,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-09-26,,Open,Bug,Major,Unresolved,,
+MESOS-9262,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-09-26,,Open,Bug,Major,Unresolved,,
+MESOS-9263,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-09-26,,Open,Bug,Major,Unresolved,,
+MESOS-9259,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-09-26,,Open,Bug,Major,Unresolved,,
+MESOS-1719,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2014-08-18,,Accepted,Task,Major,Unresolved,,
+MESOS-9252,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-09-23,,Accepted,Improvement,Major,Unresolved,,
+MESOS-9251,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-09-21,,Open,Improvement,Major,Unresolved,,
+MESOS-9250,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-09-21,,Open,Improvement,Major,Unresolved,,5.0
+MESOS-5361,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-05-10,,Accepted,Improvement,Major,Unresolved,,
+MESOS-895,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2014-01-07,,Accepted,Bug,Major,Unresolved,,
+MESOS-9246,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-09-20,,Open,Bug,Major,Unresolved,,
+MESOS-9236,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-09-15,,Accepted,Improvement,Major,Unresolved,,
+MESOS-9237,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-09-15,,Accepted,Improvement,Major,Unresolved,,
+MESOS-8587,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-02-15,,Accepted,Improvement,Major,Unresolved,,
+MESOS-9234,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-09-15,,Accepted,Improvement,Major,Unresolved,,
+MESOS-1757,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2014-09-03,,Accepted,Epic,Major,Unresolved,,
+MESOS-9052,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-07-05,,Open,Bug,Major,Unresolved,Mesosphere Sprint 2018-27,3.0
+MESOS-9230,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-09-13,,Accepted,Bug,Major,Unresolved,,
+MESOS-8882,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-05-04,,In Progress,Epic,Major,Unresolved,,
+MESOS-9227,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-09-12,,Open,Bug,Major,Unresolved,,
+MESOS-8951,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-05-24,,Open,Bug,Major,Unresolved,,
+MESOS-9215,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-09-07,,Open,Bug,Major,Unresolved,,
+MESOS-9216,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-09-07,,Open,Bug,Major,Unresolved,,
+MESOS-9220,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-09-07,,Open,Improvement,Major,Unresolved,,
+MESOS-7111,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2017-02-10,,Accepted,Bug,Major,Unresolved,,
+MESOS-9197,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-08-31,,Accepted,Improvement,Major,Unresolved,,
+MESOS-9128,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-08-02,,Open,Epic,Major,Unresolved,,13.0
+MESOS-6175,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-09-15,,Open,Bug,Major,Unresolved,,
+MESOS-5676,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-06-21,,In Progress,Epic,Major,Unresolved,,
+MESOS-9209,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-09-05,,Accepted,Improvement,Major,Unresolved,,
+MESOS-8901,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-05-10,,Accepted,Improvement,Major,Unresolved,,
+MESOS-9206,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-09-04,,Open,Improvement,Major,Unresolved,,
+MESOS-9205,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-09-03,,Open,Bug,Major,Unresolved,,
+MESOS-9195,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-08-30,,Open,Improvement,Major,Unresolved,,
+MESOS-8976,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-06-04,,Open,Bug,Major,Unresolved,,
+MESOS-6231,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-09-22,,Open,Bug,Major,Unresolved,,
+MESOS-4233,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2015-12-21,,Accepted,Epic,Major,Unresolved,"Mesosphere Sprint 26, Mesosphere Sprint 27, Mesosphere Sprint 28, Mesosphere Sprint 29, Mesosphere Sprint 30, Mesosphere Sprint 31, Mesosphere Sprint 32, Mesosphere Sprint 33, Mesosphere Sprint 34, Mesosphere Sprint 35, Mesosphere Sprint 36, Mesosphere Sprint 37, Mesosphere Sprint 38, Mesosphere Sprint 39",
+MESOS-9188,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-08-28,,Open,Task,Major,Unresolved,,5.0
+MESOS-5646,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2016-06-18,,Reviewable,Task,Major,Unresolved,,3.0
+MESOS-9101,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-07-20,,In Progress,Epic,Major,Unresolved,,
+MESOS-8937,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-05-19,,In Progress,Task,Major,Unresolved,"Mesosphere Sprint 2018-20, Mesosphere Sprint 2018-21, Mesosphere Sprint 2018-22, Mesosphere Sprint 2018-23, Mesosphere Sprint 2018-24",8.0
+MESOS-9184,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-08-27,,Open,Improvement,Major,Unresolved,,
+MESOS-9181,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-08-23,,Open,Documentation,Major,Unresolved,,
+MESOS-9175,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-08-21,,Open,Bug,Major,Unresolved,,
+MESOS-9173,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-08-21,,Open,Improvement,Major,Unresolved,,
+MESOS-9165,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-08-17,,Open,Bug,Major,Unresolved,,
+MESOS-2102,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2014-11-13,,Accepted,Improvement,Major,Unresolved,,
+MESOS-8555,b73c3c44-ASF_Jira_2026-12-16T08_27_17_0000.doc,2018-02-08,,Open,Epic,Major,Unresolved,,

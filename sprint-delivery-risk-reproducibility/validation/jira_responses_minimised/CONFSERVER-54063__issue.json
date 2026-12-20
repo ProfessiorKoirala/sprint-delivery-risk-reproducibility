@@ -1,0 +1,79 @@
+{
+ "key": "CONFSERVER-54063",
+ "names": {
+  "customfield_11930": "Sprint",
+  "customfield_10653": "Story Points"
+ },
+ "fields": {
+  "created": "2017-10-27T05:50:33.147+0000",
+  "resolution": {
+   "name": "Fixed"
+  },
+  "resolutiondate": "2019-01-23T01:01:13.019+0000",
+  "customfield_11930": [
+   "com.atlassian.greenhopper.service.sprint.Sprint@redacted[id=5227,state=CLOSED,name=Ice cream - Experience,startDate=2019-01-09T03:43:57.742Z,endDate=2019-01-14T03:43:00.000Z,completeDate=2019-01-14T23:56:37.840Z,activatedDate=2019-01-09T03:43:57.742Z]",
+   "com.atlassian.greenhopper.service.sprint.Sprint@redacted[id=5233,state=CLOSED,name=Jam (Raspberry) - Experience,startDate=2019-01-15T07:29:00.885Z,endDate=2019-01-29T07:29:00.000Z,completeDate=2019-02-05T00:36:41.452Z,activatedDate=2019-01-15T07:29:00.885Z]"
+  ],
+  "customfield_10653": 2.0
+ },
+ "changelog": {
+  "histories": [
+   {
+    "created": "2019-01-08T01:00:40.765+0000",
+    "items": [
+     {
+      "field": "Sprint",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": null,
+      "fromString": null,
+      "to": "5227",
+      "toString": "Ice cream - Experience"
+     }
+    ]
+   },
+   {
+    "created": "2019-01-08T01:06:01.131+0000",
+    "items": [
+     {
+      "field": "Story Points",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": null,
+      "fromString": null,
+      "to": null,
+      "toString": "2"
+     }
+    ]
+   },
+   {
+    "created": "2019-01-14T23:56:38.406+0000",
+    "items": [
+     {
+      "field": "Sprint",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": "5227",
+      "fromString": "Ice cream - Experience",
+      "to": "5227, 5233",
+      "toString": "Ice cream - Experience, J - Experience"
+     }
+    ]
+   },
+   {
+    "created": "2019-01-23T01:01:13.040+0000",
+    "items": [
+     {
+      "field": "resolution",
+      "fieldtype": "jira",
+      "fieldId": null,
+      "from": null,
+      "fromString": null,
+      "to": "1",
+      "toString": "Fixed"
+     }
+    ]
+   }
+  ]
+ }
+}

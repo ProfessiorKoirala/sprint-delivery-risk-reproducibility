@@ -1,0 +1,16 @@
+{
+  "sprints": 2582,
+  "projects": 34,
+  "repositories": 10,
+  "committed_issue_sprint_pairs": 34610,
+  "first_start": "2012-02-28",
+  "last_start": "2020-10-12",
+  "median_committed_issues": 9.000000000000002,
+  "median_committed_sp": 27.0,
+  "median_duration_days": 13.983414351851852,
+  "median_completion_ratio": 0.38461538461538464,
+  "prevalence_underachieved": 0.8663826491092177,
+  "prevalence_ratio_lt_0p5": 0.5960495739736639,
+  "share_zero_completion": 0.23392718822618125,
+  "share_full_completion": 0.13361735089078233
+}

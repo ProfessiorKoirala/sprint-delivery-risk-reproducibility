@@ -1,0 +1,79 @@
+{
+ "key": "CWD-3522",
+ "names": {
+  "customfield_11930": "Sprint",
+  "customfield_10653": "Story Points"
+ },
+ "fields": {
+  "created": "2013-08-16T08:30:42.003+0000",
+  "resolution": {
+   "name": "Fixed"
+  },
+  "resolutiondate": "2013-08-19T08:10:59.735+0000",
+  "customfield_11930": [
+   "com.atlassian.greenhopper.service.sprint.Sprint@redacted[id=675,state=CLOSED,name=Sprint 35,startDate=2013-08-12T05:02:13.040Z,endDate=2013-08-19T05:02:13.040Z,completeDate=2013-08-19T04:20:39.631Z,activatedDate=2013-08-12T05:02:13.040Z]",
+   "com.atlassian.greenhopper.service.sprint.Sprint@redacted[id=685,state=CLOSED,name=Sprint 36,startDate=2013-08-19T05:14:23.743Z,endDate=2013-08-26T05:14:23.743Z,completeDate=2013-08-26T04:14:50.886Z,activatedDate=2013-08-19T05:14:23.743Z]"
+  ],
+  "customfield_10653": 2.0
+ },
+ "changelog": {
+  "histories": [
+   {
+    "created": "2013-08-16T10:02:17.047+0000",
+    "items": [
+     {
+      "field": "Sprint",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": null,
+      "fromString": null,
+      "to": "675",
+      "toString": "Sprint 35"
+     }
+    ]
+   },
+   {
+    "created": "2013-08-16T10:03:21.425+0000",
+    "items": [
+     {
+      "field": "Story Points",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": null,
+      "fromString": null,
+      "to": null,
+      "toString": "2"
+     }
+    ]
+   },
+   {
+    "created": "2013-08-19T05:14:22.855+0000",
+    "items": [
+     {
+      "field": "Sprint",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": "675",
+      "fromString": "Sprint 35",
+      "to": "675, 685",
+      "toString": "Sprint 35, Sprint 36"
+     }
+    ]
+   },
+   {
+    "created": "2013-08-19T08:10:59.895+0000",
+    "items": [
+     {
+      "field": "resolution",
+      "fieldtype": "jira",
+      "fieldId": null,
+      "from": null,
+      "fromString": null,
+      "to": "1",
+      "toString": "Fixed"
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,300 @@
+{
+ "key": "CONFSERVER-45189",
+ "names": {
+  "customfield_11930": "Sprint",
+  "customfield_10653": "Story Points"
+ },
+ "fields": {
+  "created": "2016-11-08T22:40:26.628+0000",
+  "resolution": {
+   "name": "Fixed"
+  },
+  "resolutiondate": "2018-09-10T06:18:58.000+0000",
+  "customfield_11930": [
+   "com.atlassian.greenhopper.service.sprint.Sprint@redacted[id=4778,state=CLOSED,name=Quedius cinctus,startDate=2017-10-03T03:36:08.101Z,endDate=2017-10-15T23:00:00.000Z,completeDate=2017-10-15T23:32:25.107Z,activatedDate=2017-10-03T03:36:08.101Z]",
+   "com.atlassian.greenhopper.service.sprint.Sprint@redacted[id=4789,state=CLOSED,name=Redback,startDate=2017-10-15T23:32:03.519Z,endDate=2017-10-29T23:32:00.000Z,completeDate=2017-10-29T23:18:09.182Z,activatedDate=2017-10-15T23:32:03.519Z]",
+   "com.atlassian.greenhopper.service.sprint.Sprint@redacted[id=4801,state=CLOSED,name=Slater,startDate=2017-10-29T23:22:08.474Z,endDate=2017-11-12T23:22:00.000Z,completeDate=2017-11-14T04:55:17.816Z,activatedDate=2017-10-29T23:22:08.474Z]",
+   "com.atlassian.greenhopper.service.sprint.Sprint@redacted[id=4808,state=CLOSED,name=Thief ant,startDate=2017-11-14T06:23:14.898Z,endDate=2017-11-27T06:23:00.000Z,completeDate=2017-11-26T23:25:21.552Z,activatedDate=2017-11-14T06:23:14.898Z]",
+   "com.atlassian.greenhopper.service.sprint.Sprint@redacted[id=4852,state=CLOSED,name=Knocking on Heavens Door,startDate=2017-12-12T05:55:35.205Z,endDate=2017-12-26T05:55:00.000Z,completeDate=2018-01-09T01:24:42.512Z,activatedDate=2017-12-12T05:55:35.205Z]",
+   "com.atlassian.greenhopper.service.sprint.Sprint@redacted[id=4974,state=CLOSED,name=Six,startDate=2018-04-17T02:09:55.951Z,endDate=2018-05-01T02:09:00.000Z,completeDate=2018-05-01T01:59:02.700Z,activatedDate=2018-04-17T02:09:55.951Z]",
+   "com.atlassian.greenhopper.service.sprint.Sprint@redacted[id=4982,state=CLOSED,name=Seven,startDate=2018-05-01T03:42:21.472Z,endDate=2018-05-09T03:42:00.000Z,completeDate=2018-05-14T00:42:01.085Z,activatedDate=2018-05-01T03:42:21.472Z]",
+   "com.atlassian.greenhopper.service.sprint.Sprint@redacted[id=4994,state=CLOSED,name=Eight,startDate=2018-05-22T01:20:29.732Z,endDate=2018-06-05T01:20:00.000Z,completeDate=2018-06-05T00:49:55.871Z,activatedDate=2018-05-22T01:20:29.732Z]",
+   "com.atlassian.greenhopper.service.sprint.Sprint@redacted[id=4995,state=CLOSED,name=Nine,startDate=2018-06-05T01:11:04.114Z,endDate=2018-06-19T01:11:00.000Z,completeDate=2018-06-19T00:57:15.213Z,activatedDate=2018-06-05T01:11:04.114Z]",
+   "com.atlassian.greenhopper.service.sprint.Sprint@redacted[id=4996,state=CLOSED,name=Ten,startDate=2018-06-19T01:24:21.697Z,endDate=2018-07-03T01:24:00.000Z,completeDate=2018-07-03T05:00:33.263Z,activatedDate=2018-06-19T01:24:21.697Z]",
+   "com.atlassian.greenhopper.service.sprint.Sprint@redacted[id=5117,state=CLOSED,name=Eleven,startDate=2018-07-06T06:32:41.252Z,endDate=2018-07-22T06:32:00.000Z,completeDate=2018-07-24T01:29:29.814Z,activatedDate=2018-07-06T06:32:41.252Z]",
+   "com.atlassian.greenhopper.service.sprint.Sprint@redacted[id=5118,state=CLOSED,name=Twelve,startDate=2018-07-24T01:37:26.788Z,endDate=2018-08-07T01:37:00.000Z,completeDate=2018-08-07T01:22:51.798Z,activatedDate=2018-07-24T01:37:26.788Z]",
+   "com.atlassian.greenhopper.service.sprint.Sprint@redacted[id=5119,state=CLOSED,name=Thirteen,startDate=2018-08-07T01:23:16.289Z,endDate=2018-08-21T01:23:00.000Z,completeDate=2018-08-29T05:31:08.820Z,activatedDate=2018-08-07T01:23:16.289Z]"
+  ],
+  "customfield_10653": 8.0
+ },
+ "changelog": {
+  "histories": [
+   {
+    "created": "2017-08-16T01:49:30.394+0000",
+    "items": [
+     {
+      "field": "Story Points",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": null,
+      "fromString": null,
+      "to": null,
+      "toString": "2"
+     }
+    ]
+   },
+   {
+    "created": "2017-10-03T00:11:21.879+0000",
+    "items": [
+     {
+      "field": "Sprint",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": null,
+      "fromString": null,
+      "to": "4778",
+      "toString": "Q"
+     }
+    ]
+   },
+   {
+    "created": "2017-10-15T23:32:25.446+0000",
+    "items": [
+     {
+      "field": "Sprint",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": "4778",
+      "fromString": "Quedius cinctus",
+      "to": "4778, 4789",
+      "toString": "Quedius cinctus, Redback"
+     }
+    ]
+   },
+   {
+    "created": "2017-10-29T23:18:09.469+0000",
+    "items": [
+     {
+      "field": "Sprint",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": "4778, 4789",
+      "fromString": "Quedius cinctus, Redback",
+      "to": "4778, 4789, 4801",
+      "toString": "Quedius cinctus, Redback, S"
+     }
+    ]
+   },
+   {
+    "created": "2017-11-14T04:55:19.198+0000",
+    "items": [
+     {
+      "field": "Sprint",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": "4778, 4789, 4801",
+      "fromString": "Quedius cinctus, Redback, Slater",
+      "to": "4778, 4789, 4801, 4808",
+      "toString": "Quedius cinctus, Redback, Slater, Thief ant"
+     }
+    ]
+   },
+   {
+    "created": "2017-11-26T23:26:39.480+0000",
+    "items": [
+     {
+      "field": "Sprint",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": "4778, 4789, 4801, 4808",
+      "fromString": "Quedius cinctus, Redback, Slater, Thief ant",
+      "to": "4778, 4789, 4801, 4808, 4833",
+      "toString": "Quedius cinctus, Redback, Slater, Thief ant, Underwing"
+     }
+    ]
+   },
+   {
+    "created": "2017-12-13T05:20:10.954+0000",
+    "items": [
+     {
+      "field": "Sprint",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": "4778, 4789, 4801, 4808, 4833",
+      "fromString": "Quedius cinctus, Redback, Slater, Thief ant, Underwing",
+      "to": "4778, 4789, 4801, 4808, 4852",
+      "toString": "Quedius cinctus, Redback, Slater, Thief ant, Knocking on Heavens Door"
+     }
+    ]
+   },
+   {
+    "created": "2018-01-09T01:24:43.038+0000",
+    "items": [
+     {
+      "field": "Sprint",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": "4778, 4789, 4801, 4808, 4852",
+      "fromString": "Quedius cinctus, Redback, Slater, Thief ant, Knocking on Heavens Door",
+      "to": "4778, 4789, 4801, 4808, 4852, 4879",
+      "toString": "Quedius cinctus, Redback, Slater, Thief ant, Knocking on Heavens Door, Lean On Me"
+     }
+    ]
+   },
+   {
+    "created": "2018-01-09T01:25:32.617+0000",
+    "items": [
+     {
+      "field": "Sprint",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": "4778, 4789, 4801, 4808, 4852, 4879",
+      "fromString": "Quedius cinctus, Redback, Slater, Thief ant, Knocking on Heavens Door, Lean On Me",
+      "to": "4778, 4789, 4801, 4808, 4852",
+      "toString": "Quedius cinctus, Redback, Slater, Thief ant, Knocking on Heavens Door"
+     }
+    ]
+   },
+   {
+    "created": "2018-04-16T00:19:05.174+0000",
+    "items": [
+     {
+      "field": "Sprint",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": "4778, 4789, 4801, 4808, 4852",
+      "fromString": "Quedius cinctus, Redback, Slater, Thief ant, Knocking on Heavens Door",
+      "to": "4778, 4789, 4801, 4808, 4852, 4974",
+      "toString": "Quedius cinctus, Redback, Slater, Thief ant, Knocking on Heavens Door, Six"
+     }
+    ]
+   },
+   {
+    "created": "2018-05-01T01:59:02.925+0000",
+    "items": [
+     {
+      "field": "Sprint",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": "4778, 4789, 4801, 4808, 4852, 4974",
+      "fromString": "Quedius cinctus, Redback, Slater, Thief ant, Knocking on Heavens Door, Six",
+      "to": "4778, 4789, 4801, 4808, 4852, 4974, 4982",
+      "toString": "Quedius cinctus, Redback, Slater, Thief ant, Knocking on Heavens Door, Six, Seven"
+     }
+    ]
+   },
+   {
+    "created": "2018-05-14T00:42:05.123+0000",
+    "items": [
+     {
+      "field": "Sprint",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": "4778, 4789, 4801, 4808, 4852, 4974, 4982",
+      "fromString": "Quedius cinctus, Redback, Slater, Thief ant, Knocking on Heavens Door, Six, Seven",
+      "to": "4778, 4789, 4801, 4808, 4852, 4974, 4982, 4994",
+      "toString": "Quedius cinctus, Redback, Slater, Thief ant, Knocking on Heavens Door, Six, Seven, Eight"
+     }
+    ]
+   },
+   {
+    "created": "2018-05-28T04:18:27.423+0000",
+    "items": [
+     {
+      "field": "Story Points",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": null,
+      "fromString": "2",
+      "to": null,
+      "toString": "8"
+     }
+    ]
+   },
+   {
+    "created": "2018-06-05T00:49:59.633+0000",
+    "items": [
+     {
+      "field": "Sprint",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": "4778, 4789, 4801, 4808, 4852, 4974, 4982, 4994",
+      "fromString": "Quedius cinctus, Redback, Slater, Thief ant, Knocking on Heavens Door, Six, Seven, Eight",
+      "to": "4778, 4789, 4801, 4808, 4852, 4974, 4982, 4994, 4995",
+      "toString": "Quedius cinctus, Redback, Slater, Thief ant, Knocking on Heavens Door, Six, Seven, Eight, Nine"
+     }
+    ]
+   },
+   {
+    "created": "2018-06-19T00:57:18.423+0000",
+    "items": [
+     {
+      "field": "Sprint",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": "4778, 4789, 4801, 4808, 4852, 4974, 4982, 4994, 4995",
+      "fromString": "Quedius cinctus, Redback, Slater, Thief ant, Knocking on Heavens Door, Six, Seven, Eight, Nine",
+      "to": "4778, 4789, 4801, 4808, 4852, 4974, 4982, 4994, 4995, 4996",
+      "toString": "Quedius cinctus, Redback, Slater, Thief ant, Knocking on Heavens Door, Six, Seven, Eight, Nine, Ten"
+     }
+    ]
+   },
+   {
+    "created": "2018-07-03T05:00:41.195+0000",
+    "items": [
+     {
+      "field": "Sprint",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": "4778, 4789, 4801, 4808, 4852, 4974, 4982, 4994, 4995, 4996",
+      "fromString": "Quedius cinctus, Redback, Slater, Thief ant, Knocking on Heavens Door, Six, Seven, Eight, Nine, Ten",
+      "to": "4778, 4789, 4801, 4808, 4852, 4974, 4982, 4994, 4995, 4996, 5117",
+      "toString": "Quedius cinctus, Redback, Slater, Thief ant, Knocking on Heavens Door, Six, Seven, Eight, Nine, Ten, Eleven"
+     }
+    ]
+   },
+   {
+    "created": "2018-07-24T01:29:30.051+0000",
+    "items": [
+     {
+      "field": "Sprint",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": "4778, 4789, 4801, 4808, 4852, 4974, 4982, 4994, 4995, 4996, 5117",
+      "fromString": "Quedius cinctus, Redback, Slater, Thief ant, Knocking on Heavens Door, Six, Seven, Eight, Nine, Ten, Eleven",
+      "to": "4778, 4789, 4801, 4808, 4852, 4974, 4982, 4994, 4995, 4996, 5117, 5118",
+      "toString": "Quedius cinctus, Redback, Slater, Thief ant, Knocking on Heavens Door, Six, Seven, Eight, Nine, Ten, Eleven, Twelve"
+     }
+    ]
+   },
+   {
+    "created": "2018-08-07T01:22:52.071+0000",
+    "items": [
+     {
+      "field": "Sprint",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": "4778, 4789, 4801, 4808, 4852, 4974, 4982, 4994, 4995, 4996, 5117, 5118",
+      "fromString": "Quedius cinctus, Redback, Slater, Thief ant, Knocking on Heavens Door, Six, Seven, Eight, Nine, Ten, Eleven, Twelve",
+      "to": "4778, 4789, 4801, 4808, 4852, 4974, 4982, 4994, 4995, 4996, 5117, 5118, 5119",
+      "toString": "Quedius cinctus, Redback, Slater, Thief ant, Knocking on Heavens Door, Six, Seven, Eight, Nine, Ten, Eleven, Twelve, Thirteen"
+     }
+    ]
+   },
+   {
+    "created": "2018-09-10T06:18:58.016+0000",
+    "items": [
+     {
+      "field": "resolution",
+      "fieldtype": "jira",
+      "fieldId": null,
+      "from": null,
+      "fromString": null,
+      "to": "1",
+      "toString": "Fixed"
+     }
+    ]
+   }
+  ]
+ }
+}

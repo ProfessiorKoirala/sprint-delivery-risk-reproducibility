@@ -1,0 +1,65 @@
+{
+ "key": "DM-3704",
+ "names": {
+  "customfield_10020": "Sprint",
+  "customfield_10034": "Story Points"
+ },
+ "fields": {
+  "created": "2015-09-03T04:26:21.000-0700",
+  "resolution": {
+   "name": "Done"
+  },
+  "resolutiondate": "2019-09-13T13:44:27.000-0700",
+  "customfield_10020": [
+   {
+    "id": 240,
+    "name": "AP F18-4",
+    "state": "closed",
+    "startDate": "2018-09-05T04:31:58.085Z",
+    "endDate": "2018-09-30T01:00:00.000Z",
+    "completeDate": "2018-10-02T21:56:52.051Z"
+   },
+   {
+    "id": 241,
+    "name": "AP F18-5",
+    "state": "closed",
+    "startDate": "2018-10-02T21:57:50.708Z",
+    "endDate": "2018-11-01T01:00:00.000Z",
+    "completeDate": "2018-11-03T09:16:23.501Z"
+   },
+   {
+    "id": 236,
+    "name": "AP S18-6",
+    "state": "closed",
+    "startDate": "2018-05-08T20:08:13.390Z",
+    "endDate": "2018-06-03T05:58:00.000Z",
+    "completeDate": "2018-06-12T22:33:11.219Z"
+   },
+   {
+    "id": 237,
+    "name": "AP F18-1",
+    "state": "closed",
+    "startDate": "2018-06-12T22:33:33.900Z",
+    "endDate": "2018-07-01T01:22:00.000Z",
+    "completeDate": "2018-07-13T19:32:44.210Z"
+   },
+   {
+    "id": 238,
+    "name": "AP F18-2",
+    "state": "closed",
+    "startDate": "2018-07-13T19:33:18.974Z",
+    "endDate": "2018-08-01T06:22:00.000Z",
+    "completeDate": "2018-08-09T17:34:27.455Z"
+   },
+   {
+    "id": 239,
+    "name": "AP F18-3",
+    "state": "closed",
+    "startDate": "2018-08-09T17:34:08.894Z",
+    "endDate": "2018-09-01T06:00:00.000Z",
+    "completeDate": "2018-09-05T04:30:13.869Z"
+   }
+  ],
+  "customfield_10034": 10.0
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "key": "MDL-68370",
+ "names": {
+  "customfield_10020": "Sprint",
+  "customfield_10043": "Story Points"
+ },
+ "fields": {
+  "created": "2020-04-08T07:47:15.000+0800",
+  "resolution": {
+   "name": "Deferred"
+  },
+  "resolutiondate": "2025-08-22T06:02:54.645+0800",
+  "customfield_10020": [
+   {
+    "id": 1485,
+    "name": "Activity Sprint 11",
+    "state": "closed",
+    "startDate": "2020-04-14T02:16:36.813Z",
+    "endDate": "2020-04-28T02:16:00.000Z",
+    "completeDate": "2020-04-26T23:52:26.379Z"
+   }
+  ],
+  "customfield_10043": 1.0
+ }
+}

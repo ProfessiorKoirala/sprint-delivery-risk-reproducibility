@@ -1,0 +1,137 @@
+{
+ "key": "CONFSERVER-34990",
+ "names": {
+  "customfield_11930": "Sprint",
+  "customfield_10653": "Story Points"
+ },
+ "fields": {
+  "created": "2014-09-19T14:18:48.489+0000",
+  "resolution": {
+   "name": "Not a bug"
+  },
+  "resolutiondate": "2020-03-09T05:32:08.624+0000",
+  "customfield_11930": [
+   "com.atlassian.greenhopper.service.sprint.Sprint@redacted[id=5207,state=CLOSED,name=Haggis - Experience,startDate=2019-01-03T00:58:31.345Z,endDate=2019-01-08T00:58:00.000Z,completeDate=2019-01-08T00:54:08.875Z,activatedDate=2019-01-03T00:58:31.345Z]",
+   "com.atlassian.greenhopper.service.sprint.Sprint@redacted[id=5227,state=CLOSED,name=Ice cream - Experience,startDate=2019-01-09T03:43:57.742Z,endDate=2019-01-14T03:43:00.000Z,completeDate=2019-01-14T23:56:37.840Z,activatedDate=2019-01-09T03:43:57.742Z]",
+   "com.atlassian.greenhopper.service.sprint.Sprint@redacted[id=5233,state=CLOSED,name=Jam (Raspberry) - Experience,startDate=2019-01-15T07:29:00.885Z,endDate=2019-01-29T07:29:00.000Z,completeDate=2019-02-05T00:36:41.452Z,activatedDate=2019-01-15T07:29:00.885Z]",
+   "com.atlassian.greenhopper.service.sprint.Sprint@redacted[id=5247,state=CLOSED,name=Gatekeeper Sprint 1,startDate=2019-09-03T03:53:48.428Z,endDate=2019-09-17T03:53:00.000Z,completeDate=2019-09-27T00:51:10.232Z,activatedDate=2019-09-03T03:53:48.428Z]"
+  ],
+  "customfield_10653": 2.0
+ },
+ "changelog": {
+  "histories": [
+   {
+    "created": "2019-01-07T04:11:45.640+0000",
+    "items": [
+     {
+      "field": "Sprint",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": null,
+      "fromString": null,
+      "to": "5207",
+      "toString": "Haggis - Experience"
+     }
+    ]
+   },
+   {
+    "created": "2019-01-08T00:54:09.429+0000",
+    "items": [
+     {
+      "field": "Sprint",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": "5207",
+      "fromString": "Haggis - Experience",
+      "to": "5207, 5227",
+      "toString": "Haggis - Experience, Ice cream - Experience"
+     }
+    ]
+   },
+   {
+    "created": "2019-01-10T03:54:35.971+0000",
+    "items": [
+     {
+      "field": "Story Points",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": null,
+      "fromString": null,
+      "to": null,
+      "toString": "2"
+     }
+    ]
+   },
+   {
+    "created": "2019-01-14T23:56:38.248+0000",
+    "items": [
+     {
+      "field": "Sprint",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": "5207, 5227",
+      "fromString": "Haggis - Experience, Ice cream - Experience",
+      "to": "5207, 5227, 5233",
+      "toString": "Haggis - Experience, Ice cream - Experience, J - Experience"
+     }
+    ]
+   },
+   {
+    "created": "2019-04-04T08:31:31.516+0000",
+    "items": [
+     {
+      "field": "Sprint",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": "5207, 5227, 5233",
+      "fromString": "Haggis - Experience, Ice cream - Experience, Jam (Raspberry) - Experience",
+      "to": "5207, 5227, 5233, 5247",
+      "toString": "Haggis - Experience, Ice cream - Experience, Jam (Raspberry) - Experience, Future"
+     }
+    ]
+   },
+   {
+    "created": "2019-04-04T08:32:47.992+0000",
+    "items": [
+     {
+      "field": "Sprint",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": "5207, 5227, 5233, 5247",
+      "fromString": "Haggis - Experience, Ice cream - Experience, Jam (Raspberry) - Experience, Future",
+      "to": "5207, 5227, 5233",
+      "toString": "Haggis - Experience, Ice cream - Experience, Jam (Raspberry) - Experience"
+     }
+    ]
+   },
+   {
+    "created": "2019-04-04T08:33:13.962+0000",
+    "items": [
+     {
+      "field": "Sprint",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": "5207, 5227, 5233",
+      "fromString": "Haggis - Experience, Ice cream - Experience, Jam (Raspberry) - Experience",
+      "to": "5207, 5227, 5233, 5247",
+      "toString": "Haggis - Experience, Ice cream - Experience, Jam (Raspberry) - Experience, Future"
+     }
+    ]
+   },
+   {
+    "created": "2020-03-09T05:32:08.646+0000",
+    "items": [
+     {
+      "field": "resolution",
+      "fieldtype": "jira",
+      "fieldId": null,
+      "from": null,
+      "fromString": null,
+      "to": "12",
+      "toString": "Not a bug"
+     }
+    ]
+   }
+  ]
+ }
+}

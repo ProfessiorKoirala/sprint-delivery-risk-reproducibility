@@ -1,0 +1,134 @@
+{
+ "startAt": 0,
+ "maxResults": 100,
+ "total": 18,
+ "isLast": true,
+ "values": [
+  {
+   "created": "2017-07-19T02:37:13.000-0700",
+   "items": [
+    {
+     "field": "Story Points",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10034",
+     "from": null,
+     "fromString": "6",
+     "to": null,
+     "toString": "13"
+    }
+   ]
+  },
+  {
+   "created": "2017-09-05T00:37:17.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "536",
+     "fromString": "DRP F17-3",
+     "to": "537",
+     "toString": "DRP F17-4"
+    }
+   ]
+  },
+  {
+   "created": "2017-09-14T05:18:36.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "537",
+     "fromString": "DRP F17-4",
+     "to": "538",
+     "toString": "DRP F17-5"
+    }
+   ]
+  },
+  {
+   "created": "2017-10-31T23:37:32.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "538",
+     "fromString": "DRP F17-5",
+     "to": "538, 539",
+     "toString": "DRP F17-5, DRP F17-6"
+    }
+   ]
+  },
+  {
+   "created": "2017-12-04T11:17:17.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "538, 539",
+     "fromString": "DRP F17-5, DRP F17-6",
+     "to": "538, 539, 540",
+     "toString": "DRP F17-5, DRP F17-6, DRP S18-1"
+    }
+   ]
+  },
+  {
+   "created": "2018-01-08T10:27:31.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "538, 539, 540",
+     "fromString": "DRP F17-5, DRP F17-6, DRP S18-1",
+     "to": "538, 539, 540, 541",
+     "toString": "DRP F17-5, DRP F17-6, DRP S18-1, DRP S18-2"
+    }
+   ]
+  },
+  {
+   "created": "2018-02-05T09:32:32.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "538, 539, 540, 541",
+     "fromString": "DRP F17-5, DRP F17-6, DRP S18-1, DRP S18-2",
+     "to": "538, 539, 540, 541, 542",
+     "toString": "DRP F17-5, DRP F17-6, DRP S18-1, DRP S18-2, DRP S18-3"
+    }
+   ]
+  },
+  {
+   "created": "2018-03-05T11:27:21.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "538, 539, 540, 541, 542",
+     "fromString": "DRP F17-5, DRP F17-6, DRP S18-1, DRP S18-2, DRP S18-3",
+     "to": "538, 539, 540, 541, 542, 543",
+     "toString": "DRP F17-5, DRP F17-6, DRP S18-1, DRP S18-2, DRP S18-3, DRP S18-4"
+    }
+   ]
+  },
+  {
+   "created": "2018-03-07T06:08:49.000-0700",
+   "items": [
+    {
+     "field": "resolution",
+     "fieldtype": "jira",
+     "fieldId": "resolution",
+     "from": null,
+     "fromString": null,
+     "to": "10000",
+     "toString": "Done"
+    }
+   ]
+  }
+ ]
+}

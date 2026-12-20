@@ -1,0 +1,33 @@
+{
+  "sprint_rows_raw": 4594,
+  "sprint_rows_after_dedup_repo_jiraid": 4178,
+  "dedup_note": "Rows sharing (Repository_ID, JiraID) are one Jira sprint listed under several projects; conflicting rows differ by exactly 1 h (timezone artefact). Kept lowest DB ID.",
+  "sprint_exclusions_stage1": {
+    "not_closed": 84,
+    "missing_start_or_complete": 0,
+    "duration_outside_1_to_60_days": 176
+  },
+  "sprints_after_stage1": 3918,
+  "sprint_changelog": {
+    "issues_with_sprint_changelog": 71376,
+    "transitions": 174915,
+    "chain_breaks_from_ne_previous_to": 1518,
+    "chain_break_rate": 0.008678500986193294,
+    "issues_final_sprint_checked": 33830,
+    "final_sprint_in_last_logged_state": 33544,
+    "final_sprint_consistency_rate": 0.9915459651197163,
+    "issues_with_final_sprint_and_no_sprint_log": 9645,
+    "issues_with_sprint_log_but_no_final_sprint_id": 37546,
+    "membership_intervals": 173587
+  },
+  "story_point_changelog": {
+    "issues": 40027,
+    "last_logged_equals_final_rate": 0.9966522597246859,
+    "chain_breaks": 372,
+    "transitions": 48225
+  },
+  "resolution_changelog": {
+    "issues": 355742,
+    "last_logged_equals_final_rate": 0.990462188889701
+  }
+}

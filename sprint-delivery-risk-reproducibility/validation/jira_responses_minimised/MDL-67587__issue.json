@@ -1,0 +1,33 @@
+{
+ "key": "MDL-67587",
+ "names": {
+  "customfield_10020": "Sprint",
+  "customfield_10043": "Story Points"
+ },
+ "fields": {
+  "created": "2019-12-27T13:42:56.000+0800",
+  "resolution": {
+   "name": "Fixed"
+  },
+  "resolutiondate": "2020-04-17T02:21:06.000+0800",
+  "customfield_10020": [
+   {
+    "id": 1485,
+    "name": "Activity Sprint 11",
+    "state": "closed",
+    "startDate": "2020-04-14T02:16:36.813Z",
+    "endDate": "2020-04-28T02:16:00.000Z",
+    "completeDate": "2020-04-26T23:52:26.379Z"
+   },
+   {
+    "id": 1663,
+    "name": "Activity Sprint 10",
+    "state": "closed",
+    "startDate": "2020-03-30T03:33:35.203Z",
+    "endDate": "2020-04-13T03:33:00.000Z",
+    "completeDate": "2020-04-13T23:58:45.844Z"
+   }
+  ],
+  "customfield_10043": 1.0
+ }
+}

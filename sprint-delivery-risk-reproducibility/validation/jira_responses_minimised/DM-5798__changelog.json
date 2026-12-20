@@ -1,0 +1,36 @@
+{
+ "startAt": 0,
+ "maxResults": 100,
+ "total": 10,
+ "isLast": true,
+ "values": [
+  {
+   "created": "2016-05-02T05:39:41.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "208",
+     "fromString": "Alert Production X16 - 04",
+     "to": "208, 210",
+     "toString": "Alert Production X16 - 04, Alert Production X16 - 5"
+    }
+   ]
+  },
+  {
+   "created": "2016-05-31T10:29:26.000-0700",
+   "items": [
+    {
+     "field": "resolution",
+     "fieldtype": "jira",
+     "fieldId": "resolution",
+     "from": null,
+     "fromString": null,
+     "to": "10000",
+     "toString": "Done"
+    }
+   ]
+  }
+ ]
+}

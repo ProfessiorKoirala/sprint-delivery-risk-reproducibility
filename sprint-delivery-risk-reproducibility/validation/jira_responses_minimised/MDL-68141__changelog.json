@@ -1,0 +1,106 @@
+{
+ "startAt": 0,
+ "maxResults": 100,
+ "total": 53,
+ "isLast": true,
+ "values": [
+  {
+   "created": "2020-03-16T11:37:53.000+0800",
+   "items": [
+    {
+     "field": "Story Points",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10043",
+     "from": null,
+     "fromString": null,
+     "to": null,
+     "toString": "7"
+    }
+   ]
+  },
+  {
+   "created": "2020-03-20T11:54:37.000+0800",
+   "items": [
+    {
+     "field": "Story Points",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10043",
+     "from": null,
+     "fromString": "7",
+     "to": null,
+     "toString": ""
+    }
+   ]
+  },
+  {
+   "created": "2020-03-30T11:21:32.000+0800",
+   "items": [
+    {
+     "field": "Story Points",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10043",
+     "from": null,
+     "fromString": null,
+     "to": null,
+     "toString": "7"
+    }
+   ]
+  },
+  {
+   "created": "2020-03-30T11:21:38.000+0800",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": null,
+     "fromString": null,
+     "to": "1663",
+     "toString": "Activity Sprint 10"
+    }
+   ]
+  },
+  {
+   "created": "2020-04-14T08:01:28.000+0800",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "1663",
+     "fromString": "Activity Sprint 10",
+     "to": "1663, 1485",
+     "toString": "Activity Sprint 10, Activity Sprint 11"
+    }
+   ]
+  },
+  {
+   "created": "2020-04-14T10:11:08.000+0800",
+   "items": [
+    {
+     "field": "Story Points",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10043",
+     "from": null,
+     "fromString": "7",
+     "to": null,
+     "toString": "3"
+    }
+   ]
+  },
+  {
+   "created": "2020-04-24T11:17:29.000+0800",
+   "items": [
+    {
+     "field": "resolution",
+     "fieldtype": "jira",
+     "fieldId": "resolution",
+     "from": null,
+     "fromString": null,
+     "to": "10002",
+     "toString": "Done"
+    }
+   ]
+  }
+ ]
+}

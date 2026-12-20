@@ -1,0 +1,103 @@
+id,claim,value_from_files,expected_text,in_manuscript
+n_sprints,analysis sprints,2582,"2,582",True
+n_projects,projects,34,34 projects,True
+dedup,unique sprints after dedup,4178,"4,178",True
+eligible,eligible sprints,3918,"3,918",True
+chain,sprint chain break rate,0.008678500986193294,0.87%,True
+final_cons,final sprint consistency,0.9915459651197163,99.15%,True
+sp_cons,SP last=final,0.9966522597246859,99.67%,True
+res_cons,resolution last=final,0.990462188889701,99.05%,True
+burst_n,sprints with burst,2146,"2,146",True
+aligned,aligned within 0.1h,0.3448275862068966,34.5%,True
+aligned11,aligned within 1.1h,0.8215284249767009,82.2%,True
+off0,offset 0h count,1516,758,True
+off1,offset +1h count,1051,"1,051",True
+off67,offset -6/-7 count,234,234,True
+ext_n,matched sprints,470,470,True
+ext_exact,issue exact,0.4127659574468085,41.3%,True
+ext_rho,issue rho,0.6269856607123964,0.63,True
+ext_sp_rho,sp rho,0.5396724924375284,0.54,True
+ext_sp_exact,sp exact,0.251063829787234,25.1%,True
+prevA,Outcome A prevalence,0.8663826491092177,86.6%,True
+prevB,Outcome B prevalence,0.5960495739736639,59.6%,True
+med_ratio,median completion ratio,0.38461538461538464,0.385,True
+zero,zero completion share,0.23392718822618125,23.4%,True
+full,full completion share,0.13361735089078233,13.4%,True
+sp_diff,SP t0 != final,13.26,13.3%,True
+type_diff,type t0 != final,6.81,6.8%,True
+prio_diff,priority t0 != final,8.71,8.7%,True
+added_any,sprints with added issues,83.0,83.0%,True
+added_pct,added as % committed,74.7,74.7%,True
+final_sp_ne,sprints final SP != start,52.8,52.8%,True
+A_temporal_strict_logreg_roc_auc,A temporal strict logreg roc_auc,0.8803653501596946,0.880,True
+A_temporal_strict_logreg_brier,A temporal strict logreg brier,0.0678154168363692,0.068,True
+A_temporal_strict_logreg_brier_skill_vs_train_prior,A temporal strict logreg brier_skill_vs_train_prior,0.2684627812923644,0.268,True
+A_temporal_strict_logreg_calib_intercept,A temporal strict logreg calib_intercept,0.4842004299642161,0.484,True
+A_temporal_strict_logreg_calib_slope,A temporal strict logreg calib_slope,1.1975543631568948,1.198,True
+A_temporal_size_only_logreg_roc_auc,A temporal size_only logreg roc_auc,0.8483095738879802,0.848,True
+A_temporal_size_only_logreg_calib_intercept,A temporal size_only logreg calib_intercept,0.6777294876891674,0.678,True
+A_temporal_size_only_logreg_calib_slope,A temporal size_only logreg calib_slope,1.3950248021953244,1.395,True
+A_temporal_history_persistence_roc_auc,A temporal history persistence roc_auc,0.7417406714964555,0.742,True
+A_temporal_retrospective_logreg_roc_auc,A temporal retrospective logreg roc_auc,0.923708810469736,0.924,True
+A_temporal_retrospective_logreg_brier,A temporal retrospective logreg brier,0.0572016322177855,0.057,True
+A_temporal_strict_hist_gb_roc_auc,A temporal strict hist_gb roc_auc,0.847635740437797,0.848,True
+A_temporal_strict_random_forest_roc_auc,A temporal strict random_forest roc_auc,0.8630092700786788,0.863,True
+A_random_cv_strict_logreg_roc_auc,A random_cv strict logreg roc_auc,0.8587691849202801,0.859,True
+A_random_cv_size_only_logreg_roc_auc,A random_cv size_only logreg roc_auc,0.8057990450460957,0.806,True
+A_random_cv_retrospective_logreg_roc_auc,A random_cv retrospective logreg roc_auc,0.9151477457516214,0.915,True
+A_lopo_strict_logreg_roc_auc,A lopo strict logreg roc_auc,0.8469758426462008,0.847,True
+A_loro_strict_logreg_roc_auc,A loro strict logreg roc_auc,0.8389133998043445,0.839,True
+A_lopo_retrospective_hist_gb_roc_auc,A lopo retrospective hist_gb roc_auc,0.913236053139446,0.913,True
+A_ci,A strict LR AUC CI,"[0.8554120863316229, 0.9032727279641737]",0.855-0.903,True
+A_diff_strict|logreg-size_only|logreg,A paired diff strict|logreg-size_only|logreg,0.03193949606986925,+0.032,True
+A_diff_strict|logreg-history|persistence,A paired diff strict|logreg-history|persistence,0.13909247050187307,+0.139,True
+A_diff_retrospective|logreg-strict|logreg,A paired diff retrospective|logreg-strict|logreg,0.04335798504515023,+0.043,True
+A_diff_strict|logreg-strict|hist_gb,A paired diff strict|logreg-strict|hist_gb,0.03286164407811225,+0.033,True
+A_diff_strict|logreg-strict|random_forest,A paired diff strict|logreg-strict|random_forest,0.017392123263160572,+0.017,True
+A_diff_retrospective|hist_gb-strict|hist_gb,A paired diff retrospective|hist_gb-strict|hist_gb,0.07530971149440915,+0.075,False
+A_wp_strict,A within-project strict,0.7802360827902461,0.780,True
+A_wp_size_only,A within-project size_only,0.782695865111716,0.783,True
+A_wp_history,A within-project history,0.5798521435176052,0.580,True
+A_wp_retrospective,A within-project retrospective,0.8793782278123993,0.879,True
+A_wpdiff_strict|logreg - size_only|logreg,A within diff strict|logreg - size_only|logreg,-0.002459782321470073,-0.002,True
+A_wpdiff_retrospective|logreg - strict|logreg,A within diff retrospective|logreg - strict|logreg,0.09914214502215318,+0.099,True
+A_wpdiff_strict|hist_gb - size_only|hist_gb,A within diff strict|hist_gb - size_only|hist_gb,0.024243193364888723,+0.024,False
+A_lopo_mean,A LOPO mean per-project strict LR,0.794931609670638,0.795,True
+coef_rho,coef rank stability,0.9401194208090761,0.940,True
+B_temporal_strict_logreg_roc_auc,B temporal strict logreg roc_auc,0.7233030242168623,0.723,True
+B_temporal_strict_logreg_brier,B temporal strict logreg brier,0.195924968125441,0.196,True
+B_temporal_strict_logreg_calib_intercept,B temporal strict logreg calib_intercept,0.3083775296987286,0.308,True
+B_temporal_strict_logreg_calib_slope,B temporal strict logreg calib_slope,1.1272432398637755,1.127,True
+B_temporal_history_persistence_roc_auc,B temporal history persistence roc_auc,0.7243574528169828,0.724,True
+B_temporal_size_only_logreg_roc_auc,B temporal size_only logreg roc_auc,0.5363382266123781,0.536,True
+B_temporal_retrospective_logreg_roc_auc,B temporal retrospective logreg roc_auc,0.8327901428423622,0.833,True
+B_temporal_retrospective_hist_gb_roc_auc,B temporal retrospective hist_gb roc_auc,0.851406209108559,0.851,True
+B_random_cv_strict_logreg_roc_auc,B random_cv strict logreg roc_auc,0.7464267180504081,0.746,True
+B_lopo_strict_logreg_roc_auc,B lopo strict logreg roc_auc,0.7043882145331002,0.704,True
+B_lopo_history_persistence_roc_auc,B lopo history persistence roc_auc,0.7324799205066465,0.732,True
+B_loro_strict_logreg_roc_auc,B loro strict logreg roc_auc,0.6947626336534849,0.695,True
+B_diff_strict|logreg-size_only|logreg,B paired diff strict|logreg-size_only|logreg,0.18730679538601713,+0.187,True
+B_diff_strict|logreg-history|persistence,B paired diff strict|logreg-history|persistence,-0.0008563380545821577,-0.001,True
+B_diff_retrospective|logreg-strict|logreg,B paired diff retrospective|logreg-strict|logreg,0.10921290270111027,+0.109,True
+B_diff_strict|logreg-strict|hist_gb,B paired diff strict|logreg-strict|hist_gb,0.013397830599664711,+0.013,True
+B_diff_strict|logreg-strict|random_forest,B paired diff strict|logreg-strict|random_forest,0.002198550331732115,+0.002,True
+B_diff_strict|hist_gb-size_only|hist_gb,B paired diff strict|hist_gb-size_only|hist_gb,0.14556129237135854,+0.146,False
+B_wp_history|persistence,B within history|persistence,0.5711484772570788,0.571,True
+B_wp_retrospective|logreg,B within retrospective|logreg,0.8012614401189976,0.801,True
+B_wp_size_only|logreg,B within size_only|logreg,0.4819310829699331,0.482,True
+B_wp_strict|logreg,B within strict|logreg,0.6067854466479079,0.607,True
+B_wpdiff_strict|logreg - size_only|logreg,B within diff strict|logreg - size_only|logreg,0.12485436367797483,+0.125,True
+B_wpdiff_strict|logreg - history|persistence,B within diff strict|logreg - history|persistence,0.035636969390829165,+0.036,True
+B_wpdiff_retrospective|logreg - strict|logreg,B within diff retrospective|logreg - strict|logreg,0.19447599347108963,+0.194,True
+B_wpdiff_strict|logreg - strict|hist_gb,B within diff strict|logreg - strict|hist_gb,0.0001234270060140557,+0.000,False
+B_wpdiff_strict|logreg - strict|random_forest,B within diff strict|logreg - strict|random_forest,-0.0030106732352034684,-0.003,True
+B_lopo_mean,B LOPO mean per-project strict LR,0.6204091808166247,0.620,True
+A_platt_citl,A Platt CITL,0.1617322632542628,0.162,True
+B_platt_citl,B Platt CITL,0.0760625326758852,0.076,True
+ext_issues,issues in both,1026,"1,026",True
+ext_sprintlist,sprint list agreement,0.9618320610687023,96.2%,True
+ext_created,created day agreement,0.9541910331384016,95.4%,True
+ext_s57,Sprint 57 jira count,41,41 issues,True
+PW_underachieved_strict,24h window underachieved strict AUC,0.8958753205475494,0.896,True
+PW_under_ratio_lt_0p5_strict,24h window under_ratio_lt_0p5 strict AUC,0.729962936116088,0.730,True
+PW_n,24h eligible sprints,2751,"2,751",True

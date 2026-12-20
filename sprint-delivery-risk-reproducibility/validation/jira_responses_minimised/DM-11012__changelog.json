@@ -1,0 +1,36 @@
+{
+ "startAt": 0,
+ "maxResults": 100,
+ "total": 6,
+ "isLast": true,
+ "values": [
+  {
+   "created": "2017-06-22T21:16:35.000-0700",
+   "items": [
+    {
+     "field": "resolution",
+     "fieldtype": "jira",
+     "fieldId": "resolution",
+     "from": null,
+     "fromString": null,
+     "to": "10000",
+     "toString": "Done"
+    }
+   ]
+  },
+  {
+   "created": "2017-06-22T21:16:45.000-0700",
+   "items": [
+    {
+     "field": "Story Points",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10034",
+     "from": null,
+     "fromString": "1",
+     "to": null,
+     "toString": "2"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,568 @@
+{
+ "startAt": 0,
+ "maxResults": 100,
+ "total": 93,
+ "isLast": true,
+ "values": [
+  {
+   "created": "2015-09-03T04:28:16.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "620",
+     "fromString": "Science Pipelines DM-W16-1",
+     "to": "",
+     "toString": ""
+    }
+   ]
+  },
+  {
+   "created": "2015-09-03T04:29:24.000-0700",
+   "items": [
+    {
+     "field": "Story Points",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10034",
+     "from": null,
+     "fromString": "6",
+     "to": null,
+     "toString": "10"
+    }
+   ]
+  },
+  {
+   "created": "2015-11-04T05:59:18.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": null,
+     "fromString": null,
+     "to": "622",
+     "toString": "Science Pipelines DM-W16-3"
+    }
+   ]
+  },
+  {
+   "created": "2015-12-01T02:14:29.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "622",
+     "fromString": "Science Pipelines DM-W16-3",
+     "to": "622, 623",
+     "toString": "Science Pipelines DM-W16-3, Science Pipelines DM-W16-4"
+    }
+   ]
+  },
+  {
+   "created": "2016-01-03T21:48:00.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "622, 623",
+     "fromString": "Science Pipelines DM-W16-3, Science Pipelines DM-W16-4",
+     "to": "622, 623, 624",
+     "toString": "Science Pipelines DM-W16-3, Science Pipelines DM-W16-4, Science Pipelines DM-W16-5"
+    }
+   ]
+  },
+  {
+   "created": "2016-02-01T02:50:57.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "622, 623, 624",
+     "fromString": "Science Pipelines DM-W16-3, Science Pipelines DM-W16-4, Science Pipelines DM-W16-5",
+     "to": "625",
+     "toString": "Science Pipelines DM-W16-6"
+    }
+   ]
+  },
+  {
+   "created": "2016-03-01T08:03:34.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "625",
+     "fromString": "Science Pipelines DM-W16-6",
+     "to": "625, 209",
+     "toString": "Science Pipelines DM-W16-6, Alert Production X16"
+    }
+   ]
+  },
+  {
+   "created": "2016-05-02T05:39:40.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "625, 209, 208",
+     "fromString": "Science Pipelines DM-W16-6, Alert Production X16 - 03, Alert Production X16 - 04",
+     "to": "625, 209, 208, 210",
+     "toString": "Science Pipelines DM-W16-6, Alert Production X16 - 03, Alert Production X16 - 04, Alert Production X16 - 5"
+    }
+   ]
+  },
+  {
+   "created": "2016-06-02T02:44:13.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "625, 209, 208, 210",
+     "fromString": "Science Pipelines DM-W16-6, Alert Production X16 - 03, Alert Production X16 - 04, Alert Production X16 - 5",
+     "to": "625, 209, 208, 210, 211",
+     "toString": "Science Pipelines DM-W16-6, Alert Production X16 - 03, Alert Production X16 - 04, Alert Production X16 - 5, Alert Production F16 - 6"
+    }
+   ]
+  },
+  {
+   "created": "2016-07-06T16:58:03.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "625, 209, 208, 210, 211",
+     "fromString": "Science Pipelines DM-W16-6, Alert Production X16 - 03, Alert Production X16 - 04, Alert Production X16 - 5, Alert Production F16 - 6",
+     "to": "625, 209, 208, 210, 211, 212",
+     "toString": "Science Pipelines DM-W16-6, Alert Production X16 - 03, Alert Production X16 - 04, Alert Production X16 - 5, Alert Production F16 - 6, Alert Production F16 - 7"
+    }
+   ]
+  },
+  {
+   "created": "2016-08-01T10:26:14.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "625, 209, 208, 210, 211, 212",
+     "fromString": "Science Pipelines DM-W16-6, Alert Production X16 - 03, Alert Production X16 - 04, Alert Production X16 - 5, Alert Production F16 - 6, Alert Production F16 - 7",
+     "to": "625, 209, 208, 210, 211, 212, 213",
+     "toString": "Science Pipelines DM-W16-6, Alert Production X16 - 03, Alert Production X16 - 04, Alert Production X16 - 5, Alert Production F16 - 6, Alert Production F16 - 7, Alert Production F16 - 8"
+    }
+   ]
+  },
+  {
+   "created": "2016-09-02T04:10:59.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "625, 209, 208, 210, 211, 212, 213",
+     "fromString": "Science Pipelines DM-W16-6, Alert Production X16 - 03, Alert Production X16 - 04, Alert Production X16 - 5, Alert Production F16 - 6, Alert Production F16 - 7, Alert Production F16 - 8",
+     "to": "625, 209, 208, 210, 211, 212, 213, 214",
+     "toString": "Science Pipelines DM-W16-6, Alert Production X16 - 03, Alert Production X16 - 04, Alert Production X16 - 5, Alert Production F16 - 6, Alert Production F16 - 7, Alert Production F16 - 8, Alert Production F16 - 9"
+    }
+   ]
+  },
+  {
+   "created": "2016-10-03T03:46:39.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "625, 209, 208, 210, 211, 212, 213, 214",
+     "fromString": "Science Pipelines DM-W16-6, Alert Production X16 - 03, Alert Production X16 - 04, Alert Production X16 - 5, Alert Production F16 - 6, Alert Production F16 - 7, Alert Production F16 - 8, Alert Production F16 - 9",
+     "to": "625, 209, 208, 210, 211, 212, 213, 214, 215",
+     "toString": "Science Pipelines DM-W16-6, Alert Production X16 - 03, Alert Production X16 - 04, Alert Production X16 - 5, Alert Production F16 - 6, Alert Production F16 - 7, Alert Production F16 - 8, Alert Production F16 - 9, Alert Production F16 - 10"
+    }
+   ]
+  },
+  {
+   "created": "2016-11-01T05:52:01.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "625, 209, 208, 210, 211, 212, 213, 214, 215",
+     "fromString": "Science Pipelines DM-W16-6, Alert Production X16 - 03, Alert Production X16 - 04, Alert Production X16 - 5, Alert Production F16 - 6, Alert Production F16 - 7, Alert Production F16 - 8, Alert Production F16 - 9, Alert Production F16 - 10",
+     "to": "625, 209, 208, 210, 211, 212, 213, 214, 215, 216",
+     "toString": "Science Pipelines DM-W16-6, Alert Production X16 - 03, Alert Production X16 - 04, Alert Production X16 - 5, Alert Production F16 - 6, Alert Production F16 - 7, Alert Production F16 - 8, Alert Production F16 - 9, Alert Production F16 - 10, Alert Production F16 - 11"
+    }
+   ]
+  },
+  {
+   "created": "2016-11-02T04:43:32.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "625, 209, 208, 210, 211, 212, 213, 214, 215, 216",
+     "fromString": "Science Pipelines DM-W16-6, Alert Production X16 - 03, Alert Production X16 - 04, Alert Production X16 - 5, Alert Production F16 - 6, Alert Production F16 - 7, Alert Production F16 - 8, Alert Production F16 - 9, Alert Production F16 - 10, Alert Production F16 - 11",
+     "to": "625, 209, 208, 210, 211, 212, 213, 214, 215, 216, 217",
+     "toString": "Science Pipelines DM-W16-6, Alert Production X16 - 03, Alert Production X16 - 04, Alert Production X16 - 5, Alert Production F16 - 6, Alert Production F16 - 7, Alert Production F16 - 8, Alert Production F16 - 9, Alert Production F16 - 10, Alert Production F16 - 11, Alert Production F16 - 11b"
+    }
+   ]
+  },
+  {
+   "created": "2016-11-02T04:46:54.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "625, 209, 208, 210, 211, 212, 213, 214, 215, 216, 217",
+     "fromString": "Science Pipelines DM-W16-6, Alert Production X16 - 03, Alert Production X16 - 04, Alert Production X16 - 5, Alert Production F16 - 6, Alert Production F16 - 7, Alert Production F16 - 8, Alert Production F16 - 9, Alert Production F16 - 10, Alert Production F16 - 11, Alert Production F16 - 11b",
+     "to": "625, 209, 208, 210, 211, 212, 213, 214, 215, 216, 217, 218",
+     "toString": "Science Pipelines DM-W16-6, Alert Production X16 - 03, Alert Production X16 - 04, Alert Production X16 - 5, Alert Production F16 - 6, Alert Production F16 - 7, Alert Production F16 - 8, Alert Production F16 - 9, Alert Production F16 - 10, Alert Production F16 - 11, Alert Production F16 - 11b, Alert Production F16 - 11c"
+    }
+   ]
+  },
+  {
+   "created": "2016-12-01T07:03:31.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "625, 209, 208, 210, 211, 212, 213, 214, 215, 216, 217, 218",
+     "fromString": "Science Pipelines DM-W16-6, Alert Production X16 - 03, Alert Production X16 - 04, Alert Production X16 - 5, Alert Production F16 - 6, Alert Production F16 - 7, Alert Production F16 - 8, Alert Production F16 - 9, Alert Production F16 - 10, Alert Production F16 - 11, Alert Production F16 - 11b, Alert Production F16 - 11c",
+     "to": "625, 209, 208, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219",
+     "toString": "Science Pipelines DM-W16-6, Alert Production X16 - 03, Alert Production X16 - 04, Alert Production X16 - 5, Alert Production F16 - 6, Alert Production F16 - 7, Alert Production F16 - 8, Alert Production F16 - 9, Alert Production F16 - 10, Alert Production F16 - 11, Alert Production F16 - 11b, Alert Production F16 - 11c, Alert Production S17 - 12"
+    }
+   ]
+  },
+  {
+   "created": "2017-01-03T04:16:28.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "625, 209, 208, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219",
+     "fromString": "Science Pipelines DM-W16-6, Alert Production X16 - 03, Alert Production X16 - 04, Alert Production X16 - 5, Alert Production F16 - 6, Alert Production F16 - 7, Alert Production F16 - 8, Alert Production F16 - 9, Alert Production F16 - 10, Alert Production F16 - 11, Alert Production F16 - 11b, Alert Production F16 - 11c, Alert Production S17 - 12",
+     "to": "625, 209, 208, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220",
+     "toString": "Science Pipelines DM-W16-6, Alert Production X16 - 03, Alert Production X16 - 04, Alert Production X16 - 5, Alert Production F16 - 6, Alert Production F16 - 7, Alert Production F16 - 8, Alert Production F16 - 9, Alert Production F16 - 10, Alert Production F16 - 11, Alert Production F16 - 11b, Alert Production F16 - 11c, Alert Production S17 - 12, Alert Production S17 - 1"
+    }
+   ]
+  },
+  {
+   "created": "2017-02-01T05:33:00.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "625, 209, 208, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220",
+     "fromString": "Science Pipelines DM-W16-6, Alert Production X16 - 03, Alert Production X16 - 04, Alert Production X16 - 5, Alert Production F16 - 6, Alert Production F16 - 7, Alert Production F16 - 8, Alert Production F16 - 9, Alert Production F16 - 10, Alert Production F16 - 11, Alert Production F16 - 11b, Alert Production F16 - 11c, Alert Production S17 - 12, Alert Production S17 - 1",
+     "to": "625, 209, 208, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 221",
+     "toString": "Science Pipelines DM-W16-6, Alert Production X16 - 03, Alert Production X16 - 04, Alert Production X16 - 5, Alert Production F16 - 6, Alert Production F16 - 7, Alert Production F16 - 8, Alert Production F16 - 9, Alert Production F16 - 10, Alert Production F16 - 11, Alert Production F16 - 11b, Alert Production F16 - 11c, Alert Production S17 - 12, Alert Production S17 - 1, Alert Production S17 - 2"
+    }
+   ]
+  },
+  {
+   "created": "2017-02-01T08:56:39.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "625, 209, 208, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 221",
+     "fromString": "Science Pipelines DM-W16-6, Alert Production X16 - 03, Alert Production X16 - 04, Alert Production X16 - 5, Alert Production F16 - 6, Alert Production F16 - 7, Alert Production F16 - 8, Alert Production F16 - 9, Alert Production F16 - 10, Alert Production F16 - 11, Alert Production F16 - 11b, Alert Production F16 - 11c, Alert Production S17 - 12, Alert Production S17 - 1, Alert Production S17 - 2",
+     "to": "625, 209, 208, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220",
+     "toString": "Science Pipelines DM-W16-6, Alert Production X16 - 03, Alert Production X16 - 04, Alert Production X16 - 5, Alert Production F16 - 6, Alert Production F16 - 7, Alert Production F16 - 8, Alert Production F16 - 9, Alert Production F16 - 10, Alert Production F16 - 11, Alert Production F16 - 11b, Alert Production F16 - 11c, Alert Production S17 - 12, Alert Production S17 - 1"
+    }
+   ]
+  },
+  {
+   "created": "2017-06-01T10:06:41.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "625, 209, 208, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220",
+     "fromString": "Science Pipelines DM-W16-6, Alert Production X16 - 03, Alert Production X16 - 04, Alert Production X16 - 5, Alert Production F16 - 6, Alert Production F16 - 7, Alert Production F16 - 8, Alert Production F16 - 9, Alert Production F16 - 10, Alert Production F16 - 11, Alert Production F16 - 11b, Alert Production F16 - 11c, Alert Production S17 - 12, Alert Production S17 - 1",
+     "to": "625, 209, 208, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 225",
+     "toString": "Science Pipelines DM-W16-6, Alert Production X16 - 03, Alert Production X16 - 04, Alert Production X16 - 5, Alert Production F16 - 6, Alert Production F16 - 7, Alert Production F16 - 8, Alert Production F16 - 9, Alert Production F16 - 10, Alert Production F16 - 11, Alert Production F16 - 11b, Alert Production F16 - 11c, Alert Production S17 - 12, Alert Production S17 - 1, Alert Production S17 - 6"
+    }
+   ]
+  },
+  {
+   "created": "2017-07-03T03:06:04.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "625, 209, 208, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 225",
+     "fromString": "Science Pipelines DM-W16-6, Alert Production X16 - 03, Alert Production X16 - 04, Alert Production X16 - 5, Alert Production F16 - 6, Alert Production F16 - 7, Alert Production F16 - 8, Alert Production F16 - 9, Alert Production F16 - 10, Alert Production F16 - 11, Alert Production F16 - 11b, Alert Production F16 - 11c, Alert Production S17 - 12, Alert Production S17 - 1, Alert Production S17 - 6",
+     "to": "625, 209, 208, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 225, 226",
+     "toString": "Science Pipelines DM-W16-6, Alert Production X16 - 03, Alert Production X16 - 04, Alert Production X16 - 5, Alert Production F16 - 6, Alert Production F16 - 7, Alert Production F16 - 8, Alert Production F16 - 9, Alert Production F16 - 10, Alert Production F16 - 11, Alert Production F16 - 11b, Alert Production F16 - 11c, Alert Production S17 - 12, Alert Production S17 - 1, Alert Production S17 - 6, Alert Production F17 - 7"
+    }
+   ]
+  },
+  {
+   "created": "2017-07-03T06:04:04.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "625, 209, 208, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 225, 226",
+     "fromString": "Science Pipelines DM-W16-6, Alert Production X16 - 03, Alert Production X16 - 04, Alert Production X16 - 5, Alert Production F16 - 6, Alert Production F16 - 7, Alert Production F16 - 8, Alert Production F16 - 9, Alert Production F16 - 10, Alert Production F16 - 11, Alert Production F16 - 11b, Alert Production F16 - 11c, Alert Production S17 - 12, Alert Production S17 - 1, Alert Production S17 - 6, Alert Production F17 - 7",
+     "to": "625, 209, 208, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 225",
+     "toString": "Science Pipelines DM-W16-6, Alert Production X16 - 03, Alert Production X16 - 04, Alert Production X16 - 5, Alert Production F16 - 6, Alert Production F16 - 7, Alert Production F16 - 8, Alert Production F16 - 9, Alert Production F16 - 10, Alert Production F16 - 11, Alert Production F16 - 11b, Alert Production F16 - 11c, Alert Production S17 - 12, Alert Production S17 - 1, Alert Production S17 - 6"
+    }
+   ]
+  },
+  {
+   "created": "2017-09-05T10:06:10.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "625, 209, 208, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 225",
+     "fromString": "Science Pipelines DM-W16-6, Alert Production X16 - 03, Alert Production X16 - 04, Alert Production X16 - 5, Alert Production F16 - 6, Alert Production F16 - 7, Alert Production F16 - 8, Alert Production F16 - 9, Alert Production F16 - 10, Alert Production F16 - 11, Alert Production F16 - 11b, Alert Production F16 - 11c, Alert Production S17 - 12, Alert Production S17 - 1, Alert Production S17 - 6",
+     "to": "625, 209, 208, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 225, 228",
+     "toString": "Science Pipelines DM-W16-6, Alert Production X16 - 03, Alert Production X16 - 04, Alert Production X16 - 5, Alert Production F16 - 6, Alert Production F16 - 7, Alert Production F16 - 8, Alert Production F16 - 9, Alert Production F16 - 10, Alert Production F16 - 11, Alert Production F16 - 11b, Alert Production F16 - 11c, Alert Production S17 - 12, Alert Production S17 - 1, Alert Production S17 - 6, Alert Production F17 - 9"
+    }
+   ]
+  },
+  {
+   "created": "2017-09-28T09:28:59.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "625, 209, 208, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 225, 228",
+     "fromString": "Science Pipelines DM-W16-6, Alert Production X16 - 03, Alert Production X16 - 04, Alert Production X16 - 5, Alert Production F16 - 6, Alert Production F16 - 7, Alert Production F16 - 8, Alert Production F16 - 9, Alert Production F16 - 10, Alert Production F16 - 11, Alert Production F16 - 11b, Alert Production F16 - 11c, Alert Production S17 - 12, Alert Production S17 - 1, Alert Production S17 - 6, Alert Production F17 - 9",
+     "to": "625, 209, 208, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 225, 228, 229",
+     "toString": "Science Pipelines DM-W16-6, Alert Production X16 - 03, Alert Production X16 - 04, Alert Production X16 - 5, Alert Production F16 - 6, Alert Production F16 - 7, Alert Production F16 - 8, Alert Production F16 - 9, Alert Production F16 - 10, Alert Production F16 - 11, Alert Production F16 - 11b, Alert Production F16 - 11c, Alert Production S17 - 12, Alert Production S17 - 1, Alert Production S17 - 6, Alert Production F17 - 9, Alert Production F17 - 10"
+    }
+   ]
+  },
+  {
+   "created": "2017-10-31T03:47:12.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "625, 209, 208, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 225, 228, 229",
+     "fromString": "Science Pipelines DM-W16-6, Alert Production X16 - 03, Alert Production X16 - 04, Alert Production X16 - 5, Alert Production F16 - 6, Alert Production F16 - 7, Alert Production F16 - 8, Alert Production F16 - 9, Alert Production F16 - 10, Alert Production F16 - 11, Alert Production F16 - 11b, Alert Production F16 - 11c, Alert Production S17 - 12, Alert Production S17 - 1, Alert Production S17 - 6, Alert Production F17 - 9, Alert Production F17 - 10",
+     "to": "625, 209, 208, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 225, 228, 229, 230",
+     "toString": "Science Pipelines DM-W16-6, Alert Production X16 - 03, Alert Production X16 - 04, Alert Production X16 - 5, Alert Production F16 - 6, Alert Production F16 - 7, Alert Production F16 - 8, Alert Production F16 - 9, Alert Production F16 - 10, Alert Production F16 - 11, Alert Production F16 - 11b, Alert Production F16 - 11c, Alert Production S17 - 12, Alert Production S17 - 1, Alert Production S17 - 6, Alert Production F17 - 9, Alert Production F17 - 10, Alert Production F17 - 11"
+    }
+   ]
+  },
+  {
+   "created": "2017-11-30T16:55:14.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "625, 209, 208, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 225, 228, 229, 230",
+     "fromString": "Science Pipelines DM-W16-6, Alert Production X16 - 03, Alert Production X16 - 04, Alert Production X16 - 5, Alert Production F16 - 6, Alert Production F16 - 7, Alert Production F16 - 8, Alert Production F16 - 9, Alert Production F16 - 10, Alert Production F16 - 11, Alert Production F16 - 11b, Alert Production F16 - 11c, Alert Production S17 - 12, Alert Production S17 - 1, Alert Production S17 - 6, Alert Production F17 - 9, Alert Production F17 - 10, Alert Production F17 - 11",
+     "to": "625, 209, 208, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 225, 228, 229, 230, 231",
+     "toString": "Science Pipelines DM-W16-6, Alert Production X16 - 03, Alert Production X16 - 04, Alert Production X16 - 5, Alert Production F16 - 6, Alert Production F16 - 7, Alert Production F16 - 8, Alert Production F16 - 9, Alert Production F16 - 10, Alert Production F16 - 11, Alert Production F16 - 11b, Alert Production F16 - 11c, Alert Production S17 - 12, Alert Production S17 - 1, Alert Production S17 - 6, Alert Production F17 - 9, Alert Production F17 - 10, Alert Production F17 - 11, AP S18-1"
+    }
+   ]
+  },
+  {
+   "created": "2018-01-04T10:17:36.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "625, 209, 208, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 225, 228, 229, 230, 231",
+     "fromString": "Science Pipelines DM-W16-6, Alert Production X16 - 03, Alert Production X16 - 04, Alert Production X16 - 5, Alert Production F16 - 6, Alert Production F16 - 7, Alert Production F16 - 8, Alert Production F16 - 9, Alert Production F16 - 10, Alert Production F16 - 11, Alert Production F16 - 11b, Alert Production F16 - 11c, Alert Production S17 - 12, Alert Production S17 - 1, Alert Production S17 - 6, Alert Production F17 - 9, Alert Production F17 - 10, Alert Production F17 - 11, AP S18-1",
+     "to": "625, 209, 208, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 225, 228, 229, 230, 231, 232",
+     "toString": "Science Pipelines DM-W16-6, Alert Production X16 - 03, Alert Production X16 - 04, Alert Production X16 - 5, Alert Production F16 - 6, Alert Production F16 - 7, Alert Production F16 - 8, Alert Production F16 - 9, Alert Production F16 - 10, Alert Production F16 - 11, Alert Production F16 - 11b, Alert Production F16 - 11c, Alert Production S17 - 12, Alert Production S17 - 1, Alert Production S17 - 6, Alert Production F17 - 9, Alert Production F17 - 10, Alert Production F17 - 11, AP S18-1, AP S18-2"
+    }
+   ]
+  },
+  {
+   "created": "2018-02-01T02:41:29.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "625, 209, 208, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 225, 228, 229, 230, 231, 232",
+     "fromString": "Science Pipelines DM-W16-6, Alert Production X16 - 03, Alert Production X16 - 04, Alert Production X16 - 5, Alert Production F16 - 6, Alert Production F16 - 7, Alert Production F16 - 8, Alert Production F16 - 9, Alert Production F16 - 10, Alert Production F16 - 11, Alert Production F16 - 11b, Alert Production F16 - 11c, Alert Production S17 - 12, Alert Production S17 - 1, Alert Production S17 - 6, Alert Production F17 - 9, Alert Production F17 - 10, Alert Production F17 - 11, AP S18-1, AP S18-2",
+     "to": "625, 209, 208, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 225, 228, 229, 230, 231, 232, 233",
+     "toString": "Science Pipelines DM-W16-6, Alert Production X16 - 03, Alert Production X16 - 04, Alert Production X16 - 5, Alert Production F16 - 6, Alert Production F16 - 7, Alert Production F16 - 8, Alert Production F16 - 9, Alert Production F16 - 10, Alert Production F16 - 11, Alert Production F16 - 11b, Alert Production F16 - 11c, Alert Production S17 - 12, Alert Production S17 - 1, Alert Production S17 - 6, Alert Production F17 - 9, Alert Production F17 - 10, Alert Production F17 - 11, AP S18-1, AP S18-2, AP S18-3"
+    }
+   ]
+  },
+  {
+   "created": "2018-03-02T09:10:16.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "625, 209, 208, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 225, 228, 229, 230, 231, 232, 233",
+     "fromString": "Science Pipelines DM-W16-6, Alert Production X16 - 03, Alert Production X16 - 04, Alert Production X16 - 5, Alert Production F16 - 6, Alert Production F16 - 7, Alert Production F16 - 8, Alert Production F16 - 9, Alert Production F16 - 10, Alert Production F16 - 11, Alert Production F16 - 11b, Alert Production F16 - 11c, Alert Production S17 - 12, Alert Production S17 - 1, Alert Production S17 - 6, Alert Production F17 - 9, Alert Production F17 - 10, Alert Production F17 - 11, AP S18-1, AP S18-2, AP S18-3",
+     "to": "625, 209, 208, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 225, 228, 229, 230, 231, 232, 233, 234",
+     "toString": "Science Pipelines DM-W16-6, Alert Production X16 - 03, Alert Production X16 - 04, Alert Production X16 - 5, Alert Production F16 - 6, Alert Production F16 - 7, Alert Production F16 - 8, Alert Production F16 - 9, Alert Production F16 - 10, Alert Production F16 - 11, Alert Production F16 - 11b, Alert Production F16 - 11c, Alert Production S17 - 12, Alert Production S17 - 1, Alert Production S17 - 6, Alert Production F17 - 9, Alert Production F17 - 10, Alert Production F17 - 11, AP S18-1, AP S18-2, AP S18-3, AP S18-4"
+    }
+   ]
+  },
+  {
+   "created": "2018-04-05T07:00:19.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "625, 209, 208, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 225, 228, 229, 230, 231, 232, 233, 234",
+     "fromString": "Science Pipelines DM-W16-6, Alert Production X16 - 03, Alert Production X16 - 04, Alert Production X16 - 5, Alert Production F16 - 6, Alert Production F16 - 7, Alert Production F16 - 8, Alert Production F16 - 9, Alert Production F16 - 10, Alert Production F16 - 11, Alert Production F16 - 11b, Alert Production F16 - 11c, Alert Production S17 - 12, Alert Production S17 - 1, Alert Production S17 - 6, Alert Production F17 - 9, Alert Production F17 - 10, Alert Production F17 - 11, AP S18-1, AP S18-2, AP S18-3, AP S18-4",
+     "to": "625, 209, 208, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 225, 228, 229, 230, 231, 232, 233, 234, 235",
+     "toString": "Science Pipelines DM-W16-6, Alert Production X16 - 03, Alert Production X16 - 04, Alert Production X16 - 5, Alert Production F16 - 6, Alert Production F16 - 7, Alert Production F16 - 8, Alert Production F16 - 9, Alert Production F16 - 10, Alert Production F16 - 11, Alert Production F16 - 11b, Alert Production F16 - 11c, Alert Production S17 - 12, Alert Production S17 - 1, Alert Production S17 - 6, Alert Production F17 - 9, Alert Production F17 - 10, Alert Production F17 - 11, AP S18-1, AP S18-2, AP S18-3, AP S18-4, AP S18-5"
+    }
+   ]
+  },
+  {
+   "created": "2018-05-10T08:51:55.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "625, 209, 208, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 225, 228, 229, 230, 231, 232, 233, 234, 235",
+     "fromString": "Science Pipelines DM-W16-6, Alert Production X16 - 03, Alert Production X16 - 04, Alert Production X16 - 5, Alert Production F16 - 6, Alert Production F16 - 7, Alert Production F16 - 8, Alert Production F16 - 9, Alert Production F16 - 10, Alert Production F16 - 11, Alert Production F16 - 11b, Alert Production F16 - 11c, Alert Production S17 - 12, Alert Production S17 - 1, Alert Production S17 - 6, Alert Production F17 - 9, Alert Production F17 - 10, Alert Production F17 - 11, AP S18-1, AP S18-2, AP S18-3, AP S18-4, AP S18-5",
+     "to": "236",
+     "toString": "AP S18-6"
+    }
+   ]
+  },
+  {
+   "created": "2018-06-12T08:33:12.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "236",
+     "fromString": "AP S18-6",
+     "to": "236, 237",
+     "toString": "AP S18-6, AP F18-1"
+    }
+   ]
+  },
+  {
+   "created": "2018-07-13T05:32:46.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "236, 237",
+     "fromString": "AP S18-6, AP F18-1",
+     "to": "236, 237, 238",
+     "toString": "AP S18-6, AP F18-1, AP F18-2"
+    }
+   ]
+  },
+  {
+   "created": "2018-08-09T03:34:29.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "236, 237, 238",
+     "fromString": "AP S18-6, AP F18-1, AP F18-2",
+     "to": "236, 237, 238, 239",
+     "toString": "AP S18-6, AP F18-1, AP F18-2, AP F18-3"
+    }
+   ]
+  },
+  {
+   "created": "2018-09-04T14:30:20.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "236, 237, 238, 239",
+     "fromString": "AP S18-6, AP F18-1, AP F18-2, AP F18-3",
+     "to": "236, 237, 238, 239, 240",
+     "toString": "AP S18-6, AP F18-1, AP F18-2, AP F18-3, AP F18-4"
+    }
+   ]
+  },
+  {
+   "created": "2018-10-02T07:56:53.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "236, 237, 238, 239, 240",
+     "fromString": "AP S18-6, AP F18-1, AP F18-2, AP F18-3, AP F18-4",
+     "to": "236, 237, 238, 239, 240, 241",
+     "toString": "AP S18-6, AP F18-1, AP F18-2, AP F18-3, AP F18-4, AP F18-5"
+    }
+   ]
+  },
+  {
+   "created": "2018-11-02T19:16:25.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "236, 237, 238, 239, 240, 241",
+     "fromString": "AP S18-6, AP F18-1, AP F18-2, AP F18-3, AP F18-4, AP F18-5",
+     "to": "236, 237, 238, 239, 240, 241, 242",
+     "toString": "AP S18-6, AP F18-1, AP F18-2, AP F18-3, AP F18-4, AP F18-5, AP F18-6"
+    }
+   ]
+  },
+  {
+   "created": "2018-11-02T19:48:00.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "236, 237, 238, 239, 240, 241, 242",
+     "fromString": "AP S18-6, AP F18-1, AP F18-2, AP F18-3, AP F18-4, AP F18-5, AP F18-6",
+     "to": "236, 237, 238, 239, 240, 241",
+     "toString": "AP S18-6, AP F18-1, AP F18-2, AP F18-3, AP F18-4, AP F18-5"
+    }
+   ]
+  },
+  {
+   "created": "2019-09-13T13:44:27.000-0700",
+   "items": [
+    {
+     "field": "resolution",
+     "fieldtype": "jira",
+     "fieldId": "resolution",
+     "from": null,
+     "fromString": null,
+     "to": "10000",
+     "toString": "Done"
+    }
+   ]
+  }
+ ]
+}

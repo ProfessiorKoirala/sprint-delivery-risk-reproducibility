@@ -1,0 +1,148 @@
+{
+ "key": "JAVA-1282",
+ "names": {
+  "customfield_10557": "Sprint"
+ },
+ "fields": {
+  "created": "2014-06-17T16:23:05.000+0000",
+  "resolution": {
+   "name": "Done"
+  },
+  "resolutiondate": "2016-04-28T16:57:24.000+0000",
+  "customfield_10557": [
+   "com.atlassian.greenhopper.service.sprint.Sprint@redacted[id=779,state=CLOSED,name=Java Sprint 28,startDate=2015-11-02T15:46:22.391Z,endDate=2015-11-20T15:46:00.000Z,completeDate=2015-11-23T20:02:18.963Z,activatedDate=2015-11-02T15:46:22.391Z]",
+   "com.atlassian.greenhopper.service.sprint.Sprint@redacted[id=972,state=CLOSED,name=JVM Sprint 32,startDate=2016-03-07T15:38:27.594Z,endDate=2016-03-25T14:38:00.000Z,completeDate=2016-03-31T18:49:19.244Z,activatedDate=2016-03-07T15:38:27.594Z]",
+   "com.atlassian.greenhopper.service.sprint.Sprint@redacted[id=992,state=CLOSED,name=JVM Sprint 33,startDate=2016-03-28T18:50:49.464Z,endDate=2016-04-15T18:50:00.000Z,completeDate=2016-06-09T14:40:00.198Z,activatedDate=2016-03-28T18:50:49.464Z]"
+  ]
+ },
+ "changelog": {
+  "histories": [
+   {
+    "created": "2014-09-29T14:05:53.000+0000",
+    "items": [
+     {
+      "field": "Story Points",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": null,
+      "fromString": null,
+      "to": null,
+      "toString": "1"
+     }
+    ]
+   },
+   {
+    "created": "2015-10-28T17:49:18.000+0000",
+    "items": [
+     {
+      "field": "Sprint",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": null,
+      "fromString": null,
+      "to": "779",
+      "toString": "Java Sprint 28"
+     }
+    ]
+   },
+   {
+    "created": "2015-11-23T22:50:59.000+0000",
+    "items": [
+     {
+      "field": "Sprint",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": "779",
+      "fromString": "Java Sprint 28",
+      "to": "681, 779",
+      "toString": "Java Sprint 29, Java Sprint 28"
+     }
+    ]
+   },
+   {
+    "created": "2015-12-03T15:59:05.000+0000",
+    "items": [
+     {
+      "field": "Sprint",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": "681, 779",
+      "fromString": "Java Sprint 29, Java Sprint 28",
+      "to": "779",
+      "toString": "Java Sprint 28"
+     }
+    ]
+   },
+   {
+    "created": "2016-03-30T11:06:24.000+0000",
+    "items": [
+     {
+      "field": "Sprint",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": "779",
+      "fromString": "Java Sprint 28",
+      "to": "779, 972",
+      "toString": "Java Sprint 28, JVM Sprint 32"
+     }
+    ]
+   },
+   {
+    "created": "2016-03-31T18:49:21.000+0000",
+    "items": [
+     {
+      "field": "Sprint",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": "779, 972",
+      "fromString": "Java Sprint 28, JVM Sprint 32",
+      "to": "779, 972, 992",
+      "toString": "Java Sprint 28, JVM Sprint 32, JVM Sprint 33"
+     }
+    ]
+   },
+   {
+    "created": "2016-04-06T09:01:41.000+0000",
+    "items": [
+     {
+      "field": "resolution",
+      "fieldtype": "jira",
+      "fieldId": null,
+      "from": null,
+      "fromString": null,
+      "to": "1",
+      "toString": "Fixed"
+     }
+    ]
+   },
+   {
+    "created": "2016-04-20T15:56:07.000+0000",
+    "items": [
+     {
+      "field": "resolution",
+      "fieldtype": "jira",
+      "fieldId": null,
+      "from": "1",
+      "fromString": "Fixed",
+      "to": null,
+      "toString": null
+     }
+    ]
+   },
+   {
+    "created": "2016-04-28T16:57:24.000+0000",
+    "items": [
+     {
+      "field": "resolution",
+      "fieldtype": "jira",
+      "fieldId": null,
+      "from": null,
+      "fromString": null,
+      "to": "1",
+      "toString": "Fixed"
+     }
+    ]
+   }
+  ]
+ }
+}

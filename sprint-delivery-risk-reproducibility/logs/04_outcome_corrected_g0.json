@@ -1,0 +1,15 @@
+{
+  "clock": "corrected",
+  "grace_hours": 0.0,
+  "sprints_offset_measured": 2146,
+  "eligible_sprints_input": 3918,
+  "pairs_total": 79134,
+  "committed_pairs": 38605,
+  "added_after_start_pairs": 38231,
+  "member_at_start_but_already_resolved": 2298,
+  "sprints_with_any_committed_issue": 3214,
+  "sprints_with_committed_sp_gt0": 2569,
+  "committed_pairs_unestimated_at_start": 10741,
+  "committed_pairs_sp_t0_ne_final": 4945,
+  "underachieved_rate_sp_gt0": 0.8660957571039315
+}

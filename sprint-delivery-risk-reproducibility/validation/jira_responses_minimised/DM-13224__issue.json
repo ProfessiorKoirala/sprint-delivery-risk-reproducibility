@@ -1,0 +1,25 @@
+{
+ "key": "DM-13224",
+ "names": {
+  "customfield_10020": "Sprint",
+  "customfield_10034": "Story Points"
+ },
+ "fields": {
+  "created": "2018-01-12T03:18:30.000-0700",
+  "resolution": {
+   "name": "Done"
+  },
+  "resolutiondate": "2018-01-12T07:22:37.000-0700",
+  "customfield_10020": [
+   {
+    "id": 541,
+    "name": "DRP S18-2",
+    "state": "closed",
+    "startDate": "2018-01-09T17:14:58.054Z",
+    "endDate": "2018-02-05T01:00:00.000Z",
+    "completeDate": "2018-02-05T23:32:29.713Z"
+   }
+  ],
+  "customfield_10034": 0.5
+ }
+}

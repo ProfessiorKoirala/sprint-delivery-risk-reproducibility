@@ -1,0 +1,7 @@
+claim,paper_value,file_value,source
+Outcome A strict temporal AUC,0.88,0.8803653501596946,outputs/tables/T_main_performance.csv
+Outcome A size-only temporal AUC,0.848,0.8483095738879802,outputs/tables/T_main_performance.csv
+Outcome B strict temporal AUC,0.723,0.7233030242168623,outputs/tables/T_coprimary_performance.csv
+Outcome B history-persistence temporal AUC,0.724,0.7243574528169828,outputs/tables/T_coprimary_performance.csv
+Outcome B within-project strict AUC,0.607,0.6067854466479079,logs/14_coprimary.json
+Outcome B within-project history-persistence AUC,0.571,0.5711484772570788,logs/14_coprimary.json

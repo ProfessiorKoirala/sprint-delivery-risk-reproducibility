@@ -1,0 +1,65 @@
+project (39, 5)
+sprint (4594, 10)
+issue (458232, 17)
+chg_sprint (174915, 7)
+chg_sp (48225, 5)
+chg_res (416202, 5)
+chg_status (1363475, 5)
+chg_assignee (342509, 3)
+chg_type (93487, 5)
+chg_priority (110537, 5)
+chg_comment_ts (1518327, 2)
+{
+  "row_counts": {
+    "project": 39,
+    "sprint": 4594,
+    "issue": 458232,
+    "chg_sprint": 174915,
+    "chg_sp": 48225,
+    "chg_res": 416202,
+    "chg_status": 1363475,
+    "chg_assignee": 342509,
+    "chg_type": 93487,
+    "chg_priority": 110537,
+    "chg_comment_ts": 1518327
+  },
+  "db_table_counts": {
+    "Repository": 12,
+    "Project": 39,
+    "Sprint": 4594,
+    "Issue": 458232,
+    "Change_Log": 9253419,
+    "Comment": 1518327,
+    "User": 206162
+  },
+  "sprint_missing": {
+    "Start_Date": 51,
+    "End_Date": 51,
+    "Activated_Date": 4252,
+    "Complete_Date": 87
+  },
+  "sprint_states": {
+    "CLOSED": 4507,
+    "FUTURE": 51,
+    "ACTIVE": 36
+  },
+  "sprint_rows": 4594,
+  "sprint_distinct_repo_jiraid": 4178,
+  "sprint_repo_jiraid_with_multiple_project_rows": 273,
+  "shared_sprints_with_conflicting_dates_or_names": 125,
+  "sprints_complete_before_start": 3,
+  "sprint_duration_days_quantiles": {
+    "0.0": -24.032881944444444,
+    "0.05": 6.8954965277777776,
+    "0.25": 13.096585648148148,
+    "0.5": 13.999097222222222,
+    "0.75": 17.318072916666665,
+    "0.95": 42.03160416666666,
+    "1.0": 730517.0360763889
+  },
+  "issues_with_final_sprint_id": 43475,
+  "issues_with_final_story_point": 65427,
+  "sprint_changelog_rows": 174915,
+  "issues_with_sprint_changelog": 71376,
+  "sprint_changelog_multivalued_to": 58415
+}

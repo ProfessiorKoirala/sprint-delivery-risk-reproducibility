@@ -1,0 +1,344 @@
+{
+ "key": "CONFSERVER-35478",
+ "names": {
+  "customfield_11930": "Sprint",
+  "customfield_10653": "Story Points"
+ },
+ "fields": {
+  "created": "2014-11-03T08:38:07.933+0000",
+  "resolution": {
+   "name": "Fixed"
+  },
+  "resolutiondate": "2021-04-30T00:56:25.298+0000",
+  "customfield_11930": [
+   "com.atlassian.greenhopper.service.sprint.Sprint@redacted[id=5173,state=CLOSED,name=Neapolitan Mastiff,startDate=2018-09-28T06:08:16.329Z,endDate=2018-10-05T06:08:00.000Z,completeDate=2018-10-05T05:48:42.132Z,activatedDate=2018-09-28T06:08:16.329Z]",
+   "com.atlassian.greenhopper.service.sprint.Sprint@redacted[id=5174,state=CLOSED,name=Old English Sheepdog,startDate=2018-10-12T00:17:50.399Z,endDate=2018-10-19T00:17:00.000Z,completeDate=2018-10-19T04:46:25.277Z,activatedDate=2018-10-12T00:17:50.399Z]",
+   "com.atlassian.greenhopper.service.sprint.Sprint@redacted[id=5176,state=CLOSED,name=Pug,startDate=2018-10-19T04:55:43.004Z,endDate=2018-10-26T04:55:00.000Z,completeDate=2018-10-26T04:46:23.670Z,activatedDate=2018-10-19T04:55:43.004Z]",
+   "com.atlassian.greenhopper.service.sprint.Sprint@redacted[id=5178,state=CLOSED,name=Queen Elizabeth Pocket Beagle,startDate=2018-10-26T04:48:14.848Z,endDate=2018-11-02T04:48:00.000Z,completeDate=2018-11-02T04:39:28.425Z,activatedDate=2018-10-26T04:48:14.848Z]",
+   "com.atlassian.greenhopper.service.sprint.Sprint@redacted[id=5183,state=CLOSED,name=Rottweiler,startDate=2018-11-02T04:51:39.129Z,endDate=2018-11-09T04:51:00.000Z,completeDate=2018-11-09T04:44:38.724Z,activatedDate=2018-11-02T04:51:39.129Z]",
+   "com.atlassian.greenhopper.service.sprint.Sprint@redacted[id=5190,state=CLOSED,name=Staffy,startDate=2018-11-09T04:45:49.428Z,endDate=2018-11-16T04:45:00.000Z,completeDate=2018-11-18T23:35:45.118Z,activatedDate=2018-11-09T04:45:49.428Z]",
+   "com.atlassian.greenhopper.service.sprint.Sprint@redacted[id=5191,state=CLOSED,name=Tibetan mastiff,startDate=2018-11-18T23:48:26.247Z,endDate=2018-11-22T23:48:00.000Z,completeDate=2018-11-23T04:46:49.682Z,activatedDate=2018-11-18T23:48:26.247Z]",
+   "com.atlassian.greenhopper.service.sprint.Sprint@redacted[id=5196,state=CLOSED,name=Ultimate Mastiff,startDate=2018-11-23T05:03:25.605Z,endDate=2018-11-30T05:03:00.000Z,completeDate=2018-12-02T23:38:01.675Z,activatedDate=2018-11-23T05:03:25.605Z]",
+   "com.atlassian.greenhopper.service.sprint.Sprint@redacted[id=5207,state=CLOSED,name=Haggis - Experience,startDate=2019-01-03T00:58:31.345Z,endDate=2019-01-08T00:58:00.000Z,completeDate=2019-01-08T00:54:08.875Z,activatedDate=2019-01-03T00:58:31.345Z]",
+   "com.atlassian.greenhopper.service.sprint.Sprint@redacted[id=5227,state=CLOSED,name=Ice cream - Experience,startDate=2019-01-09T03:43:57.742Z,endDate=2019-01-14T03:43:00.000Z,completeDate=2019-01-14T23:56:37.840Z,activatedDate=2019-01-09T03:43:57.742Z]",
+   "com.atlassian.greenhopper.service.sprint.Sprint@redacted[id=5233,state=CLOSED,name=Jam (Raspberry) - Experience,startDate=2019-01-15T07:29:00.885Z,endDate=2019-01-29T07:29:00.000Z,completeDate=2019-02-05T00:36:41.452Z,activatedDate=2019-01-15T07:29:00.885Z]",
+   "com.atlassian.greenhopper.service.sprint.Sprint@redacted[id=5247,state=CLOSED,name=Gatekeeper Sprint 1,startDate=2019-09-03T03:53:48.428Z,endDate=2019-09-17T03:53:00.000Z,completeDate=2019-09-27T00:51:10.232Z,activatedDate=2019-09-03T03:53:48.428Z]",
+   "com.atlassian.greenhopper.service.sprint.Sprint@redacted[id=5283,state=CLOSED,name=Orecchiette,startDate=2019-04-02T01:17:34.388Z,endDate=2019-04-16T02:17:00.000Z,completeDate=2019-04-17T01:40:20.124Z,activatedDate=2019-04-02T01:17:34.388Z]",
+   "com.atlassian.greenhopper.service.sprint.Sprint@redacted[id=5292,state=CLOSED,name=Pineapple Pizza,startDate=2019-04-17T01:58:03.628Z,endDate=2019-04-30T01:58:00.000Z,completeDate=2019-04-30T01:46:02.122Z,activatedDate=2019-04-17T01:58:03.628Z]",
+   "com.atlassian.greenhopper.service.sprint.Sprint@redacted[id=5300,state=CLOSED,name=Quesadilla,startDate=2019-04-30T02:01:54.735Z,endDate=2019-05-13T02:01:00.000Z,completeDate=2019-05-15T01:34:15.736Z,activatedDate=2019-04-30T02:01:54.735Z]"
+  ],
+  "customfield_10653": 3.0
+ },
+ "changelog": {
+  "histories": [
+   {
+    "created": "2018-09-28T06:02:47.933+0000",
+    "items": [
+     {
+      "field": "Sprint",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": null,
+      "fromString": null,
+      "to": "5173",
+      "toString": "Neapolitan Mastiff"
+     }
+    ]
+   },
+   {
+    "created": "2018-09-28T06:10:02.712+0000",
+    "items": [
+     {
+      "field": "Story Points",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": null,
+      "fromString": null,
+      "to": null,
+      "toString": "3"
+     }
+    ]
+   },
+   {
+    "created": "2018-10-05T05:48:42.674+0000",
+    "items": [
+     {
+      "field": "Sprint",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": "5173",
+      "fromString": "Neapolitan Mastiff",
+      "to": "5173, 5174",
+      "toString": "Neapolitan Mastiff, Old English Sheepdog"
+     }
+    ]
+   },
+   {
+    "created": "2018-10-19T04:46:25.785+0000",
+    "items": [
+     {
+      "field": "Sprint",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": "5173, 5174",
+      "fromString": "Neapolitan Mastiff, Old English Sheepdog",
+      "to": "5173, 5174, 5176",
+      "toString": "Neapolitan Mastiff, Old English Sheepdog, P"
+     }
+    ]
+   },
+   {
+    "created": "2018-10-26T04:46:24.167+0000",
+    "items": [
+     {
+      "field": "Sprint",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": "5173, 5174, 5176",
+      "fromString": "Neapolitan Mastiff, Old English Sheepdog, Pug",
+      "to": "5173, 5174, 5176, 5178",
+      "toString": "Neapolitan Mastiff, Old English Sheepdog, Pug, Q"
+     }
+    ]
+   },
+   {
+    "created": "2018-11-02T04:39:28.594+0000",
+    "items": [
+     {
+      "field": "Sprint",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": "5173, 5174, 5176, 5178",
+      "fromString": "Neapolitan Mastiff, Old English Sheepdog, Pug, Queen Elizabeth Pocket Beagle",
+      "to": "5173, 5174, 5176, 5178, 5183",
+      "toString": "Neapolitan Mastiff, Old English Sheepdog, Pug, Queen Elizabeth Pocket Beagle, R"
+     }
+    ]
+   },
+   {
+    "created": "2018-11-09T04:44:40.033+0000",
+    "items": [
+     {
+      "field": "Sprint",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": "5173, 5174, 5176, 5178, 5183",
+      "fromString": "Neapolitan Mastiff, Old English Sheepdog, Pug, Queen Elizabeth Pocket Beagle, Rottweiler",
+      "to": "5173, 5174, 5176, 5178, 5183, 5190",
+      "toString": "Neapolitan Mastiff, Old English Sheepdog, Pug, Queen Elizabeth Pocket Beagle, Rottweiler, Staffy"
+     }
+    ]
+   },
+   {
+    "created": "2018-11-18T23:35:45.431+0000",
+    "items": [
+     {
+      "field": "Sprint",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": "5173, 5174, 5176, 5178, 5183, 5190",
+      "fromString": "Neapolitan Mastiff, Old English Sheepdog, Pug, Queen Elizabeth Pocket Beagle, Rottweiler, Staffy",
+      "to": "5173, 5174, 5176, 5178, 5183, 5190, 5191",
+      "toString": "Neapolitan Mastiff, Old English Sheepdog, Pug, Queen Elizabeth Pocket Beagle, Rottweiler, Staffy, T"
+     }
+    ]
+   },
+   {
+    "created": "2018-11-23T04:46:49.897+0000",
+    "items": [
+     {
+      "field": "Sprint",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": "5173, 5174, 5176, 5178, 5183, 5190, 5191",
+      "fromString": "Neapolitan Mastiff, Old English Sheepdog, Pug, Queen Elizabeth Pocket Beagle, Rottweiler, Staffy, Tibetan mastiff",
+      "to": "5173, 5174, 5176, 5178, 5183, 5190, 5191, 5196",
+      "toString": "Neapolitan Mastiff, Old English Sheepdog, Pug, Queen Elizabeth Pocket Beagle, Rottweiler, Staffy, Tibetan mastiff, U"
+     }
+    ]
+   },
+   {
+    "created": "2018-12-02T23:38:01.960+0000",
+    "items": [
+     {
+      "field": "Sprint",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": "5173, 5174, 5176, 5178, 5183, 5190, 5191, 5196",
+      "fromString": "Neapolitan Mastiff, Old English Sheepdog, Pug, Queen Elizabeth Pocket Beagle, Rottweiler, Staffy, Tibetan mastiff, Ultimate Mastiff",
+      "to": "5173, 5174, 5176, 5178, 5183, 5190, 5191, 5196, 5200",
+      "toString": "Neapolitan Mastiff, Old English Sheepdog, Pug, Queen Elizabeth Pocket Beagle, Rottweiler, Staffy, Tibetan mastiff, Ultimate Mastiff, V"
+     }
+    ]
+   },
+   {
+    "created": "2018-12-04T01:57:29.927+0000",
+    "items": [
+     {
+      "field": "Sprint",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": "5173, 5174, 5176, 5178, 5183, 5190, 5191, 5196, 5200",
+      "fromString": "Neapolitan Mastiff, Old English Sheepdog, Pug, Queen Elizabeth Pocket Beagle, Rottweiler, Staffy, Tibetan mastiff, Ultimate Mastiff, Vizsla",
+      "to": "5173, 5174, 5176, 5178, 5183, 5190, 5191, 5196, 5204",
+      "toString": "Neapolitan Mastiff, Old English Sheepdog, Pug, Queen Elizabeth Pocket Beagle, Rottweiler, Staffy, Tibetan mastiff, Ultimate Mastiff, Gyoza (餃子) - Experience"
+     }
+    ]
+   },
+   {
+    "created": "2018-12-18T01:00:53.907+0000",
+    "items": [
+     {
+      "field": "Sprint",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": "5173, 5174, 5176, 5178, 5183, 5190, 5191, 5196, 5204",
+      "fromString": "Neapolitan Mastiff, Old English Sheepdog, Pug, Queen Elizabeth Pocket Beagle, Rottweiler, Staffy, Tibetan mastiff, Ultimate Mastiff, Gyoza (餃子) - Experience",
+      "to": "5173, 5174, 5176, 5178, 5183, 5190, 5191, 5196",
+      "toString": "Neapolitan Mastiff, Old English Sheepdog, Pug, Queen Elizabeth Pocket Beagle, Rottweiler, Staffy, Tibetan mastiff, Ultimate Mastiff"
+     }
+    ]
+   },
+   {
+    "created": "2019-01-07T04:12:49.967+0000",
+    "items": [
+     {
+      "field": "Sprint",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": "5173, 5174, 5176, 5178, 5183, 5190, 5191, 5196",
+      "fromString": "Neapolitan Mastiff, Old English Sheepdog, Pug, Queen Elizabeth Pocket Beagle, Rottweiler, Staffy, Tibetan mastiff, Ultimate Mastiff",
+      "to": "5173, 5174, 5176, 5178, 5183, 5190, 5191, 5196, 5207",
+      "toString": "Neapolitan Mastiff, Old English Sheepdog, Pug, Queen Elizabeth Pocket Beagle, Rottweiler, Staffy, Tibetan mastiff, Ultimate Mastiff, Haggis - Experience"
+     }
+    ]
+   },
+   {
+    "created": "2019-01-08T00:54:09.471+0000",
+    "items": [
+     {
+      "field": "Sprint",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": "5173, 5174, 5176, 5178, 5183, 5190, 5191, 5196, 5207",
+      "fromString": "Neapolitan Mastiff, Old English Sheepdog, Pug, Queen Elizabeth Pocket Beagle, Rottweiler, Staffy, Tibetan mastiff, Ultimate Mastiff, Haggis - Experience",
+      "to": "5173, 5174, 5176, 5178, 5183, 5190, 5191, 5196, 5207, 5227",
+      "toString": "Neapolitan Mastiff, Old English Sheepdog, Pug, Queen Elizabeth Pocket Beagle, Rottweiler, Staffy, Tibetan mastiff, Ultimate Mastiff, Haggis - Experience, Ice cream - Experience"
+     }
+    ]
+   },
+   {
+    "created": "2019-01-14T23:56:38.311+0000",
+    "items": [
+     {
+      "field": "Sprint",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": "5173, 5174, 5176, 5178, 5183, 5190, 5191, 5196, 5207, 5227",
+      "fromString": "Neapolitan Mastiff, Old English Sheepdog, Pug, Queen Elizabeth Pocket Beagle, Rottweiler, Staffy, Tibetan mastiff, Ultimate Mastiff, Haggis - Experience, Ice cream - Experience",
+      "to": "5173, 5174, 5176, 5178, 5183, 5190, 5191, 5196, 5207, 5227, 5233",
+      "toString": "Neapolitan Mastiff, Old English Sheepdog, Pug, Queen Elizabeth Pocket Beagle, Rottweiler, Staffy, Tibetan mastiff, Ultimate Mastiff, Haggis - Experience, Ice cream - Experience, J - Experience"
+     }
+    ]
+   },
+   {
+    "created": "2019-02-05T00:36:41.771+0000",
+    "items": [
+     {
+      "field": "Sprint",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": "5173, 5174, 5176, 5178, 5183, 5190, 5191, 5196, 5207, 5227, 5233",
+      "fromString": "Neapolitan Mastiff, Old English Sheepdog, Pug, Queen Elizabeth Pocket Beagle, Rottweiler, Staffy, Tibetan mastiff, Ultimate Mastiff, Haggis - Experience, Ice cream - Experience, Jam (Raspberry) - Experience",
+      "to": "5173, 5174, 5176, 5178, 5183, 5190, 5191, 5196, 5207, 5227, 5233, 5244",
+      "toString": "Neapolitan Mastiff, Old English Sheepdog, Pug, Queen Elizabeth Pocket Beagle, Rottweiler, Staffy, Tibetan mastiff, Ultimate Mastiff, Haggis - Experience, Ice cream - Experience, Jam (Raspberry) - Experience, K - Experience"
+     }
+    ]
+   },
+   {
+    "created": "2019-02-05T00:49:47.184+0000",
+    "items": [
+     {
+      "field": "Sprint",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": "5173, 5174, 5176, 5178, 5183, 5190, 5191, 5196, 5207, 5227, 5233, 5244",
+      "fromString": "Neapolitan Mastiff, Old English Sheepdog, Pug, Queen Elizabeth Pocket Beagle, Rottweiler, Staffy, Tibetan mastiff, Ultimate Mastiff, Haggis - Experience, Ice cream - Experience, Jam (Raspberry) - Experience, K - Experience",
+      "to": "5173, 5174, 5176, 5178, 5183, 5190, 5191, 5196, 5207, 5227, 5233, 5247",
+      "toString": "Neapolitan Mastiff, Old English Sheepdog, Pug, Queen Elizabeth Pocket Beagle, Rottweiler, Staffy, Tibetan mastiff, Ultimate Mastiff, Haggis - Experience, Ice cream - Experience, Jam (Raspberry) - Experience, Future - Experience"
+     }
+    ]
+   },
+   {
+    "created": "2019-04-02T00:45:30.644+0000",
+    "items": [
+     {
+      "field": "Sprint",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": "5173, 5174, 5176, 5178, 5183, 5190, 5191, 5196, 5207, 5227, 5233, 5247",
+      "fromString": "Neapolitan Mastiff, Old English Sheepdog, Pug, Queen Elizabeth Pocket Beagle, Rottweiler, Staffy, Tibetan mastiff, Ultimate Mastiff, Haggis - Experience, Ice cream - Experience, Jam (Raspberry) - Experience, Future",
+      "to": "5173, 5174, 5176, 5178, 5183, 5190, 5191, 5196, 5207, 5227, 5233, 5283",
+      "toString": "Neapolitan Mastiff, Old English Sheepdog, Pug, Queen Elizabeth Pocket Beagle, Rottweiler, Staffy, Tibetan mastiff, Ultimate Mastiff, Haggis - Experience, Ice cream - Experience, Jam (Raspberry) - Experience, O"
+     }
+    ]
+   },
+   {
+    "created": "2019-04-17T01:40:20.570+0000",
+    "items": [
+     {
+      "field": "Sprint",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": "5173, 5174, 5176, 5178, 5183, 5190, 5191, 5196, 5207, 5227, 5233, 5283",
+      "fromString": "Neapolitan Mastiff, Old English Sheepdog, Pug, Queen Elizabeth Pocket Beagle, Rottweiler, Staffy, Tibetan mastiff, Ultimate Mastiff, Haggis - Experience, Ice cream - Experience, Jam (Raspberry) - Experience, Orecchiette",
+      "to": "5173, 5174, 5176, 5178, 5183, 5190, 5191, 5196, 5207, 5227, 5233, 5283, 5292",
+      "toString": "Neapolitan Mastiff, Old English Sheepdog, Pug, Queen Elizabeth Pocket Beagle, Rottweiler, Staffy, Tibetan mastiff, Ultimate Mastiff, Haggis - Experience, Ice cream - Experience, Jam (Raspberry) - Experience, Orecchiette, Future 2"
+     }
+    ]
+   },
+   {
+    "created": "2019-04-30T01:46:02.397+0000",
+    "items": [
+     {
+      "field": "Sprint",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": "5173, 5174, 5176, 5178, 5183, 5190, 5191, 5196, 5207, 5227, 5233, 5283, 5292",
+      "fromString": "Neapolitan Mastiff, Old English Sheepdog, Pug, Queen Elizabeth Pocket Beagle, Rottweiler, Staffy, Tibetan mastiff, Ultimate Mastiff, Haggis - Experience, Ice cream - Experience, Jam (Raspberry) - Experience, Orecchiette, Pineapple Pizza",
+      "to": "5173, 5174, 5176, 5178, 5183, 5190, 5191, 5196, 5207, 5227, 5233, 5283, 5292, 5300",
+      "toString": "Neapolitan Mastiff, Old English Sheepdog, Pug, Queen Elizabeth Pocket Beagle, Rottweiler, Staffy, Tibetan mastiff, Ultimate Mastiff, Haggis - Experience, Ice cream - Experience, Jam (Raspberry) - Experience, Orecchiette, Pineapple Pizza, Future 2"
+     }
+    ]
+   },
+   {
+    "created": "2019-05-15T01:34:16.021+0000",
+    "items": [
+     {
+      "field": "Sprint",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": "5173, 5174, 5176, 5178, 5183, 5190, 5191, 5196, 5207, 5227, 5233, 5283, 5292, 5300",
+      "fromString": "Neapolitan Mastiff, Old English Sheepdog, Pug, Queen Elizabeth Pocket Beagle, Rottweiler, Staffy, Tibetan mastiff, Ultimate Mastiff, Haggis - Experience, Ice cream - Experience, Jam (Raspberry) - Experience, Orecchiette, Pineapple Pizza, Quesadilla",
+      "to": "5173, 5174, 5176, 5178, 5183, 5190, 5191, 5196, 5207, 5227, 5233, 5247, 5283, 5292, 5300",
+      "toString": "Neapolitan Mastiff, Old English Sheepdog, Pug, Queen Elizabeth Pocket Beagle, Rottweiler, Staffy, Tibetan mastiff, Ultimate Mastiff, Haggis - Experience, Ice cream - Experience, Jam (Raspberry) - Experience, Future, Orecchiette, Pineapple Pizza, Quesadilla"
+     }
+    ]
+   },
+   {
+    "created": "2021-04-30T00:56:25.322+0000",
+    "items": [
+     {
+      "field": "resolution",
+      "fieldtype": "jira",
+      "fieldId": null,
+      "from": null,
+      "fromString": null,
+      "to": "1",
+      "toString": "Fixed"
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,89 @@
+{
+ "key": "DM-10860",
+ "names": {
+  "customfield_10020": "Sprint",
+  "customfield_10034": "Story Points"
+ },
+ "fields": {
+  "created": "2017-06-07T05:50:05.000-0700",
+  "resolution": {
+   "name": "Done"
+  },
+  "resolutiondate": "2018-03-01T08:49:27.000-0700",
+  "customfield_10020": [
+   {
+    "id": 534,
+    "name": "DRP F17-1",
+    "state": "closed",
+    "startDate": "2017-06-09T16:36:10.952Z",
+    "endDate": "2017-06-30T22:00:00.000Z",
+    "completeDate": "2017-07-12T13:27:24.239Z"
+   },
+   {
+    "id": 535,
+    "name": "DRP F17-2",
+    "state": "closed",
+    "startDate": "2017-07-12T13:27:09.668Z",
+    "endDate": "2017-08-01T03:00:00.000Z",
+    "completeDate": "2017-08-01T13:21:12.315Z"
+   },
+   {
+    "id": 536,
+    "name": "DRP F17-3",
+    "state": "closed",
+    "startDate": "2017-08-01T13:22:18.986Z",
+    "endDate": "2017-09-01T03:00:00.000Z",
+    "completeDate": "2017-09-05T14:39:04.918Z"
+   },
+   {
+    "id": 537,
+    "name": "DRP F17-4",
+    "state": "closed",
+    "startDate": "2017-09-05T14:39:08.612Z",
+    "endDate": "2017-09-30T03:00:00.000Z",
+    "completeDate": "2017-10-03T18:32:43.361Z"
+   },
+   {
+    "id": 538,
+    "name": "DRP F17-5",
+    "state": "closed",
+    "startDate": "2017-10-03T18:33:56.294Z",
+    "endDate": "2017-11-01T03:30:00.000Z",
+    "completeDate": "2017-11-01T13:36:18.078Z"
+   },
+   {
+    "id": 539,
+    "name": "DRP F17-6",
+    "state": "closed",
+    "startDate": "2017-11-01T13:54:37.935Z",
+    "endDate": "2017-12-01T04:00:00.000Z",
+    "completeDate": "2017-12-05T01:17:12.930Z"
+   },
+   {
+    "id": 540,
+    "name": "DRP S18-1",
+    "state": "closed",
+    "startDate": "2017-12-05T01:25:05.023Z",
+    "endDate": "2017-12-31T08:25:00.000Z",
+    "completeDate": "2018-01-09T00:27:27.990Z"
+   },
+   {
+    "id": 541,
+    "name": "DRP S18-2",
+    "state": "closed",
+    "startDate": "2018-01-09T17:14:58.054Z",
+    "endDate": "2018-02-05T01:00:00.000Z",
+    "completeDate": "2018-02-05T23:32:29.713Z"
+   },
+   {
+    "id": 542,
+    "name": "DRP S18-3",
+    "state": "closed",
+    "startDate": "2018-02-06T00:04:12.983Z",
+    "endDate": "2018-03-06T00:00:00.000Z",
+    "completeDate": "2018-03-06T01:27:18.852Z"
+   }
+  ],
+  "customfield_10034": 10.0
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "sprints": 2751,
+ "prevalence": {
+  "underachieved": 0.8767720828789531,
+  "under_ratio_lt_0p5": 0.6183206106870229
+ },
+ "underachieved: strict - size_only (within-project)": {
+  "projects": 13,
+  "mean_diff": -0.0007476286947298935,
+  "ci95": [
+   -0.02166601667145098,
+   0.020793279183627018
+  ]
+ },
+ "underachieved: strict - history (within-project)": {
+  "projects": 13,
+  "mean_diff": 0.2131767993438112,
+  "ci95": [
+   0.17584832695246216,
+   0.24613674712508815
+  ]
+ },
+ "underachieved: retrospective - strict (within-project)": {
+  "projects": 13,
+  "mean_diff": 0.08500887619089322,
+  "ci95": [
+   0.05698496040918645,
+   0.11374575603953882
+  ]
+ },
+ "under_ratio_lt_0p5: strict - size_only (within-project)": {
+  "projects": 20,
+  "mean_diff": 0.10440767458623224,
+  "ci95": [
+   0.036570542800218556,
+   0.19176291629814324
+  ]
+ },
+ "under_ratio_lt_0p5: strict - history (within-project)": {
+  "projects": 20,
+  "mean_diff": 0.04328938097437752,
+  "ci95": [
+   0.011602473764259718,
+   0.07790733839990585
+  ]
+ },
+ "under_ratio_lt_0p5: retrospective - strict (within-project)": {
+  "projects": 20,
+  "mean_diff": 0.18022547786242324,
+  "ci95": [
+   0.14108921132844723,
+   0.2240444767598137
+  ]
+ }
+}

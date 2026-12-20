@@ -1,0 +1,64 @@
+{
+ "startAt": 0,
+ "maxResults": 100,
+ "total": 23,
+ "isLast": true,
+ "values": [
+  {
+   "created": "2017-06-07T05:19:30.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": null,
+     "fromString": null,
+     "to": "534",
+     "toString": "DRP F17-1"
+    }
+   ]
+  },
+  {
+   "created": "2017-06-07T05:22:43.000-0700",
+   "items": [
+    {
+     "field": "Story Points",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10034",
+     "from": null,
+     "fromString": null,
+     "to": null,
+     "toString": "10"
+    }
+   ]
+  },
+  {
+   "created": "2017-07-11T23:27:27.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "534",
+     "fromString": "DRP F17-1",
+     "to": "534, 535",
+     "toString": "DRP F17-1, DRP F17-2"
+    }
+   ]
+  },
+  {
+   "created": "2017-07-12T05:07:10.000-0700",
+   "items": [
+    {
+     "field": "resolution",
+     "fieldtype": "jira",
+     "fieldId": "resolution",
+     "from": null,
+     "fromString": null,
+     "to": "10000",
+     "toString": "Done"
+    }
+   ]
+  }
+ ]
+}

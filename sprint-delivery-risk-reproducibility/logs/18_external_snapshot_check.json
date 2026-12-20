@@ -1,0 +1,122 @@
+{
+ "exports_parsed_issues": 1040,
+ "export_generated": "2026-12-16 (ASF Jira 10.3.26)",
+ "tawos_snapshot_note": "TAWOS was mined c. 2020; Jira values may have been edited after that",
+ "A_sprint57": {
+  "jira_search_issues": 41,
+  "tawos_final_members": 40,
+  "tawos_ever_members": 50,
+  "in_both_final": 40,
+  "jira_only": [
+   "MESOS-7647"
+  ],
+  "tawos_final_only": [],
+  "reconstruction": {
+   "committed": 1,
+   "added_after_start": 49,
+   "start_raw": "2017-05-11 15:54:18",
+   "complete_raw": "2017-06-13 20:15:39",
+   "clock_offset_h": 1.0630555555555556
+  }
+ },
+ "B_field_agreement": {
+  "issues_in_both": 1026,
+  "created_day_agree": {
+   "n": 1026,
+   "agree_rate": 0.9541910331384016
+  },
+  "resolved_day_agree": {
+   "n": 39,
+   "agree_rate": 0.9230769230769231
+  },
+  "type_agree": {
+   "n": 1026,
+   "agree_rate": 1.0
+  },
+  "priority_agree": {
+   "n": 1026,
+   "agree_rate": 1.0
+  },
+  "resolution_agree": {
+   "n": 1026,
+   "agree_rate": 1.0
+  },
+  "story_points_agree": {
+   "n": 1026,
+   "agree_rate": 1.0
+  },
+  "sprint_list_agree": {
+   "n": 1026,
+   "agree_rate": 0.9951267056530214
+  },
+  "sprint_list_agree_among_issues_with_any_sprint": {
+   "n": 131,
+   "agree_rate": 0.9618320610687023
+  }
+ },
+ "B_sprint_mismatch_explained": {
+  "mismatches": 5,
+  "tawos_sprint_missing_from_Sprint_table_same_count": 4,
+  "genuine": [
+   {
+    "issue_key": "MESOS-7647",
+    "jira_sprints": "Mesosphere Sprint 57",
+    "tawos_final_sprints": "Mesosphere Sprint 2018-29"
+   }
+  ]
+ },
+ "B_created_day_mismatch_explained": {
+  "mismatches": 47,
+  "tawos_hour_is_00": 47,
+  "months": {
+   "3": 1,
+   "4": 3,
+   "5": 6,
+   "6": 8,
+   "7": 6,
+   "8": 7,
+   "9": 11,
+   "10": 5
+  },
+  "interpretation": "TAWOS timestamps 00:00-00:59 fall on the previous UTC day: TAWOS is one hour ahead of Jira's UTC display in these (Mar-Oct) months, consistent with UK local time (BST)"
+ },
+ "C_MESOS_6905": {
+  "jira_history": {
+   "sprint_set_utc": "2017-05-11 10:26",
+   "assignee_set_utc": "2017-05-11 10:25",
+   "status_accepted_utc": "2017-05-16 16:25",
+   "in_progress_utc": "2017-05-19 10:15",
+   "reviewable_utc": "2017-05-19 10:16",
+   "resolved_fixed_utc": "2017-05-22 08:23",
+   "story_points_in_history": "no change logged (current value 3)",
+   "source": "author screenshot of History tab, 2026-12-16"
+  },
+  "tawos_sprint_changelog": [
+   {
+    "ts": "2017-05-11 11:26:31",
+    "from": NaN,
+    "to": "Mesosphere Sprint 57"
+   }
+  ],
+  "tawos_resolution_date": "2017-05-22 09:23:43",
+  "tawos_story_points": 3.0,
+  "reconstruction": [
+   {
+    "sprint": "Mesosphere Sprint 57",
+    "start_raw": "2017-05-11 15:54:18",
+    "t0_corrected": "2017-05-11 17:03:05.000000001",
+    "tc_corrected": "2017-06-13 21:19:26.000000001",
+    "offset_h": 1.0630555555555556,
+    "class": "committed",
+    "completed": true,
+    "sp_t0": 3.0
+   }
+  ]
+ },
+ "D_validation_sample_coverage": {
+  "sample_issues": 185,
+  "in_exports": 3,
+  "sample_sprints_with_any_issue_in_exports": 2,
+  "mesos_issues_in_sample": 14
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "key": "JAVA-2054",
+ "names": {
+  "customfield_10557": "Sprint"
+ },
+ "fields": {
+  "created": "2015-12-07T21:07:10.000+0000",
+  "resolution": {
+   "name": "Done"
+  },
+  "resolutiondate": "2015-12-09T14:58:45.000+0000",
+  "customfield_10557": [
+   "com.atlassian.greenhopper.service.sprint.Sprint@redacted[id=681,state=CLOSED,name=Java Sprint 29,startDate=2015-11-23T22:50:44.300Z,endDate=2015-12-11T22:50:00.000Z,completeDate=2015-12-14T17:55:51.421Z,activatedDate=2015-11-23T22:50:44.300Z]"
+  ]
+ },
+ "changelog": {
+  "histories": [
+   {
+    "created": "2015-12-08T01:41:06.000+0000",
+    "items": [
+     {
+      "field": "Sprint",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": null,
+      "fromString": null,
+      "to": "681",
+      "toString": "Java Sprint 29"
+     }
+    ]
+   },
+   {
+    "created": "2015-12-09T14:58:45.000+0000",
+    "items": [
+     {
+      "field": "resolution",
+      "fieldtype": "jira",
+      "fieldId": null,
+      "from": null,
+      "fromString": null,
+      "to": "1",
+      "toString": "Fixed"
+     }
+    ]
+   }
+  ]
+ }
+}

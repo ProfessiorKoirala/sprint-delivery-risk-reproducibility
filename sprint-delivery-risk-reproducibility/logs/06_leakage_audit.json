@@ -1,0 +1,28 @@
+{
+  "temporal_leakage_issue_level": {
+    "committed_issue_sprint_pairs": 34610,
+    "sp_at_start_differs_from_final_pct": 13.26,
+    "unestimated_at_start_but_estimated_finally_pct": 5.49,
+    "type_at_start_differs_from_final_pct": 6.81,
+    "priority_at_start_differs_from_final_pct": 8.71
+  },
+  "scope_change_sprint_level": {
+    "sprints_with_any_added_issue_pct": 83.0,
+    "median_added_issues": 5.0,
+    "added_issues_as_pct_of_committed_total": 74.7,
+    "sprints_final_sp_ne_start_sp_pct": 52.8
+  },
+  "duplicate_leakage": {
+    "duplicate_sprint_rows_removed": 416,
+    "remaining_exact_duplicate_start_complete_within_project": 3
+  },
+  "project_level_leakage": {
+    "sprints_listed_under_more_than_one_project": 210,
+    "note": "shared sprints are assigned to their modal project; leave-one-repository-out is run as a stricter check"
+  },
+  "target_leakage_notes": [
+    "r_frac_removed: removed committed issues count as not completed, so this is partly a component of the target.",
+    "h_* features use only earlier sprints whose (corrected) completion precedes t0; sprints overlapping t0 are excluded.",
+    "All imputation/scaling/tuning are fitted inside training folds only (see 08)."
+  ]
+}

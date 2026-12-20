@@ -1,0 +1,124 @@
+{
+ "key": "CWD-3345",
+ "names": {
+  "customfield_11930": "Sprint",
+  "customfield_10653": "Story Points"
+ },
+ "fields": {
+  "created": "2013-06-07T01:59:37.715+0000",
+  "resolution": {
+   "name": "Fixed"
+  },
+  "resolutiondate": "2013-09-02T04:49:35.418+0000",
+  "customfield_11930": [
+   "com.atlassian.greenhopper.service.sprint.Sprint@redacted[id=645,state=CLOSED,name=Sprint 33,startDate=2013-07-29T04:39:06.604Z,endDate=2013-08-05T04:39:06.604Z,completeDate=2013-08-05T04:16:50.688Z,activatedDate=2013-07-29T04:39:06.604Z]",
+   "com.atlassian.greenhopper.service.sprint.Sprint@redacted[id=661,state=CLOSED,name=Sprint 34,startDate=2013-08-05T04:42:23.159Z,endDate=2013-08-12T04:42:23.159Z,completeDate=2013-08-12T04:49:16.927Z,activatedDate=2013-08-05T04:42:23.159Z]",
+   "com.atlassian.greenhopper.service.sprint.Sprint@redacted[id=675,state=CLOSED,name=Sprint 35,startDate=2013-08-12T05:02:13.040Z,endDate=2013-08-19T05:02:13.040Z,completeDate=2013-08-19T04:20:39.631Z,activatedDate=2013-08-12T05:02:13.040Z]",
+   "com.atlassian.greenhopper.service.sprint.Sprint@redacted[id=685,state=CLOSED,name=Sprint 36,startDate=2013-08-19T05:14:23.743Z,endDate=2013-08-26T05:14:23.743Z,completeDate=2013-08-26T04:14:50.886Z,activatedDate=2013-08-19T05:14:23.743Z]",
+   "com.atlassian.greenhopper.service.sprint.Sprint@redacted[id=751,state=CLOSED,name=Sprint 37,startDate=2013-08-26T04:34:22.073Z,endDate=2013-09-02T04:34:00.000Z,completeDate=2013-09-02T04:35:05.726Z,activatedDate=2013-08-26T04:34:22.073Z]"
+  ],
+  "customfield_10653": 5.0
+ },
+ "changelog": {
+  "histories": [
+   {
+    "created": "2013-08-02T00:51:41.575+0000",
+    "items": [
+     {
+      "field": "Sprint",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": null,
+      "fromString": null,
+      "to": "645",
+      "toString": "Sprint 33"
+     }
+    ]
+   },
+   {
+    "created": "2013-08-05T04:42:22.713+0000",
+    "items": [
+     {
+      "field": "Sprint",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": "645",
+      "fromString": "Sprint 33",
+      "to": "645, 661",
+      "toString": "Sprint 33, Sprint 34"
+     }
+    ]
+   },
+   {
+    "created": "2013-08-12T04:59:03.476+0000",
+    "items": [
+     {
+      "field": "Story Points",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": null,
+      "fromString": null,
+      "to": null,
+      "toString": "5"
+     }
+    ]
+   },
+   {
+    "created": "2013-08-12T05:02:12.651+0000",
+    "items": [
+     {
+      "field": "Sprint",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": "645, 661",
+      "fromString": "Sprint 33, Sprint 34",
+      "to": "645, 661, 675",
+      "toString": "Sprint 33, Sprint 34, Sprint 35"
+     }
+    ]
+   },
+   {
+    "created": "2013-08-19T05:14:22.764+0000",
+    "items": [
+     {
+      "field": "Sprint",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": "645, 661, 675",
+      "fromString": "Sprint 33, Sprint 34, Sprint 35",
+      "to": "645, 661, 675, 685",
+      "toString": "Sprint 33, Sprint 34, Sprint 35, Sprint 36"
+     }
+    ]
+   },
+   {
+    "created": "2013-08-26T04:29:09.078+0000",
+    "items": [
+     {
+      "field": "Sprint",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": "645, 661, 675, 685",
+      "fromString": "Sprint 33, Sprint 34, Sprint 35, Sprint 36",
+      "to": "645, 661, 675, 685, 751",
+      "toString": "Sprint 33, Sprint 34, Sprint 35, Sprint 36, Sprint 37"
+     }
+    ]
+   },
+   {
+    "created": "2013-09-02T04:49:35.605+0000",
+    "items": [
+     {
+      "field": "resolution",
+      "fieldtype": "jira",
+      "fieldId": null,
+      "from": null,
+      "fromString": null,
+      "to": "1",
+      "toString": "Fixed"
+     }
+    ]
+   }
+  ]
+ }
+}

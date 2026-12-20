@@ -1,0 +1,41 @@
+{
+ "key": "DM-5695",
+ "names": {
+  "customfield_10020": "Sprint",
+  "customfield_10034": "Story Points"
+ },
+ "fields": {
+  "created": "2016-04-01T04:23:32.000-0700",
+  "resolution": {
+   "name": "Done"
+  },
+  "resolutiondate": "2016-06-30T11:29:05.000-0700",
+  "customfield_10020": [
+   {
+    "id": 208,
+    "name": "Alert Production X16 - 04",
+    "state": "closed",
+    "startDate": "2016-04-01T23:27:14.724Z",
+    "endDate": "2016-04-29T22:27:00.000Z",
+    "completeDate": "2016-05-02T19:39:40.368Z"
+   },
+   {
+    "id": 210,
+    "name": "Alert Production X16 - 5",
+    "state": "closed",
+    "startDate": "2016-05-03T17:12:33.330Z",
+    "endDate": "2016-05-31T16:12:00.000Z",
+    "completeDate": "2016-06-02T16:44:13.052Z"
+   },
+   {
+    "id": 211,
+    "name": "Alert Production F16 - 6",
+    "state": "closed",
+    "startDate": "2016-06-02T16:49:28.480Z",
+    "endDate": "2016-06-30T19:37:00.000Z",
+    "completeDate": "2016-07-07T06:58:00.965Z"
+   }
+  ],
+  "customfield_10034": 8.0
+ }
+}

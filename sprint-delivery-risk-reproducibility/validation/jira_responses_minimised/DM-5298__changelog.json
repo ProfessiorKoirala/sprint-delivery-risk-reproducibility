@@ -1,0 +1,22 @@
+{
+ "startAt": 0,
+ "maxResults": 100,
+ "total": 12,
+ "isLast": true,
+ "values": [
+  {
+   "created": "2016-04-30T13:15:42.000-0700",
+   "items": [
+    {
+     "field": "resolution",
+     "fieldtype": "jira",
+     "fieldId": "resolution",
+     "from": null,
+     "fromString": null,
+     "to": "10000",
+     "toString": "Done"
+    }
+   ]
+  }
+ ]
+}

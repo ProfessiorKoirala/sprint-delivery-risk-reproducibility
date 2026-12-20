@@ -1,0 +1,512 @@
+{
+ "startAt": 0,
+ "maxResults": 100,
+ "total": 50,
+ "isLast": true,
+ "values": [
+  {
+   "created": "2017-07-19T01:46:42.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": null,
+     "fromString": null,
+     "to": "536",
+     "toString": "DRP F17-3"
+    }
+   ]
+  },
+  {
+   "created": "2017-09-05T00:39:08.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "536",
+     "fromString": "DRP F17-3",
+     "to": "536, 537",
+     "toString": "DRP F17-3, DRP F17-4"
+    }
+   ]
+  },
+  {
+   "created": "2017-10-03T04:32:46.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "536, 537",
+     "fromString": "DRP F17-3, DRP F17-4",
+     "to": "536, 537, 538",
+     "toString": "DRP F17-3, DRP F17-4, DRP F17-5"
+    }
+   ]
+  },
+  {
+   "created": "2017-10-31T23:36:56.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "536, 537, 538",
+     "fromString": "DRP F17-3, DRP F17-4, DRP F17-5",
+     "to": "536, 537, 538, 539",
+     "toString": "DRP F17-3, DRP F17-4, DRP F17-5, DRP F17-6"
+    }
+   ]
+  },
+  {
+   "created": "2017-12-04T11:17:15.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "536, 537, 538, 539",
+     "fromString": "DRP F17-3, DRP F17-4, DRP F17-5, DRP F17-6",
+     "to": "536, 537, 538, 539, 540",
+     "toString": "DRP F17-3, DRP F17-4, DRP F17-5, DRP F17-6, DRP S18-1"
+    }
+   ]
+  },
+  {
+   "created": "2018-01-08T10:27:29.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "536, 537, 538, 539, 540",
+     "fromString": "DRP F17-3, DRP F17-4, DRP F17-5, DRP F17-6, DRP S18-1",
+     "to": "536, 537, 538, 539, 540, 541",
+     "toString": "DRP F17-3, DRP F17-4, DRP F17-5, DRP F17-6, DRP S18-1, DRP S18-2"
+    }
+   ]
+  },
+  {
+   "created": "2018-02-05T09:32:31.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "536, 537, 538, 539, 540, 541",
+     "fromString": "DRP F17-3, DRP F17-4, DRP F17-5, DRP F17-6, DRP S18-1, DRP S18-2",
+     "to": "536, 537, 538, 539, 540, 541, 542",
+     "toString": "DRP F17-3, DRP F17-4, DRP F17-5, DRP F17-6, DRP S18-1, DRP S18-2, DRP S18-3"
+    }
+   ]
+  },
+  {
+   "created": "2018-03-05T11:27:20.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "536, 537, 538, 539, 540, 541, 542",
+     "fromString": "DRP F17-3, DRP F17-4, DRP F17-5, DRP F17-6, DRP S18-1, DRP S18-2, DRP S18-3",
+     "to": "536, 537, 538, 539, 540, 541, 542, 543",
+     "toString": "DRP F17-3, DRP F17-4, DRP F17-5, DRP F17-6, DRP S18-1, DRP S18-2, DRP S18-3, DRP S18-4"
+    }
+   ]
+  },
+  {
+   "created": "2018-04-08T03:45:45.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "536, 537, 538, 539, 540, 541, 542, 543",
+     "fromString": "DRP F17-3, DRP F17-4, DRP F17-5, DRP F17-6, DRP S18-1, DRP S18-2, DRP S18-3, DRP S18-4",
+     "to": "536, 537, 538, 539, 540, 541, 542, 543, 544",
+     "toString": "DRP F17-3, DRP F17-4, DRP F17-5, DRP F17-6, DRP S18-1, DRP S18-2, DRP S18-3, DRP S18-4, DRP S18-5"
+    }
+   ]
+  },
+  {
+   "created": "2018-05-04T07:08:17.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "536, 537, 538, 539, 540, 541, 542, 543, 544",
+     "fromString": "DRP F17-3, DRP F17-4, DRP F17-5, DRP F17-6, DRP S18-1, DRP S18-2, DRP S18-3, DRP S18-4, DRP S18-5",
+     "to": "536, 537, 538, 539, 540, 541, 542, 543, 544, 545",
+     "toString": "DRP F17-3, DRP F17-4, DRP F17-5, DRP F17-6, DRP S18-1, DRP S18-2, DRP S18-3, DRP S18-4, DRP S18-5, DRP S18-6"
+    }
+   ]
+  },
+  {
+   "created": "2018-06-05T14:24:37.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "536, 537, 538, 539, 540, 541, 542, 543, 544, 545",
+     "fromString": "DRP F17-3, DRP F17-4, DRP F17-5, DRP F17-6, DRP S18-1, DRP S18-2, DRP S18-3, DRP S18-4, DRP S18-5, DRP S18-6",
+     "to": "536, 537, 538, 539, 540, 541, 542, 543, 544, 545, 546",
+     "toString": "DRP F17-3, DRP F17-4, DRP F17-5, DRP F17-6, DRP S18-1, DRP S18-2, DRP S18-3, DRP S18-4, DRP S18-5, DRP S18-6, DRP F18-1"
+    }
+   ]
+  },
+  {
+   "created": "2018-07-02T14:45:06.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "536, 537, 538, 539, 540, 541, 542, 543, 544, 545, 546",
+     "fromString": "DRP F17-3, DRP F17-4, DRP F17-5, DRP F17-6, DRP S18-1, DRP S18-2, DRP S18-3, DRP S18-4, DRP S18-5, DRP S18-6, DRP F18-1",
+     "to": "536, 537, 538, 539, 540, 541, 542, 543, 544, 545, 546, 548",
+     "toString": "DRP F17-3, DRP F17-4, DRP F17-5, DRP F17-6, DRP S18-1, DRP S18-2, DRP S18-3, DRP S18-4, DRP S18-5, DRP S18-6, DRP F18-1, DRP F18-2"
+    }
+   ]
+  },
+  {
+   "created": "2018-08-04T01:29:30.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "536, 537, 538, 539, 540, 541, 542, 543, 544, 545, 546, 548",
+     "fromString": "DRP F17-3, DRP F17-4, DRP F17-5, DRP F17-6, DRP S18-1, DRP S18-2, DRP S18-3, DRP S18-4, DRP S18-5, DRP S18-6, DRP F18-1, DRP F18-2",
+     "to": "536, 537, 538, 539, 540, 541, 542, 543, 544, 545, 546, 548, 549",
+     "toString": "DRP F17-3, DRP F17-4, DRP F17-5, DRP F17-6, DRP S18-1, DRP S18-2, DRP S18-3, DRP S18-4, DRP S18-5, DRP S18-6, DRP F18-1, DRP F18-2, DRP F18-3"
+    }
+   ]
+  },
+  {
+   "created": "2018-09-05T01:08:59.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "536, 537, 538, 539, 540, 541, 542, 543, 544, 545, 546, 548, 549",
+     "fromString": "DRP F17-3, DRP F17-4, DRP F17-5, DRP F17-6, DRP S18-1, DRP S18-2, DRP S18-3, DRP S18-4, DRP S18-5, DRP S18-6, DRP F18-1, DRP F18-2, DRP F18-3",
+     "to": "536, 537, 538, 539, 540, 541, 542, 543, 544, 545, 546, 548, 549, 550",
+     "toString": "DRP F17-3, DRP F17-4, DRP F17-5, DRP F17-6, DRP S18-1, DRP S18-2, DRP S18-3, DRP S18-4, DRP S18-5, DRP S18-6, DRP F18-1, DRP F18-2, DRP F18-3, DRP F18-4"
+    }
+   ]
+  },
+  {
+   "created": "2018-10-02T06:45:51.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "536, 537, 538, 539, 540, 541, 542, 543, 544, 545, 546, 548, 549, 550",
+     "fromString": "DRP F17-3, DRP F17-4, DRP F17-5, DRP F17-6, DRP S18-1, DRP S18-2, DRP S18-3, DRP S18-4, DRP S18-5, DRP S18-6, DRP F18-1, DRP F18-2, DRP F18-3, DRP F18-4",
+     "to": "536, 537, 538, 539, 540, 541, 542, 543, 544, 545, 546, 548, 549, 550, 551",
+     "toString": "DRP F17-3, DRP F17-4, DRP F17-5, DRP F17-6, DRP S18-1, DRP S18-2, DRP S18-3, DRP S18-4, DRP S18-5, DRP S18-6, DRP F18-1, DRP F18-2, DRP F18-3, DRP F18-4, DRP F18-5"
+    }
+   ]
+  },
+  {
+   "created": "2018-11-02T09:49:56.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "536, 537, 538, 539, 540, 541, 542, 543, 544, 545, 546, 548, 549, 550, 551",
+     "fromString": "DRP F17-3, DRP F17-4, DRP F17-5, DRP F17-6, DRP S18-1, DRP S18-2, DRP S18-3, DRP S18-4, DRP S18-5, DRP S18-6, DRP F18-1, DRP F18-2, DRP F18-3, DRP F18-4, DRP F18-5",
+     "to": "536, 537, 538, 539, 540, 541, 542, 543, 544, 545, 546, 548, 549, 550, 551, 547",
+     "toString": "DRP F17-3, DRP F17-4, DRP F17-5, DRP F17-6, DRP S18-1, DRP S18-2, DRP S18-3, DRP S18-4, DRP S18-5, DRP S18-6, DRP F18-1, DRP F18-2, DRP F18-3, DRP F18-4, DRP F18-5, DRP F18-6"
+    }
+   ]
+  },
+  {
+   "created": "2018-12-02T06:36:04.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "536, 537, 538, 539, 540, 541, 542, 543, 544, 545, 546, 548, 549, 550, 551, 547",
+     "fromString": "DRP F17-3, DRP F17-4, DRP F17-5, DRP F17-6, DRP S18-1, DRP S18-2, DRP S18-3, DRP S18-4, DRP S18-5, DRP S18-6, DRP F18-1, DRP F18-2, DRP F18-3, DRP F18-4, DRP F18-5, DRP F18-6",
+     "to": "536, 537, 538, 539, 540, 541, 542, 543, 544, 545, 546, 548, 549, 550, 551, 547, 626",
+     "toString": "DRP F17-3, DRP F17-4, DRP F17-5, DRP F17-6, DRP S18-1, DRP S18-2, DRP S18-3, DRP S18-4, DRP S18-5, DRP S18-6, DRP F18-1, DRP F18-2, DRP F18-3, DRP F18-4, DRP F18-5, DRP F18-6, DRP S19-1"
+    }
+   ]
+  },
+  {
+   "created": "2019-01-10T07:23:23.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "536, 537, 538, 539, 540, 541, 542, 543, 544, 545, 546, 548, 549, 550, 551, 547, 626",
+     "fromString": "DRP F17-3, DRP F17-4, DRP F17-5, DRP F17-6, DRP S18-1, DRP S18-2, DRP S18-3, DRP S18-4, DRP S18-5, DRP S18-6, DRP F18-1, DRP F18-2, DRP F18-3, DRP F18-4, DRP F18-5, DRP F18-6, DRP S19-1",
+     "to": "536, 537, 538, 539, 540, 541, 542, 543, 544, 545, 546, 548, 549, 550, 551, 547, 626, 552",
+     "toString": "DRP F17-3, DRP F17-4, DRP F17-5, DRP F17-6, DRP S18-1, DRP S18-2, DRP S18-3, DRP S18-4, DRP S18-5, DRP S18-6, DRP F18-1, DRP F18-2, DRP F18-3, DRP F18-4, DRP F18-5, DRP F18-6, DRP S19-1, DRP S19-2"
+    }
+   ]
+  },
+  {
+   "created": "2019-02-08T11:34:19.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "536, 537, 538, 539, 540, 541, 542, 543, 544, 545, 546, 548, 549, 550, 551, 547, 626, 552",
+     "fromString": "DRP F17-3, DRP F17-4, DRP F17-5, DRP F17-6, DRP S18-1, DRP S18-2, DRP S18-3, DRP S18-4, DRP S18-5, DRP S18-6, DRP F18-1, DRP F18-2, DRP F18-3, DRP F18-4, DRP F18-5, DRP F18-6, DRP S19-1, DRP S19-2",
+     "to": "536, 537, 538, 539, 540, 541, 542, 543, 544, 545, 546, 548, 549, 550, 551, 547, 626, 552, 553",
+     "toString": "DRP F17-3, DRP F17-4, DRP F17-5, DRP F17-6, DRP S18-1, DRP S18-2, DRP S18-3, DRP S18-4, DRP S18-5, DRP S18-6, DRP F18-1, DRP F18-2, DRP F18-3, DRP F18-4, DRP F18-5, DRP F18-6, DRP S19-1, DRP S19-2, DRP S19-3"
+    }
+   ]
+  },
+  {
+   "created": "2019-03-05T07:47:33.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "536, 537, 538, 539, 540, 541, 542, 543, 544, 545, 546, 548, 549, 550, 551, 547, 626, 552, 553",
+     "fromString": "DRP F17-3, DRP F17-4, DRP F17-5, DRP F17-6, DRP S18-1, DRP S18-2, DRP S18-3, DRP S18-4, DRP S18-5, DRP S18-6, DRP F18-1, DRP F18-2, DRP F18-3, DRP F18-4, DRP F18-5, DRP F18-6, DRP S19-1, DRP S19-2, DRP S19-3",
+     "to": "536, 537, 538, 539, 540, 541, 542, 543, 544, 545, 546, 548, 549, 550, 551, 547, 626, 552, 553, 554",
+     "toString": "DRP F17-3, DRP F17-4, DRP F17-5, DRP F17-6, DRP S18-1, DRP S18-2, DRP S18-3, DRP S18-4, DRP S18-5, DRP S18-6, DRP F18-1, DRP F18-2, DRP F18-3, DRP F18-4, DRP F18-5, DRP F18-6, DRP S19-1, DRP S19-2, DRP S19-3, DRP S19-4"
+    }
+   ]
+  },
+  {
+   "created": "2019-04-08T11:49:10.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "536, 537, 538, 539, 540, 541, 542, 543, 544, 545, 546, 548, 549, 550, 551, 547, 626, 552, 553, 554",
+     "fromString": "DRP F17-3, DRP F17-4, DRP F17-5, DRP F17-6, DRP S18-1, DRP S18-2, DRP S18-3, DRP S18-4, DRP S18-5, DRP S18-6, DRP F18-1, DRP F18-2, DRP F18-3, DRP F18-4, DRP F18-5, DRP F18-6, DRP S19-1, DRP S19-2, DRP S19-3, DRP S19-4",
+     "to": "536, 537, 538, 539, 540, 541, 542, 543, 544, 545, 546, 548, 549, 550, 551, 547, 626, 552, 553, 554, 555",
+     "toString": "DRP F17-3, DRP F17-4, DRP F17-5, DRP F17-6, DRP S18-1, DRP S18-2, DRP S18-3, DRP S18-4, DRP S18-5, DRP S18-6, DRP F18-1, DRP F18-2, DRP F18-3, DRP F18-4, DRP F18-5, DRP F18-6, DRP S19-1, DRP S19-2, DRP S19-3, DRP S19-4, DRP S19-5"
+    }
+   ]
+  },
+  {
+   "created": "2019-05-05T15:06:18.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "536, 537, 538, 539, 540, 541, 542, 543, 544, 545, 546, 548, 549, 550, 551, 547, 626, 552, 553, 554, 555",
+     "fromString": "DRP F17-3, DRP F17-4, DRP F17-5, DRP F17-6, DRP S18-1, DRP S18-2, DRP S18-3, DRP S18-4, DRP S18-5, DRP S18-6, DRP F18-1, DRP F18-2, DRP F18-3, DRP F18-4, DRP F18-5, DRP F18-6, DRP S19-1, DRP S19-2, DRP S19-3, DRP S19-4, DRP S19-5",
+     "to": "536, 537, 538, 539, 540, 541, 542, 543, 544, 545, 546, 548, 549, 550, 551, 547, 626, 552, 553, 554, 555, 556",
+     "toString": "DRP F17-3, DRP F17-4, DRP F17-5, DRP F17-6, DRP S18-1, DRP S18-2, DRP S18-3, DRP S18-4, DRP S18-5, DRP S18-6, DRP F18-1, DRP F18-2, DRP F18-3, DRP F18-4, DRP F18-5, DRP F18-6, DRP S19-1, DRP S19-2, DRP S19-3, DRP S19-4, DRP S19-5, DRP S19-6a"
+    }
+   ]
+  },
+  {
+   "created": "2019-05-05T15:19:40.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "536, 537, 538, 539, 540, 541, 542, 543, 544, 545, 546, 548, 549, 550, 551, 547, 626, 552, 553, 554, 555, 556",
+     "fromString": "DRP F17-3, DRP F17-4, DRP F17-5, DRP F17-6, DRP S18-1, DRP S18-2, DRP S18-3, DRP S18-4, DRP S18-5, DRP S18-6, DRP F18-1, DRP F18-2, DRP F18-3, DRP F18-4, DRP F18-5, DRP F18-6, DRP S19-1, DRP S19-2, DRP S19-3, DRP S19-4, DRP S19-5, DRP S19-6a",
+     "to": "557",
+     "toString": "DRP S19-6b"
+    }
+   ]
+  },
+  {
+   "created": "2019-06-14T09:38:50.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "557",
+     "fromString": "DRP S19-6b",
+     "to": "557, 558",
+     "toString": "DRP S19-6b, DRP F19-1"
+    }
+   ]
+  },
+  {
+   "created": "2019-07-15T08:15:19.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "557, 558",
+     "fromString": "DRP S19-6b, DRP F19-1",
+     "to": "557, 558, 559",
+     "toString": "DRP S19-6b, DRP F19-1, DRP F19-2"
+    }
+   ]
+  },
+  {
+   "created": "2019-09-12T12:02:55.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "557, 558, 559",
+     "fromString": "DRP S19-6b, DRP F19-1, DRP F19-2",
+     "to": "557, 558, 559, 560",
+     "toString": "DRP S19-6b, DRP F19-1, DRP F19-2, DRP F19-4"
+    }
+   ]
+  },
+  {
+   "created": "2019-10-07T19:48:12.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "557, 558, 559, 560",
+     "fromString": "DRP S19-6b, DRP F19-1, DRP F19-2, DRP F19-4",
+     "to": "561",
+     "toString": "DRP F19-5"
+    }
+   ]
+  },
+  {
+   "created": "2019-11-05T09:52:26.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "561",
+     "fromString": "DRP F19-5",
+     "to": "561, 562",
+     "toString": "DRP F19-5, DRP F19-6 (Nov)"
+    }
+   ]
+  },
+  {
+   "created": "2020-01-13T08:48:09.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "561, 562",
+     "fromString": "DRP F19-5, DRP F19-6 (Nov)",
+     "to": "561, 562, 563",
+     "toString": "DRP F19-5, DRP F19-6 (Nov), DRP S20-2 (Jan)"
+    }
+   ]
+  },
+  {
+   "created": "2020-02-03T05:08:04.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "561, 562, 563",
+     "fromString": "DRP F19-5, DRP F19-6 (Nov), DRP S20-2 (Jan)",
+     "to": "561, 562, 563, 564",
+     "toString": "DRP F19-5, DRP F19-6 (Nov), DRP S20-2 (Jan), DRP S20-3 (Feb)"
+    }
+   ]
+  },
+  {
+   "created": "2020-04-03T10:40:41.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "561, 562, 563, 564",
+     "fromString": "DRP F19-5, DRP F19-6 (Nov), DRP S20-2 (Jan), DRP S20-3 (Feb)",
+     "to": "561, 562, 563, 564, 565",
+     "toString": "DRP F19-5, DRP F19-6 (Nov), DRP S20-2 (Jan), DRP S20-3 (Feb), DRP S20-5 (Apr)"
+    }
+   ]
+  },
+  {
+   "created": "2020-05-01T13:48:46.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "561, 562, 563, 564, 565",
+     "fromString": "DRP F19-5, DRP F19-6 (Nov), DRP S20-2 (Jan), DRP S20-3 (Feb), DRP S20-5 (Apr)",
+     "to": "561, 562, 563, 564, 565, 566",
+     "toString": "DRP F19-5, DRP F19-6 (Nov), DRP S20-2 (Jan), DRP S20-3 (Feb), DRP S20-5 (Apr), DRP S20-6 (May)"
+    }
+   ]
+  },
+  {
+   "created": "2020-06-11T21:14:21.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "561, 562, 563, 564, 565, 566",
+     "fromString": "DRP F19-5, DRP F19-6 (Nov), DRP S20-2 (Jan), DRP S20-3 (Feb), DRP S20-5 (Apr), DRP S20-6 (May)",
+     "to": "561, 562, 563, 564, 565, 566, 567",
+     "toString": "DRP F19-5, DRP F19-6 (Nov), DRP S20-2 (Jan), DRP S20-3 (Feb), DRP S20-5 (Apr), DRP S20-6 (May), DRP F20-1 (June)"
+    }
+   ]
+  },
+  {
+   "created": "2020-07-15T09:28:39.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "561, 562, 563, 564, 565, 566, 567",
+     "fromString": "DRP F19-5, DRP F19-6 (Nov), DRP S20-2 (Jan), DRP S20-3 (Feb), DRP S20-5 (Apr), DRP S20-6 (May), DRP F20-1 (June)",
+     "to": "561, 562, 563, 564, 565, 566, 567, 568",
+     "toString": "DRP F19-5, DRP F19-6 (Nov), DRP S20-2 (Jan), DRP S20-3 (Feb), DRP S20-5 (Apr), DRP S20-6 (May), DRP F20-1 (June), DRP F20-2 (July)"
+    }
+   ]
+  },
+  {
+   "created": "2020-08-07T12:06:05.000-0700",
+   "items": [
+    {
+     "field": "Sprint",
+     "fieldtype": "custom",
+     "fieldId": "customfield_10020",
+     "from": "561, 562, 563, 564, 565, 566, 567, 568",
+     "fromString": "DRP F19-5, DRP F19-6 (Nov), DRP S20-2 (Jan), DRP S20-3 (Feb), DRP S20-5 (Apr), DRP S20-6 (May), DRP F20-1 (June), DRP F20-2 (July)",
+     "to": "561, 562, 563, 564, 565, 566, 567, 568, 569",
+     "toString": "DRP F19-5, DRP F19-6 (Nov), DRP S20-2 (Jan), DRP S20-3 (Feb), DRP S20-5 (Apr), DRP S20-6 (May), DRP F20-1 (June), DRP F20-2 (July), DRP F20-3 (Aug)"
+    }
+   ]
+  },
+  {
+   "created": "2020-08-10T18:27:08.000-0700",
+   "items": [
+    {
+     "field": "resolution",
+     "fieldtype": "jira",
+     "fieldId": "resolution",
+     "from": null,
+     "fromString": null,
+     "to": "10000",
+     "toString": "Done"
+    }
+   ]
+  }
+ ]
+}

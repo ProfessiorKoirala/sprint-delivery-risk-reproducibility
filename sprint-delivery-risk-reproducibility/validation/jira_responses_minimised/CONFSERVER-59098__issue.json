@@ -1,0 +1,94 @@
+{
+ "key": "CONFSERVER-59098",
+ "names": {
+  "customfield_11930": "Sprint",
+  "customfield_10653": "Story Points"
+ },
+ "fields": {
+  "created": "2019-11-11T08:14:17.480+0000",
+  "resolution": {
+   "name": "Fixed"
+  },
+  "resolutiondate": "2019-12-18T23:11:12.215+0000",
+  "customfield_11930": [
+   "com.atlassian.greenhopper.service.sprint.Sprint@redacted[id=5538,state=CLOSED,name=Hydrochloric acid,startDate=2019-11-24T23:18:20.607Z,endDate=2019-12-08T23:18:00.000Z,completeDate=2019-12-08T23:17:38.483Z,activatedDate=2019-11-24T23:18:20.607Z]",
+   "com.atlassian.greenhopper.service.sprint.Sprint@redacted[id=5559,state=CLOSED,name=Isopropylamine,startDate=2019-12-08T23:19:38.088Z,endDate=2019-12-15T23:19:00.000Z,completeDate=2019-12-15T23:12:48.318Z,activatedDate=2019-12-08T23:19:38.088Z]",
+   "com.atlassian.greenhopper.service.sprint.Sprint@redacted[id=5565,state=CLOSED,name=Juncusol diacetate,startDate=2019-12-15T23:13:03.427Z,endDate=2019-12-22T23:13:00.000Z,completeDate=2019-12-22T23:18:40.919Z,activatedDate=2019-12-15T23:13:03.427Z]"
+  ],
+  "customfield_10653": 3.0
+ },
+ "changelog": {
+  "histories": [
+   {
+    "created": "2019-12-02T22:15:02.590+0000",
+    "items": [
+     {
+      "field": "Sprint",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": null,
+      "fromString": null,
+      "to": "5538",
+      "toString": "Hydrochloric acid"
+     }
+    ]
+   },
+   {
+    "created": "2019-12-08T23:17:39.468+0000",
+    "items": [
+     {
+      "field": "Sprint",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": "5538",
+      "fromString": "Hydrochloric acid",
+      "to": "5538, 5559",
+      "toString": "Hydrochloric acid, Isopropylamine"
+     }
+    ]
+   },
+   {
+    "created": "2019-12-15T23:12:48.529+0000",
+    "items": [
+     {
+      "field": "Sprint",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": "5538, 5559",
+      "fromString": "Hydrochloric acid, Isopropylamine",
+      "to": "5538, 5559, 5565",
+      "toString": "Hydrochloric acid, Isopropylamine, Juncusol diacetate"
+     }
+    ]
+   },
+   {
+    "created": "2019-12-17T04:18:54.273+0000",
+    "items": [
+     {
+      "field": "Story Points",
+      "fieldtype": "custom",
+      "fieldId": null,
+      "from": null,
+      "fromString": null,
+      "to": null,
+      "toString": "3"
+     }
+    ]
+   },
+   {
+    "created": "2019-12-18T23:11:12.225+0000",
+    "items": [
+     {
+      "field": "resolution",
+      "fieldtype": "jira",
+      "fieldId": null,
+      "from": null,
+      "fromString": null,
+      "to": "1",
+      "toString": "Fixed"
+     }
+    ]
+   }
+  ]
+ }
+}
